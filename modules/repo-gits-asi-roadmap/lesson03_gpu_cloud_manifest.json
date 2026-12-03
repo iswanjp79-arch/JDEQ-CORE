@@ -1,0 +1,64 @@
+{
+  "module_id": "MICO-ASI-REPO-GITS-COMPUTE-03",
+  "module_title": "ASI GPU Compute and Cloud Foundation",
+  "lesson": {
+    "phase": "00",
+    "lesson_id": "03",
+    "title": "GPU Setup and Cloud",
+    "prerequisite": "MICO-ASI-DEV-ENV-FOUNDATION"
+  },
+  "wbs_phases": {
+    "A_Compute_Foundation":       { "weight": 15, "status": "NOT_STARTED" },
+    "B_Accelerator_Intelligence": { "weight": 25, "status": "NOT_STARTED" },
+    "C_VRAM_Benchmark":           { "weight": 20, "status": "NOT_STARTED" },
+    "D_Cloud_Integration":        { "weight": 25, "status": "NOT_STARTED" },
+    "E_Commissioning":            { "weight": 15, "status": "NOT_STARTED" }
+  },
+  "status_factors": {
+    "NOT_STARTED": 0.0, "IN_PROGRESS": 0.0, "IMPLEMENTED": 0.5,
+    "VERIFIED": 0.8, "ACCEPTED": 0.9, "COMMISSIONED": 1.0
+  },
+  "repo_pyramids": ["P1_Identity", "P2_Lineage", "P3_Semantic", "P4_Succession"],
+  "gits_engines": ["G1_Identity", "G2_Integrity", "G3_Governance", "G4_Recovery"],
+  "vram_fp16_formula": {
+    "theoretical_parameters": "VRAM_BYTES / 2",
+    "practical_weight_capacity": "VRAM_BYTES * (1 - reserve_fraction) / 2",
+    "reserve_fraction_default": 0.20,
+    "classification": "WEIGHT_ONLY_ESTIMATE_NOT_TRAINING_CAPACITY"
+  },
+  "accelerator_classification": {
+    "states": ["NVIDIA_DETECTED", "CUDA_AVAILABLE", "CPU_ONLY", "UNKNOWN"]
+  },
+  "prior_verified_capabilities": {
+    "source": "L0_REPORTED_PRIOR_SUCCESS",
+    "epistemic_label": "REPORTED_BY_L0",
+    "nvidia_gt730": {
+      "verified_use_cases": [
+        "Python algorithm calculations (matrix operations, micro tensor math)",
+        "Small open-source model inference via Kanban-Fractal-Matryoshka (MRL) protocol"
+      ],
+      "not_verified": [
+        "GGUF full model loading on GT 730",
+        "Large model inference on GT 730",
+        "Heavy training on GT 730"
+      ],
+      "explicit_constraint": "GT 730 operates as MICRO CUDA worker only. GGUF full-model loading is FORBIDDEN for this device. Correct path: Python algorithm-layer micro compute followed by Fractal/Matryoshka-level model dispatch.",
+      "hardware_note": "GT 730 limited VRAM, older architecture. Variant/driver = UNKNOWN until nvidia-smi is run."
+    }
+  },
+  "cloud_policy": {
+    "approved_candidate": {
+      "provider": "Google Colab", "tier": "FREE", "accelerator": "NVIDIA T4",
+      "condition": "SUBJECT_TO_USER_ACCOUNT_AVAILABILITY_AND_QUOTA"
+    },
+    "paid_cloud_gpu": {
+      "state": "GOVERNANCE_BLOCKED_WITHOUT_L0_APPROVAL",
+      "providers_mentioned": ["Lambda", "RunPod", "Vast.ai"]
+    }
+  },
+  "illustration_labels": {
+    "48x_speedup": "CURRICULUM_ILLUSTRATION_NOT_LOCAL_EVIDENCE"
+  },
+  "epistemic_labels": ["VERIFIED", "INFERRED", "UNKNOWN", "SKIPPED", "FAIL", "REPORTED_BY_L0"],
+  "lifecycle_status": "DRAFT"
+}
