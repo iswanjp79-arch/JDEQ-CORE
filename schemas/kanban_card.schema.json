@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/iswanjp79-arch/JDEQ-CORE/schemas/kanban_card.schema.json",
+  "title": "MICO-JDEQ Kanban Fractal-Matryoshka Card",
+  "description": "Schema kartu tugas fraktal dengan status wajib dan field identitas objek.",
+  "type": "object",
+  "required": ["object_id", "parent_id", "source_path", "node_id", "layer_id", "object_type", "classification", "action", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "object_id": { "type": "string", "minLength": 1 },
+    "parent_id": { "type": ["string", "null"] },
+    "source_path": { "type": "string" },
+    "target_path": { "type": ["string", "null"] },
+    "node_id": { "type": "string", "enum": ["NODE-01-PC-I5", "NODE-02-Z83", "NODE-03-HP-MINI", "NODE-04-VIVO-Y28", "NODE-05-INFINIX-X653C"] },
+    "layer_id": { "type": "string", "enum": ["L1", "L2", "L3", "L4", "L5", "L6", "L7"] },
+    "object_type": { "type": "string", "enum": ["FILE", "FOLDER", "MODULE", "LAYER", "NODE", "SYSTEM", "ARCHIVE", "DATABASE", "RUNTIME", "CONFIG", "SCRIPT", "LINK"] },
+    "classification": { "type": "string", "enum": ["MOVE", "KEEP_IN_PLACE", "DUPLICATE_QUARANTINE", "CONFLICT", "UNKNOWN"] },
+    "dependency": { "type": "array", "items": { "type": "string" } },
+    "size_bytes": { "type": ["integer", "null"], "minimum": 0 },
+    "sha256": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$" },
+    "action": { "type": "string", "minLength": 1 },
+    "reason": { "type": "string" },
+    "status": { "type": "string", "enum": ["BACKLOG", "SURVEY", "INVENTORIED", "CLASSIFIED", "MAPPED", "DRY_RUN", "APPROVAL_PENDING", "AUTHORIZED", "EXECUTION", "VERIFICATION", "CLOSED", "CONFLICT", "UNKNOWN", "RECOVERY_REQUIRED"] },
+    "approval_reference": { "type": ["string", "null"] },
+    "evidence_reference": { "type": ["string", "null"] },
+    "verification_result": { "type": ["string", "null"] }
+  }
+}
