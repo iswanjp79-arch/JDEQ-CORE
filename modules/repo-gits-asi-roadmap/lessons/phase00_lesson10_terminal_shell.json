@@ -1,0 +1,127 @@
+{
+  "document_control": {
+    "doc_id": "MJD-TC-20261204-AG03-LESSON10-TERMINAL-SHELL-095",
+    "title": "Phase 00 Lesson 10 - Terminal and Shell",
+    "version": "1.0.0",
+    "classification": "PROPOSAL_PENDING_REVIEW",
+    "planner": "AG-03",
+    "gateway": "AG-002",
+    "executor": "AG-07",
+    "auditors": ["AG-04", "AG-06"],
+    "governance": "AG-02",
+    "authority_status": "PROPOSED_PENDING_L0_RATIFICATION",
+    "protocol": "MJD-DC-S-04",
+    "execution_mode": "ZERO_MUTATION"
+  },
+  "course": {
+    "phase": "Phase 00",
+    "lesson_number": 10,
+    "lesson_title": "Terminal & Shell",
+    "lesson_type": "Learn",
+    "prerequisites": ["Phase 00 Lesson 01"],
+    "estimated_duration_minutes": 35,
+    "learning_objectives": [
+      "Use piping, redirects and grep to filter training logs",
+      "Create persistent tmux sessions with multiple panes",
+      "Monitor CPU, memory and GPU resources",
+      "Transfer files using SSH, scp and rsync"
+    ]
+  },
+  "source_material": {
+    "shell_concepts": {
+      "pipe": "|",
+      "stdout_redirect": ">",
+      "stdout_append": ">>",
+      "stderr_redirect": "2>",
+      "stderr_to_stdout": "2>&1",
+      "background_operator": "&",
+      "hangup_protection": "nohup",
+      "process_control": ["jobs", "fg", "kill", "ps"]
+    },
+    "tmux": {
+      "purpose": "PERSISTENT_TERMINAL_SESSION",
+      "operations": ["new-session", "split-window-horizontal", "split-window-vertical", "select-pane", "detach-client", "attach-session", "list-sessions", "kill-session"]
+    },
+    "monitoring": {
+      "system": ["htop"],
+      "gpu": ["nvtop", "nvidia-smi"],
+      "fallback": ["top", "free", "df", "du"]
+    },
+    "remote_operations": {
+      "remote_shell": "ssh",
+      "file_copy": "scp",
+      "directory_sync": "rsync",
+      "port_forwarding": "ssh -L",
+      "ssh_key_type": "Ed25519"
+    },
+    "aliases": ["gpu", "ae", "watchloss", "killtraining"],
+    "alias_safety_policy": {
+      "broad_process_kill_alias": "PROHIBITED",
+      "safe_replacement": "EXPLICIT_PID_WITH_COMMAND_VERIFICATION_AND_CONFIRMATION"
+    }
+  },
+  "asi_development_roadmap": {
+    "wbs_phases": [
+      {"phase": "A", "name": "Foundation and SSOT", "weight_percent": 15, "deliverables": ["Shell identity contract", "Terminal environment survey", "Security boundary definition"]},
+      {"phase": "B", "name": "Toolchain Core", "weight_percent": 25, "deliverables": ["Pipe and redirect examples", "Process control SOP", "tmux operations", "shell_aliases.sh"]},
+      {"phase": "C", "name": "Hybrid Edge-Cloud Operations", "weight_percent": 20, "deliverables": ["Remote SSH operations", "GPU monitoring workflow", "SCP and rsync transfer SOP", "SSH port forwarding"]},
+      {"phase": "D", "name": "Integration and Verification", "weight_percent": 25, "deliverables": ["Log filtering validation", "Process identity verification", "GPU monitoring checks", "Transfer integrity checks"]},
+      {"phase": "E", "name": "Commissioning and Handover", "weight_percent": 15, "deliverables": ["Terminal operations SOP", "Audit evidence package", "GATE_04 review", "L0 decision"]}
+    ],
+    "progress_factors": {"NOT_STARTED": 0.0, "IN_PROGRESS": 0.0, "IMPLEMENTED": 0.5, "VERIFIED": 0.8, "ACCEPTED": 0.9, "COMMISSIONED": 1.0},
+    "repo_pyramids": [
+      {"id": "P1_Identity", "mapping": "Shell, host, process, terminal session and task identity"},
+      {"id": "P2_Lineage", "mapping": "Commands, process output, logs and file transfer provenance"},
+      {"id": "P3_Semantic", "mapping": "Pipes, redirection, process control and shell semantics"},
+      {"id": "P4_Succession", "mapping": "tmux, SSH, scp, rsync and recovery across sessions"}
+    ],
+    "gits_engines": [
+      {"id": "G1_Identity", "mapping": "Host identity, shell context, PID and session identity"},
+      {"id": "G2_Integrity", "mapping": "Log integrity, command status and transfer verification"},
+      {"id": "G3_Governance", "mapping": "Command allowlists, secret hygiene, review and L0 gates"},
+      {"id": "G4_Recovery", "mapping": "tmux reattach, log recovery and controlled process recovery"}
+    ]
+  },
+  "platform_contract": {
+    "pc_i5": {"os_family": "WINDOWS", "preferred_shell": "POWERSHELL_7", "max_parallel_jobs": 1},
+    "linux_cloud_gpu": {"preferred_shell": "BASH", "persistent_terminal": "TMUX"},
+    "macos": {"preferred_shell": "ZSH"},
+    "cross_platform_note": "Commands must be classified by shell and operating system before execution"
+  },
+  "security_contract": {
+    "no_secret_in_terminal_logs": true,
+    "no_environment_dump": true,
+    "no_private_ssh_key_in_repository": true,
+    "ssh_agent_forwarding_default": false,
+    "host_key_verification": "REQUIRED",
+    "file_transfer_allowlist": true,
+    "rsync_dry_run_before_transfer": true,
+    "broad_process_kill_alias": false,
+    "vault_access": false,
+    "node05_access": false,
+    "rclone_access": false
+  },
+  "baseline_evidence": {
+    "main_sha": "fd5beee2d348c770c02f0485a7581a8e80c277cb",
+    "latest_merged_pr": 7,
+    "lesson09_merged": false,
+    "l6_tail_hash": "9067b93e99eb0e1acfaf15717689016350943ead891aea943f1ee7dae7f7a4d6",
+    "l6_reconciliation_task": "MJD-TC-20261204-AG07-LESSON08-CHAIN-REPAIR-091",
+    "l6_reconciliation_status": "RECONCILED_PENDING_REVIEW"
+  },
+  "artifact_allowlist": [
+    "modules/repo-gits-asi-roadmap/lessons/phase00_lesson10_terminal_shell.json",
+    "modules/repo-gits-asi-roadmap/code/shell_aliases.sh",
+    "docs/terminal_shell_and_remote_ops_sop.md"
+  ],
+  "governance": {
+    "execution_approval_required": true,
+    "task_specific_change_order_required": true,
+    "direct_main_push": false,
+    "auto_merge_before_l0_ratification": false,
+    "gate04_required": true,
+    "dola_review_required": true,
+    "l0_final_decision_required": true
+  },
+  "status": "PROPOSAL_PENDING_REVIEW"
+}
