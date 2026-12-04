@@ -11,6 +11,6 @@
   },
   "repo_pyramids": ["P1_Identity", "P2_Lineage", "P3_Semantic", "P4_Succession"],
   "gits_engines": ["G1_Identity", "G2_Integrity", "G3_Governance", "G4_Recovery"],
-  "baseline_main_sha": "00a228dd727ae3c8b0eae66ac91d0b9efc1bbe43",
+  "baseline_main_sha": "7ce6fdc1d4b8265ac27aa9075a6663efda3f0b76",
   "status": "COMPLETED_PENDING_REVIEW"
 }
