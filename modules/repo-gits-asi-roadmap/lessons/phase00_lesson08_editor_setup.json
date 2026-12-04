@@ -1,0 +1,16 @@
+{
+  "doc_id": "MJD-TC-20261204-AG03-LESSON08-EDITOR-SETUP-090",
+  "phase": "Phase 00",
+  "lesson": "08 - Editor Setup",
+  "wbs_weights": {
+    "A": 15,
+    "B": 25,
+    "C": 20,
+    "D": 25,
+    "E": 15
+  },
+  "repo_pyramids": ["P1_Identity", "P2_Lineage", "P3_Semantic", "P4_Succession"],
+  "gits_engines": ["G1_Identity", "G2_Integrity", "G3_Governance", "G4_Recovery"],
+  "baseline_main_sha": "00a228dd727ae3c8b0eae66ac91d0b9efc1bbe43",
+  "status": "COMPLETED_PENDING_REVIEW"
+}
