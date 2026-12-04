@@ -1,0 +1,50 @@
+{
+  "doc_id": "MJD-GOV-20261204-080",
+  "task_id": "MJD-TC-20261204-AG07-LESSON05-JUPYTER-081",
+  "module_id": "MICO-ASI-REPO-GITS-JUPYTER-05",
+  "catalog_ref": "522-Item Applied AI Engineering Catalog — Phase 00 Lesson 05 of 13",
+  "authority_l0": "Iswan Juman Pancoro, ST",
+  "domain_scope": "Internal Civil Engineering: QTO, RAB, Project Scheduling",
+  "invariants": [
+    "REPO != NODE",
+    "PC-i5 SSOT MAX_PARALLEL_JOBS=1",
+    "NODE-05 Infinix LOCKED_CLOSED_NO_TOUCH",
+    "NO_AUTO_PIP_INSTALL"
+  ],
+  "learning_objectives": [
+    "Understand Jupyter Notebook execution model and kernel state.",
+    "Diagnose out-of-order execution and hidden state.",
+    "Apply memory hygiene and benchmarking techniques.",
+    "Transition exploratory notebook code to deterministic .py scripts."
+  ],
+  "repo_4_pyramids": {
+    "P1_Identity": "JDEQ-CORE",
+    "P2_Lineage": "Tracked via git history",
+    "P3_Semantic": "Lesson 05 Jupyter Notebooks",
+    "P4_Succession": "Phase 00 Module 05"
+  },
+  "gits_4_engines": {
+    "G1_Identity": "Commit SHA verification",
+    "G2_Integrity": "SHA-256 artifact hashing",
+    "G3_Governance": "Strict allowlist & L6 Chain",
+    "G4_Recovery": "Feature branch isolation"
+  },
+  "wbs_phases": {
+    "Phase_A": "15% - Environment & Kernel Basics",
+    "Phase_B": "25% - Cell Execution & Magic Commands",
+    "Phase_C": "20% - Memory Hygiene & Profiling",
+    "Phase_D": "25% - Notebook to Script Transition",
+    "Phase_E": "15% - Cloud Offload & Security"
+  },
+  "colab_policy": {
+    "runtime": "Ephemeral",
+    "resources": "Dynamic GPU/Timeout",
+    "data_security": "Sanitize data before cloud offload"
+  },
+  "acceptance_criteria": [
+    "5 artifacts materialized",
+    "Validation passes",
+    "Committed and pushed to feature branch",
+    "L6 chain appended"
+  ]
+}
