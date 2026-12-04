@@ -1,0 +1,69 @@
+name: MICO Auto Compare and PR - GITS Engine
+on:
+  push:
+    branches: ["feat/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+concurrency:
+  group: mico-auto-pr-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  gits-integrity-and-auto-pr:
+    if: startsWith(github.ref, 'refs/heads/feat/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Validate branch and ancestor
+        run: |
+          git merge-base --is-ancestor origin/main HEAD
+      - name: Forbidden path gate
+        run: |
+          git diff --name-only -z origin/main...HEAD | xargs -0 -I{} bash -c '
+            if [[ "{}" == *"03_VAULT_KEYS"* || "{}" == *"04_L4_DATA_VAULT"* || "{}" == *".env"* || "{}" == *".env."* || "{}" == *".key"* ]]; then
+              echo "Forbidden path detected: {}"
+              exit 1
+            fi
+          '
+      - name: Heuristic secret-pattern scan
+        run: |
+          git diff origin/main...HEAD | grep -E '(BEGIN.*PRIVATE KEY|aws_access_key_id|ghp_|AIza)' && exit 1 || exit 0
+      - name: Validate JSON and Python sources
+        run: |
+          find . -name "*.json" -not -path "./.git/*" -not -path "./.venv/*" -exec python3 -m json.tool {} > /dev/null \;
+          python3 -c "
+          import os, subprocess, tempfile, pathlib
+          with tempfile.TemporaryDirectory(prefix='mico-pycompile-') as tmpdir:
+              for p in pathlib.Path('.').rglob('*.py'):
+                  if '.git' in p.parts or '.venv' in p.parts: continue
+                  subprocess.run(['python3', '-m', 'py_compile', '-q', str(p)], env={**os.environ, 'PYTHONPYCACHEPREFIX': tmpdir}, check=True)
+          "
+      - name: Validate GITS blueprint structure
+        run: |
+          python3 -c "
+          import json
+          with open('modules/repo-gits-asi-roadmap/asi_repo_gits_blueprint.json') as f:
+              b = json.load(f)
+          assert b['schema_version'] == '1.0.0'
+          assert sum(p['weight_percent'] for p in b['wbs_phases']) == 100
+          assert len(b['repo_pyramids']) == 4
+          assert len(b['gits_engines']) == 4
+          assert len(b['adapter_contract']['required_adapter_ids']) == 5
+          assert 'lesson06_environment_strategy' in b
+          print('Blueprint structure verified.')
+          "
+      - name: Create or update Pull Request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create "status:awaiting-ag04-and-l0" --force --repo "${{ github.repository }}"
+          PR_URL=$(gh pr list --repo "${{ github.repository }}" --state open --base main --head "${{ github.ref_name }}" --json url --jq '.[0].url // empty')
+          if [ -z "$PR_URL" ]; then
+            gh pr create --repo "${{ github.repository }}" --base main --head "${{ github.ref_name }}" --title "Auto PR: ${{ github.ref_name }}" --body "Automated PR from GITS Engine." --label "status:awaiting-ag04-and-l0"
+          else
+            gh pr edit "$PR_URL" --add-label "status:awaiting-ag04-and-l0"
+          fi
