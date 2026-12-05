@@ -1,0 +1,68 @@
+{
+  "document_control": {
+    "doc_id": "MJD-TC-20261206-AG07-PHASE01-LESSON08-OPTIMIZATION-098",
+    "task_id": "MJD-TC-20261206-AG07-PHASE01-LESSON08-OPTIMIZATION-098",
+    "phase": "PHASE01",
+    "lesson_number": 8,
+    "lesson_title": "Optimization: Gradient Descent Family",
+    "status": "COMPLETED_PENDING_REVIEW",
+    "execution_mode": "APPROVAL_GATED"
+  },
+  "source_lineage": {
+    "upstream_task_id": "MJD-TC-20261206-AG07-PHASE01-LESSON07-BAYES-097",
+    "upstream_merge_sha": "4367c469dab708bae33d15b1017e61aacc160379",
+    "baseline_main_sha": "4367c469dab708bae33d15b1017e61aacc160379",
+    "lineage_verified": true
+  },
+  "runtime": {
+    "captured_at_utc": "2026-12-05T20:14:54Z",
+    "python_version": "Python 3.13.15",
+    "platform": "Microsoft Windows NT 10.0.19045.0",
+    "repository_root": "D:\\MICO_SSOT\\JDEQ-CORE"
+  },
+  "artifacts": {
+    "A01": {
+      "path": "phases/01-math-foundations/08-optimization/code/optimizers.py",
+      "sha256": "0371babc1df3f5a5e67379fd266653b1f4b6b4983653fea931356838896742a5"
+    },
+    "A02": {
+      "path": "phases/01-math-foundations/08-optimization/outputs/prompt-optimizer-guide.md",
+      "sha256": "90c2431455cf69571adeeabc10151e581461fee781883fde170a8422a7f1a810"
+    },
+    "A03": {
+      "path": "phases/01-math-foundations/08-optimization/tests/test_optimizers.py",
+      "sha256": "617e47d1edebd92b348d60db6013512b596988db860f8aebe1b9a605db9d3e26"
+    }
+  },
+  "test_execution": {
+    "command": "python -B test_optimizers.py",
+    "runner": "unittest",
+    "minimum_test_count": 18,
+    "actual_test_count": 18,
+    "passed": 18,
+    "failed": 0,
+    "exit_code": 0,
+    "status": "PASS"
+  },
+  "validation": {
+    "rosenbrock_gradient": "PASS",
+    "optimizer_updates": "PASS",
+    "adam_bias_correction": "PASS",
+    "scheduler_boundaries": "PASS",
+    "finite_value_guards": "PASS",
+    "git_diff_check": "PASS",
+    "lock_f_float_assertions": "PASS",
+    "lock_g_path_allowlist": "PASS"
+  },
+  "governance": {
+    "target_branch": "feat/phase-01-lesson08-optimization-098",
+    "direct_push_main": false,
+    "auto_merge": true,
+    "l6_chain_read_only": true,
+    "maximum_executor_status": "COMPLETED_PENDING_REVIEW"
+  },
+  "evidence_integrity": {
+    "a04_self_hash_embedded": false,
+    "note": "A04 hash dicatat eksternal setelah finalisasi"
+  }
+}
