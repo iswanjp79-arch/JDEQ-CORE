@@ -1,17 +1,28 @@
-# Lesson 05: Jupyter Notebooks Roadmap
+# Roadmap ASI MICO-JDEQ: Jupyter Notebooks (Lesson 05)
 
-## WBS Phases
-- **Phase A (15%)**: Environment & Kernel Basics. Understanding the Jupyter Kernel.
-- **Phase B (25%)**: Cell Execution & Magic Commands. `%timeit`, `%%time`, `%matplotlib inline`, `%env`.
-- **Phase C (20%)**: Memory Hygiene & Profiling. `del` + `gc.collect()`, `tracemalloc`.
-- **Phase D (25%)**: Notebook to Script Transition. "Explore in notebooks, ship in scripts". Extract deterministic functions to `.py`.
-- **Phase E (15%)**: Cloud Offload & Security. Sanitizing data before Google Colab. Ephemeral storage.
+## Alur Kerja
+1. Eksplorasi -> 2. Eksperimen -> 3. Verifikasi -> 4. Ekstraksi -> 5. Audit -> 6. Penerimaan L0
 
-## Core Concepts
-- **Command Mode vs Edit Mode**: Understanding keyboard shortcuts and context.
-- **Hidden State**: Out-of-order execution leads to stale state. Always use `Kernel > Restart & Run All` before sharing or committing.
-- **Memory Leaks**: Notebooks hold onto variables. Clear them explicitly.
+## Bobot WBS
+- Fase 1 (15%): Eksplorasi & Setup
+- Fase 2 (25%): Eksperimen & Prototyping
+- Fase 3 (20%): Verifikasi & Hygiene
+- Fase 4 (25%): Ekstraksi Kode Deterministik
+- Fase 5 (15%): Audit & Penerimaan L0
+- *Rumus Progres*: Total Progres = Sum(Bobot Fase * Status Penyelesaian)
 
-## Internal Civil Engineering Application
-- **QTO/RAB**: Explore data in notebooks using pandas (if available), but extract final calculation logic to `qto_calculator.py`.
-- **Project Scheduling**: Plot Gantt charts in Colab, but save final deterministic schedules via local scripts.
+## Disiplin Kernel & Cell
+- `execution_count`: Wajib berurutan.
+- Hidden state: Hindari variabel yang didefinisikan di sel yang dilewati.
+- Memory hygiene: Hapus variabel besar dengan `del` dan jalankan `gc.collect()`.
+
+## Magic Commands (Khusus IPython/Jupyter)
+- `%timeit`, `%%time`, `%matplotlib inline` adalah sintaks khusus lingkungan Jupyter, bukan Python standar. Ekstraksi ke skrip `.py` mengharuskan penghapusan atau penggantian perintah ini.
+
+## Penerapan Teknik Sipil (QTO & RAB)
+- Lakukan sanitasi data (pembersihan nilai null/NaN) sebelum melakukan perhitungan Kuantitas (QTO) dan Rencana Anggaran Biaya (RAB).
+- Jadwal proyek (Gantt) diekstraksi menjadi fungsi murni.
+
+## Cloud Offload & HITL
+- Gunakan Google Colab secara dinamis. Batas waktu (timeout) dan ketersediaan paket adalah kondisi dinamis.
+- Human-in-the-loop (HITL) wajib untuk memvalidasi hasil audit sebelum dieksekusi ke produksi.

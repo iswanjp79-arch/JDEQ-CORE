@@ -1,65 +1,70 @@
-[CmdletBinding()]
-param([string]$RepoRoot = 'D:\MICO_SSOT\JDEQ-CORE')
+param (
+    [string]$RepoPath = "D:\MICO_SSOT\JDEQ-CORE"
+)
 
 $ErrorActionPreference = 'Stop'
-Set-Location -LiteralPath $RepoRoot
-$Failures = @()
+Write-Host "Starting Notebook Hygiene Gate..."
 
-# 1. Check 5 artifacts
-$Artifacts = @(
-    'modules/repo-gits-asi-roadmap/lesson05_jupyter_notebooks_manifest.json',
-    'modules/repo-gits-asi-roadmap/lesson05_jupyter_notebooks_roadmap.md',
-    'modules/repo-gits-asi-roadmap/notebook_tips.py',
-    'modules/repo-gits-asi-roadmap/prompt-notebook-helper.md',
-    'modules/repo-gits-asi-roadmap/Invoke-NotebookHygieneGate.ps1'
+$allowlist = @(
+    "modules/repo-gits-asi-roadmap/lesson05_jupyter_notebooks_manifest.json",
+    "modules/repo-gits-asi-roadmap/lesson05_jupyter_notebooks_roadmap.md",
+    "modules/repo-gits-asi-roadmap/notebook_tips.py",
+    "modules/repo-gits-asi-roadmap/prompt-notebook-helper.md",
+    "modules/repo-gits-asi-roadmap/Invoke-NotebookHygieneGate.ps1"
 )
-foreach ($a in $Artifacts) {
-    if (-not (Test-Path -LiteralPath (Join-Path $RepoRoot $a))) {
-        $Failures += "Missing artifact: $a"
-    }
-}
 
-# 2. Validate JSON
+Push-Location $RepoPath
 try {
-    $json = Get-Content -Raw -LiteralPath (Join-Path $RepoRoot 'modules/repo-gits-asi-roadmap/lesson05_jupyter_notebooks_manifest.json') | ConvertFrom-Json
-} catch {
-    $Failures += "Invalid JSON manifest: $_"
-}
-
-# 3. Validate Python AST
-$pyPath = Join-Path $RepoRoot 'modules/repo-gits-asi-roadmap/notebook_tips.py'
-$pyCheck = & python -B -c "import ast, sys; ast.parse(open(sys.argv[1], encoding='utf-8').read())" $pyPath 2>&1
-if ($LASTEXITCODE -ne 0) { $Failures += "Python AST validation failed: $pyCheck" }
-
-# 4. Validate PowerShell AST
-$psPath = Join-Path $RepoRoot 'modules/repo-gits-asi-roadmap/Invoke-NotebookHygieneGate.ps1'
-$tokens = $null; $errors = $null
-[System.Management.Automation.Language.Parser]::ParseFile($psPath, [ref]$tokens, [ref]$errors) | Out-Null
-if (@($errors).Count -gt 0) { $Failures += "PowerShell AST validation failed: $($errors[0].Message)" }
-
-# 5. Check .gitignore
-$gitIgnorePath = Join-Path $RepoRoot '.gitignore'
-if (Test-Path $gitIgnorePath) {
-    $ignoreContent = Get-Content $gitIgnorePath
-    $rules = @($ignoreContent | Where-Object { $_.Trim() -eq '.ipynb_checkpoints/' })
-    if ($rules.Count -ne 1) {
-        $Failures += ".gitignore must contain exactly one '.ipynb_checkpoints/' rule. Found: $($rules.Count)"
+    # 1. Check existence of 5 artifacts
+    foreach ($file in $allowlist) {
+        if (-not (Test-Path $file)) {
+            Write-Host "FAIL: Missing artifact $file"
+            exit 1
+        }
     }
-} else {
-    $Failures += ".gitignore not found"
-}
 
-# 6. Check for dirty files
-$dirtyCheck = @(git ls-files --others --exclude-standard | Where-Object { $_ -match '\.ipynb$|__pycache__|\.env$' })
-if ($dirtyCheck.Count -gt 0) {
-    $Failures += "Dirty files detected in workspace: $($dirtyCheck -join ', ')"
-}
+    # 2. Manifest JSON validity
+    $manifest = Get-Content "modules/repo-gits-asi-roadmap/lesson05_jupyter_notebooks_manifest.json" -Raw | ConvertFrom-Json
+    if (-not $manifest.task_id) { Write-Host "FAIL: Manifest invalid"; exit 1 }
 
-if ($Failures.Count -gt 0) {
-    Write-Host "STATUS: HOLD/FAIL" -ForegroundColor Red
-    $Failures | ForEach-Object { Write-Host " - $_" -ForegroundColor Red }
-    exit 1
-} else {
-    Write-Host "STATUS: PASS" -ForegroundColor Green
+    # 3. Python syntax validation
+    $pyOutput = python -B -c "import ast; ast.parse(open('modules/repo-gits-asi-roadmap/notebook_tips.py').read())" 2>&1
+    if ($LASTEXITCODE -ne 0) { Write-Host "FAIL: Python syntax error in notebook_tips.py. $pyOutput"; exit 1 }
+
+    # 4. PowerShell AST validation
+    $psCode = Get-Content "modules/repo-gits-asi-roadmap/Invoke-NotebookHygieneGate.ps1" -Raw
+    $tokens = $null; $errors = $null
+    [System.Management.Automation.Language.Parser]::ParseInput($psCode, [ref]$tokens, [ref]$errors) | Out-Null
+    if ($errors.Count -gt 0) { Write-Host "FAIL: PowerShell syntax error in Invoke-NotebookHygieneGate.ps1"; exit 1 }
+
+    # 5. .gitignore check
+    $gitignoreContent = Get-Content ".gitignore" -Raw
+    $checkpointsCount = ([regex]::Matches($gitignoreContent, "\.ipynb_checkpoints/")).Count
+    if ($checkpointsCount -ne 1) {
+        Write-Host "FAIL: .gitignore must contain exactly one .ipynb_checkpoints/ rule."
+        exit 1
+    }
+
+    # 6. Dirty files check
+    $status = git status --porcelain
+    $dirtyIpynb = $status | Where-Object { $_ -match "\.ipynb" }
+    $secrets = $status | Where-Object { $_ -match "\.env" -or $_ -match "secret" }
+    if ($dirtyIpynb) { Write-Host "FAIL: Dirty .ipynb files detected."; exit 1 }
+    if ($secrets) { Write-Host "FAIL: Potential secret files detected."; exit 1 }
+
+    # 7. Allowlist compliance
+    $stagedFiles = git diff --cached --name-only
+    $changedFiles = git diff --name-only
+    $allChanged = $stagedFiles + $changedFiles | Select-Object -Unique
+    foreach ($f in $allChanged) {
+        if ($f -notin $allowlist -and $f -ne ".gitignore") {
+            Write-Host "FAIL: File $f is outside the allowlist."
+            exit 1
+        }
+    }
+
+    Write-Host "PASS: Notebook Hygiene Gate passed."
     exit 0
+} finally {
+    Pop-Location
 }
