@@ -1,0 +1,31 @@
+{
+  "document_id": "MJD-P01-L06-PROBABILITY-096",
+  "task_id": "MJD-TC-20261206-AG07-PHASE01-LESSON06-PROBABILITY-096-REV3",
+  "authority": "L0_ISWAN_JUMAN_PANCORO",
+  "executor": "AG-07_TECHNICAL_EXECUTOR (DeepSeek)",
+  "gateway": "AG-002 (JARVIS)",
+  "baseline_main_sha": "bdd1c2b63792803fb776072bc39eecee04560819",
+  "feature_branch": "feat/phase-01-lesson06-probability-096",
+  "feature_head_before_evidence_commit": "bdd1c2b63792803fb776072bc39eecee04560819",
+  "test_results": "PASS",
+  "runtime_test_count": 41,
+  "runtime_seconds": 0.239,
+  "l6_status": "READ_ONLY_VERIFIED",
+  "governance_status": "COMPLETED_PENDING_REVIEW",
+  "locks": [
+    "INV-1",
+    "INV-2",
+    "INV-3",
+    "INV-4",
+    "INV-5",
+    "INV-6",
+    "LOCK-G",
+    "LOCK-F"
+  ],
+  "timestamp_utc": "2026-12-05T17:54:35Z",
+  "artifact_sha256": {
+    "phases/01-math-foundations/06-probability-and-distributions/code/probability.py": "841d9f13463b8eef43e4b16720ae246f8565cb15b6e94b94a0218c5d76988254",
+    "phases/01-math-foundations/06-probability-and-distributions/outputs/skill-probability-reasoning.md": "d40aad38b173b266bc7f759833be7bfd254b0114a4c1515457b20b3406e59604",
+    "phases/01-math-foundations/06-probability-and-distributions/tests/test_probability.py": "68f3fe73e9e147e37372c4486ecda947b9963f0d7cdb87689106b0ee54c572e2"
+  }
+}
