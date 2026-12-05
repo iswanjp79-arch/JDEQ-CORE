@@ -1,20 +1,45 @@
 {
   "document_id": "MJD-REPO-GITS-PULL-PUSH-PR-093",
-  "task_id": "MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093",
+  "task_id": "MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093-HARDENED",
+  "supersedes": [
+    "MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093-REV7",
+    "MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093-REV6",
+    "MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093-REV5",
+    "MJD-TC-20261205-AG03-GIT-ONECLICK-095"
+  ],
+  "authority": "L0_ISWAN_JUMAN_PANCORO",
+  "executor": "AG-07_TECHNICAL_EXECUTOR (DeepSeek)",
+  "gateway": "AG-002 (JARVIS)",
+  "governance_controls": [
+    "MJD-GOV-EXECUTOR-PROTOCOL-001",
+    "MJD-L7-S-002",
+    "MJD-DC-S-03 (MJD-GOV-20261204-074-DOLA-EDITION)",
+    "MJD-Enterprise-Standard-Personalisasi-Agen-v1.0",
+    "MJD-LIT-ASI-100"
+  ],
+  "baseline_pr12_ancestor": "c45c81f",
   "baseline_main_sha": "e00320391854bda77a77ea586b463f5d3b8bacce",
-  "local_initial_head": "e00320391854bda77a77ea586b463f5d3b8bacce",
-  "branch_name": "feat/repo-gits-pull-push-pr-093",
-  "upstream": "origin/feat/repo-gits-pull-push-pr-093",
+  "feature_branch": "feat/repo-gits-pull-push-pr-093",
+  "feature_head_before_evidence_commit": "ef2d244a8f7c847fe194dcc48c9f912b3b5f3682",
+  "backup_root": "C:\\Users\\USER\\AppData\\Local\\MICO\\SPDCCA\\JDEQ-CORE\\TC093_HARDENED\\20261205T165208Z-910fb91449d94bbda9a904b0ecdd9859",
+  "backup_sha256": {
+    "modules/repo-gits-asi-roadmap/Invoke-MicoPullPushPR.ps1": "de9e299ba2849e5faba1d3f5985396d879fea59c729df7c5265e0577c9747956",
+    "scripts/git_sync_router.sh": "bcbadac02660613755ac25996058e826d0e43cd69a79bddf34bd30361902746a",
+    "modules/repo-gits-asi-roadmap/repo_gits_pull_push_pr_manifest.json": "1cc2a423dd94df6a4cb7447e8b1bc55d5e61adb237c82602b21f5d1ad4293857",
+    "modules/repo-gits-asi-roadmap/docs/pull_push_pr_runbook.md": "863750464c9f314f49dbd7fe9eb707848358eefe984cfe97da4510a1d8b5efde",
+    "modules/repo-gits-asi-roadmap/tests/Invoke-MicoPullPushPR.Tests.ps1": "34828a94dc46e6d1251d290a5c0e2f8dd2be313c56e9d8f6454c409424e283c3",
+    "docs/evidence/repo_gits_pull_push_pr/MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093.json": "058de34ddcae9fb86c91e97ef5e5ec9dc60250a81d980813a202046ab1188a8b"
+  },
+  "test_suite": "Invoke-MicoPullPushPR.Tests.ps1 (17/17 runtime tests)",
   "test_results": "PASS",
   "l6_status": "READ_ONLY_VERIFIED",
   "governance_status": "COMPLETED_PENDING_REVIEW",
-  "known_limitations": "None",
-  "timestamp_utc": "2026-12-05T15:55:27Z",
+  "timestamp_utc": "2026-12-05T16:52:55Z",
   "artifact_sha256": {
-    "modules/repo-gits-asi-roadmap/Invoke-MicoPullPushPR.ps1": "f81616b8e57e850d8901ba3f97f67b49d5be8e8ebdb43703615ff29f90ec154f",
-    "scripts/git_sync_router.sh": "b553a997e82cf9f8713272ec8c25b3650f2b8349d8d3f916441d6989455011b7",
-    "modules/repo-gits-asi-roadmap/repo_gits_pull_push_pr_manifest.json": "bfd401f3b3a3feca003320e3b457a6f1bf07fb4d14b8b1dba03f86878f42bccf",
-    "modules/repo-gits-asi-roadmap/docs/pull_push_pr_runbook.md": "656af0ae4e4821b52d3c46136b8fa84192c9313643185c95e06fc2dda1e77c18",
-    "modules/repo-gits-asi-roadmap/tests/Invoke-MicoPullPushPR.Tests.ps1": "d52f6f84cd1a0fa21894c9977b2eb0dc807d49bcfec3aad253ef11e647ab6785"
+    "modules/repo-gits-asi-roadmap/Invoke-MicoPullPushPR.ps1": "de9e299ba2849e5faba1d3f5985396d879fea59c729df7c5265e0577c9747956",
+    "scripts/git_sync_router.sh": "bcbadac02660613755ac25996058e826d0e43cd69a79bddf34bd30361902746a",
+    "modules/repo-gits-asi-roadmap/repo_gits_pull_push_pr_manifest.json": "9fb701ee2614b685c421feb43dbd7372b255cfc288ebf07b4b5dd9861b8d8375",
+    "modules/repo-gits-asi-roadmap/docs/pull_push_pr_runbook.md": "863750464c9f314f49dbd7fe9eb707848358eefe984cfe97da4510a1d8b5efde",
+    "modules/repo-gits-asi-roadmap/tests/Invoke-MicoPullPushPR.Tests.ps1": "2fd52d5d71c125de72851b17929bd0cd99f6a023cd08f0433fa881f511056712"
   }
 }

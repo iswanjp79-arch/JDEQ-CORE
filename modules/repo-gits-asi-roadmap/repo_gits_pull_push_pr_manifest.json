@@ -1,19 +1,40 @@
 {
-  "manifest_id": "MJD-REPO-GITS-PUML-PUSH-PR-093",
-  "task_id": "MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093",
-  "governance_refs": [
-    "MJD-GOV-EXECUTOR-PROTOCOL-001",
-    "MJD-L7-S-002",
-    "MJD-DC-S-03"
+  "document_id": "MJD-REPO-GITS-PULL-PUSH-PR-093",
+  "task_id": "MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093-HARDENED",
+  "parent_task_id": "MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093",
+  "repository": "iswanjp79-arch/JDEQ-CORE",
+  "remote": "https://github.com/iswanjp79-arch/JDEQ-CORE.git",
+  "baseline_pr12_merge_sha": "c45c81f",
+  "observed_origin_main_head": "e00320391854bda77a77ea586b463f5d3b8bacce",
+  "existing_feature_branch": "feat/repo-gits-pull-push-pr-093",
+  "artifact_allowlist": [
+    "modules/repo-gits-asi-roadmap/Invoke-MicoPullPushPR.ps1",
+    "scripts/git_sync_router.sh",
+    "modules/repo-gits-asi-roadmap/repo_gits_pull_push_pr_manifest.json",
+    "modules/repo-gits-asi-roadmap/docs/pull_push_pr_runbook.md",
+    "modules/repo-gits-asi-roadmap/tests/Invoke-MicoPullPushPR.Tests.ps1",
+    "docs/evidence/repo_gits_pull_push_pr/MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093.json"
   ],
-  "allowlist": [
-    "A01",
-    "A02",
-    "A03",
-    "A03�,
-    "A05",
-    "A06"
-  ],
-  "description": "MICO-JDEQ Repo-GITS Pull/Push Controller Manifest",
-  "status": "PROPOSAL_PENDING_REVIEW"
+  "controller_actions": ["Status", "Fetch", "Pull", "SyncFeatureFromMain", "PushPR"],
+  "execution_gate": "REQUIRED",
+  "status": "READY_FOR_RUNTIME_VERIFICATION",
+  "governance_bindings": {
+    "MJD-DC-S-03": "MJD-GOV-20261204-074-DOLA-EDITION",
+    "system_role": "AG-07_TECHNICAL_EXECUTOR (MICO-JDEQ)",
+    "authority": "L0_ISWAN_JUMAN_PANCORO",
+    "work_ethic_mode": "Buku Kode Etik & Aturan Kerja",
+    "MJD-Enterprise-Standard-Personalisasi-Agen": "v1.0 (13 Unit = 9 Macro Blocks + 4 Micro Cognitive Modules, 6 peran baku terkunci, modul domain berstatus SANDBOXED_DOMAIN_WORKER_UNDER_GATEWAY, label epistemik: FACT, BY_EVIDENCE_PASTE, REPORTED, INFERRED, UNKNOWN, BLOCKED)"
+  },
+  "asi_100_correlation_matrix": {
+    "items_1_4": "Recursive Self-Improvement & Discovery Loops (arXiv:2412.16468, 2507.18074, 2611.32384, 2609.11873) -> SPDCCA Survey-Prevent-Detect-Classify-Correct-Audit loop",
+    "items_5_9": "Deterministic Containment & Institutional AI Governance (arXiv:2605.09045, 2601.10599, 2610.30445, 2508.18765, 2509.24065) -> G0-G4 gates, zero-mutation default, air-gapped L4 vault",
+    "items_10_13": "Multi-Agent Orchestration & Estafet Pipelines (arXiv:2601.13671, 2505.19591, Bernstein) -> L0 -> JARVIS -> DOLA -> AG-03 -> AG-07 -> AG-04/AG-06 -> L0",
+    "items_14_16": "Distributed GPU Compute Offload (llm-d, distributed-inference-vllm) -> Hybrid Edge-Cloud offload with SHA-256 return artifacts",
+    "items_17_22": "Advisor vs. Planner Separation (Synaptic Lens, AOP arXiv:2410.02189, TodoEvolve, PDDL) -> AG-002 Advisor vs AG-03 Planner vs AG-07 Executor",
+    "items_23_28": "Governed SSOT Long-Term Memory & Mnemonic Sovereignty (arXiv:2610.30698, MemClaw, SSGM, arXiv:2604.16548) -> NODE-01 PC-i5 L1-L7 SSOT and append-only CHAIN.jsonl",
+    "items_29_30": "Multi-Agent Failure Diagnostics & Gateway Traffic Governance (arXiv:2503.13657, Solo.io) -> Gateway routing and strict schema contracts",
+    "items_31_35": "Agentic PR Concurrency & Merge Conflict Prevention (arXiv:2607.04697, 2509.14745, 2601.17581) -> Feature branch isolation, merge-tree pre-check, PR-only main",
+    "items_36_45": "Action Firewalls, Git Worktree Isolation & Human-Gated Control Planes (cordum, LoopTroop, agentgeex, EDDI, fractal) -> MICO_L0_EXECUTION_APPROVED + ExpectedChangeOrderId firewall",
+    "items_46_100": "Heterogeneous Edge-Cloud Offload, MCP/A2A Reference Servers, Neuro-Symbolic Formal Verification, World Models Simulative Planning, Neuromorphic Edge Efficiency, Tailscale Homelab IaC/GitOps & SWE Benchmarks -> Enforced via 5-node topology, AST/JSON deterministic checks, and isolated fixture suites"
+  }
 }
