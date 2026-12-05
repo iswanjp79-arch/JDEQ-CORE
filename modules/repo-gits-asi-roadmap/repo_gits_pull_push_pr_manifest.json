@@ -1,0 +1,19 @@
+{
+  "manifest_id": "MJD-REPO-GITS-PUML-PUSH-PR-093",
+  "task_id": "MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093",
+  "governance_refs": [
+    "MJD-GOV-EXECUTOR-PROTOCOL-001",
+    "MJD-L7-S-002",
+    "MJD-DC-S-03"
+  ],
+  "allowlist": [
+    "A01",
+    "A02",
+    "A03",
+    "A03�,
+    "A05",
+    "A06"
+  ],
+  "description": "MICO-JDEQ Repo-GITS Pull/Push Controller Manifest",
+  "status": "PROPOSAL_PENDING_REVIEW"
+}
