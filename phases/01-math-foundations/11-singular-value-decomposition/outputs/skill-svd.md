@@ -1,15 +1,17 @@
-# SKILL: SINGULAR VALUE DECOMPOSITION
+# Skill: Singular Value Decomposition
 
-## 1. Purpose
-Panduan pemilihan metode SVD untuk Phase 01 Lesson 11.
+## Overview
+SVD factorizes any matrix A into U * Sigma * V^T. Diagonal entries of Sigma are singular values sorted descending.
 
-## 2. Method Selection
-- **Full SVD**: Best for exact factorization. Use when computational resources permit and all singular values are needed.
-- **Truncated SVD / Power Iteration**: Best for large sparse matrices and low-rank approximations. Matrix-free power iteration avoids explicit $A^T A$ computation.
-- **Pseudoinverse (Moore-Penrose)**: Use for solving linear systems that are rank-deficient or non-square.
-- **PCA via SVD**: Standard approach for dimensionality reduction on centered data.
-- **LSA (Latent Semantic Analysis)**: Use SVD on term-document matrices to uncover latent semantic structures.
+## Eckart-Young Theorem
+Rank-k truncation minimizes ||A - A_k||_F among all rank-k matrices.
 
-## 3. Hyperparameter Tuning
-- **k (rank)**: Balance between information retention and noise reduction.
-- **tolerance**: Determines convergence criteria for power iteration.
+## Condition Number
+kappa(A) = sigma_max / sigma_min. Large kappa indicates numerical instability.
+
+## Applications
+- Low-rank compression of telemetry matrices
+- Noise reduction via rank-1 Hankel approximation
+- Pseudoinverse for least squares
+- PCA equivalence: right singular vectors are principal components
+- Latent Semantic Analysis (LSA) for text retrieval
