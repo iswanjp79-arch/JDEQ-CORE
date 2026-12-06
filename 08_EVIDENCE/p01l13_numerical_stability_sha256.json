@@ -1,0 +1,11 @@
+{
+    "doc_id": "MJD-TC-20261207-AG07-P01L13-VSCODE-106-REV8",
+    "timestamp_utc": "2026-12-06T18:23:28Z",
+    "artifacts": {
+        "phases/01-math-foundations/13-numerical-stability/code/numerical.py": "566b0a42ba7615d186613b15231b3f428b777c91cf22106520cdffa766ddebab",
+        "phases/01-math-foundations/13-numerical-stability/code/numerical.ts": "0dac384be45459586280597517ca22c2669cbedd2c2343537b376f2d54f6d39e",
+        "phases/01-math-foundations/13-numerical-stability/outputs/prompt-numerical-debugger.md": "5b133c92b1c051d137b41a78fda24b381ea2b0598adb6df0e319ff73ecf8cd8f",
+        "docs/PHASE01_LESSON13_NUMERICAL_STABILITY_ASI.md": "acc85d47980cdcb318162483ead73f4893245211d2da241f3a1723d20b9e85a8",
+        "tests/test_numerical.py": "534fee4d01fe63158033c5612efd4e70b13a1c3cbdeef4c648b7ca0aee9a1c7f"
+    }
+}
