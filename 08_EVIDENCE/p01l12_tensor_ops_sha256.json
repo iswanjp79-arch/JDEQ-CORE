@@ -1,0 +1,13 @@
+{
+  "doc_id": "MJD-TC-20261207-AG07-P01L12-PLUGPLAY-104-REV2",
+  "timestamp_utc": "2026-12-06T17:32:08Z",
+  "baseline_main_full_sha": "acbe1550e3881adb93faa34ac179b44b1a9a3765",
+  "artifacts": {
+    "phases/01-math-foundations/12-tensor-operations/code/tensors.py": "a2b8dca526c4108aa8ff54c7d4e3c669ee3ec96b171cc1d8e1ab32655bf8bf18",
+    "phases/01-math-foundations/12-tensor-operations/outputs/prompt-tensor-shapes.md": "69437dbd946df63a5003fe82fcd2fafdbdc02e8da15a3dc5bc4e8635abe53d8a",
+    "docs/PHASE01_LESSON12_TENSOR_OPS_ASI.md": "ad8ce3b0f3d29cc8236fa98a8a0cd4f8e27beeb1b854a141e1e4a7c021e25519",
+    "phases/01-math-foundations/12-tensor-operations/code/tensors.ts": "8f47357f7856a613d48f2df73353e2126769b5f862c24be4b2191fadd35fccd8",
+    "phases/01-math-foundations/12-tensor-operations/outputs/prompt-tensor-debugger.md": "89464beb3a3ed6414e597a5e909fde463b84593741ef13265a7dfc8d71a8cf4d",
+    "tests/test_tensors.py": "ea545bbf69bbf9b50c69ede9e889d04a6e93ca2ebe0ff39398c90c9bf8120f4d"
+  }
+}
