@@ -1,0 +1,11 @@
+{
+    "doc_id": "MJD-TC-20261207-AG07-P01L14-VSCODE-107",
+    "timestamp_utc": "2026-12-06T18:43:52Z",
+    "artifacts": {
+        "phases/01-math-foundations/14-norms-and-distances/code/distances.py": "1e60822ae6c0f1daa5c87aaed9b4dc4d63a80acb42c6067cd4046174911b3a69",
+        "phases/01-math-foundations/14-norms-and-distances/code/distances.ts": "483412f9e8e1b8710581bbf51cb9e37d6cb019629ef35ced445de8cfb23bf1d8",
+        "phases/01-math-foundations/14-norms-and-distances/outputs/prompt-distance-chooser.md": "2fb3c861ff9d2168f34e635065ef7444bdb58d2bdb355a6625aa6b64761381e4",
+        "docs/PHASE01_LESSON14_NORMS_AND_DISTANCES_ASI.md": "ebb6fc435668a033ab2dd56b1ca7910b74399c48862935c3455225e1f3e5b7fb",
+        "tests/test_distances.py": "abb99f9ca200ce4cf3a5058faaa7471e1e006f60c9d879d9c56ed7ba70f1bf24"
+    }
+}
