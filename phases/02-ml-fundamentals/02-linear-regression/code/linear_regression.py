@@ -22,17 +22,14 @@ class LinearRegression:
         m = len(y)
         preds = self.w * X + self.b
         with np.errstate(over='ignore', invalid='ignore'):
-            cost = (1/(2*m)) * np.sum((preds - y)**2)
-        return cost
+            return (1/(2*m)) * np.sum((preds - y)**2)
 
     def compute_gradients(self, X, y):
         X, y = self._validate(X, y)
         m = len(y)
         preds = self.w * X + self.b
         err = preds - y
-        dw = (1/m) * np.sum(err * X)
-        db = (1/m) * np.sum(err)
-        return dw, db
+        return (1/m) * np.sum(err * X), (1/m) * np.sum(err)
 
     def fit(self, X, y):
         X, y = self._validate(X, y)
@@ -79,9 +76,7 @@ class LinearRegressionNormal:
         return self.w * np.asarray(X, dtype=float) + self.b
 
 class MultipleLinearRegression:
-    def __init__(self, lr=0.01, epochs=1000):
-        self.lr = lr
-        self.epochs = epochs
+    def __init__(self):
         self.w = None
         self.b = 0.0
         self.mean_x = None
@@ -104,7 +99,6 @@ class MultipleLinearRegression:
         Xs = (X - self.mean_x) / self.std_x
         ys = (y - self.mean_y) / self.std_y
         
-        # FIX: Menggunakan Normal Equation (lstsq) agar eksak dan konvergen sempurna
         Xs_b = np.c_[np.ones((len(Xs), 1)), Xs]
         theta, _, _, _ = np.linalg.lstsq(Xs_b, ys, rcond=None)
         self.b = theta[0]
@@ -113,7 +107,6 @@ class MultipleLinearRegression:
 
     def get_original_params(self):
         w_orig = (self.std_y / self.std_x) * self.w
-        # FIX: Menambahkan std_y * self.b untuk de-normalisasi intersep yang sempurna
         b_orig = self.mean_y - np.sum(w_orig * self.mean_x) + self.std_y * self.b
         return w_orig, b_orig
 
