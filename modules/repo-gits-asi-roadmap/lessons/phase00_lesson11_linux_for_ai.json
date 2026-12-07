@@ -1,0 +1,214 @@
+{
+  "document_control": {
+    "doc_id": "MJD-TC-20261205-AG03-LESSON11-LINUX-FOR-AI-096",
+    "title": "Phase 00 Lesson 11 - Linux for AI",
+    "version": "1.0.0",
+    "classification": "PROPOSAL_PENDING_REVIEW",
+    "planner": "AG-03",
+    "gateway": "AG-002",
+    "executor": "AG-07",
+    "auditors": ["AG-04", "AG-06"],
+    "governance": "AG-02",
+    "authority": "L0",
+    "authority_status": "PROPOSED_PENDING_L0_RATIFICATION",
+    "protocol": ["MJD-DC-S-03", "MJD-DC-S-04"],
+    "execution_mode": "DISCUSSION_ONLY_ZERO_MUTATION"
+  },
+  "course": {
+    "phase": "Phase 00",
+    "lesson_number": 11,
+    "lesson_title": "Linux for AI",
+    "lesson_type": "Learn",
+    "prerequisites": ["Phase 00 Lesson 01"],
+    "estimated_duration_minutes": 30,
+    "learning_objectives": [
+      "Navigate Linux filesystem and perform essential CLI operations",
+      "Manage file permissions and ownership with chmod and chown",
+      "Inspect and install approved system packages using apt",
+      "Operate and monitor Linux processes and systemd services",
+      "Inspect disk, cache and GPU resources",
+      "Transfer approved files through SSH, SCP and rsync",
+      "Maintain persistent remote terminal sessions through tmux",
+      "Understand WSL2 and macOS-to-Linux compatibility differences"
+    ]
+  },
+  "source_material": {
+    "filesystem": {
+      "root": "/",
+      "directories": [
+        {"path":"/home","purpose":"User workspaces and project files"},
+        {"path":"/tmp","purpose":"Temporary files; contents may be cleared"},
+        {"path":"/usr","purpose":"System programs and libraries"},
+        {"path":"/etc","purpose":"System configuration"},
+        {"path":"/var/log","purpose":"System and service logs"},
+        {"path":"/mnt","purpose":"Mounted filesystems and WSL Windows mounts"},
+        {"path":"/media","purpose":"Removable and mounted media"},
+        {"path":"/proc","purpose":"Virtual process and kernel information"},
+        {"path":"/sys","purpose":"Virtual kernel and device information"}
+      ]
+    },
+    "essential_commands": {
+      "navigation": ["pwd","ls","ls -la","cd"],
+      "files_and_directories": ["mkdir -p","cp -r","mv","rm","rm -rf"],
+      "reading": ["cat","head","tail -f","less"],
+      "search": ["grep -ri","find -name","find -size"]
+    },
+    "permissions": {
+      "inspection": ["ls -l","whoami","id"],
+      "file_modes": [
+        {"command":"chmod +x","purpose":"Add executable permission"},
+        {"command":"chmod 755","purpose":"Owner read/write/execute; group and others read/execute"},
+        {"command":"chmod 644","purpose":"Owner read/write; group and others read"},
+        {"command":"chown","purpose":"Change file ownership"}
+      ],
+      "privilege": ["sudo","sudo su"],
+      "policy": "Least privilege; use sudo only for explicitly authorized operations"
+    },
+    "packages": {
+      "manager": "apt",
+      "read_only_commands": ["apt list --installed","apt-cache policy"],
+      "installation_examples": ["build-essential","git","curl","wget","tmux","htop","unzip","python3-venv"],
+      "installation_requires_separate_authorization": true
+    },
+    "processes": {
+      "process_tree_example": ["systemd PID 1","sshd","bash","python train.py"],
+      "inspection_commands": ["ps aux","ps -eo pid,ppid,comm,args","htop","nvidia-smi"],
+      "signals": [
+        {"signal":"SIGINT","typical_exit_code":130,"source":"Terminal interrupt such as Ctrl+C"},
+        {"signal":"SIGTERM","purpose":"Graceful process termination"},
+        {"signal":"SIGKILL","number":9,"purpose":"Forced termination; last resort"}
+      ],
+      "service_manager": "systemd",
+      "service_commands": ["systemctl start","systemctl stop","systemctl restart","systemctl status","systemctl enable"]
+    },
+    "disk_and_cache": {
+      "inspection_commands": ["df -h","du -sh","du -h --max-depth=1","pip cache dir","pip cache info"],
+      "cleanup_examples_requiring_separate_authorization": ["pip cache purge","sudo apt clean","rm -rf"],
+      "default_policy": "READ_ONLY_INSPECTION"
+    },
+    "network_and_transfer": {
+      "download_tools": ["wget","curl"],
+      "transfer_tools": ["ssh","scp","rsync"],
+      "rsync_preview": "rsync -avzn",
+      "rsync_live": "Requires preview review and explicit confirmation",
+      "port_forwarding": "ssh -L",
+      "documentation_ip": "203.0.113.50"
+    },
+    "persistent_sessions": {
+      "tool": "tmux",
+      "commands": ["tmux new -s","tmux ls","tmux attach -t","tmux kill-session -t"],
+      "detach_keys": "Ctrl+B then D",
+      "vertical_split": "Ctrl+B then %",
+      "horizontal_split": "Ctrl+B then double quote"
+    },
+    "windows_hybrid_bridge": {
+      "technology": "WSL2",
+      "distribution": "Ubuntu-24.04",
+      "windows_mount": "/mnt/c/",
+      "gpu_passthrough": "Windows-side NVIDIA driver",
+      "linux_nvidia_driver_install_inside_wsl": "NOT_RECOMMENDED_FOR_STANDARD_WSL2_GPU_PASSTHROUGH"
+    },
+    "macos_linux_differences": [
+      "brew versus apt","GUI open versus headless CLI","pbcopy/pbpaste versus no default SSH clipboard",
+      "zshrc versus bashrc","/opt/homebrew versus /usr/bin and /usr/local/bin",
+      "sed -i \u0027\u0027 versus sed -i","case-insensitive versus case-sensitive filesystem behavior","CRLF versus LF line endings"
+    ]
+  },
+  "asi_development_roadmap": {
+    "wbs_phases": [
+      {"phase":"A","name":"Foundation and SSOT","weight_percent":15,"deliverables":["Linux host identity contract","Filesystem and mount survey","Permission and privilege baseline","Read-only diagnostic preflight"]},
+      {"phase":"B","name":"Toolchain Core","weight_percent":25,"deliverables":["Essential CLI operational reference","Permission and ownership procedure","APT package inventory and setup plan","Bash and shell line-ending verification"]},
+      {"phase":"C","name":"Hybrid Edge-Cloud AI Compute","weight_percent":20,"deliverables":["Cloud GPU box preparation SOP","SSH and SCP procedure","Rsync preview and controlled transfer","tmux persistent session procedure","WSL2 Windows-to-Linux bridge"]},
+      {"phase":"D","name":"Integration and Verification","weight_percent":25,"deliverables":["Linux host and OS release validation","Filesystem permission and disk validation","GPU and Python process inspection","Cache footprint observation","CRLF anomaly detection","Safe transfer verification"]},
+      {"phase":"E","name":"Commissioning and Handover","weight_percent":15,"deliverables":["Linux operations SOP","Preflight evidence","GATE_04 audit package","DOLA governance review","L0 acceptance decision"]}
+    ],
+    "progress_factors": {"NOT_STARTED":0.0,"IN_PROGRESS":0.0,"IMPLEMENTED":0.5,"VERIFIED":0.8,"ACCEPTED":0.9,"COMMISSIONED":1.0},
+    "repo_pyramids": [
+      {"id":"P1_Identity","mapping":"Host identity, OS release, user context, filesystem, mount and process identity"},
+      {"id":"P2_Lineage","mapping":"Command provenance, process parentage, logs, file transfer and evidence lineage"},
+      {"id":"P3_Semantic","mapping":"Linux filesystem semantics, permission bits, signals, package manager and service lifecycle"},
+      {"id":"P4_Succession","mapping":"tmux sessions, SSH reconnect, WSL2 bridge, recovery and repeatable cloud GPU setup"}
+    ],
+    "gits_engines": [
+      {"id":"G1_Identity","mapping":"Host, user, shell, process and remote endpoint identity"},
+      {"id":"G2_Integrity","mapping":"Permission inspection, CRLF detection, transfer preview and SHA-256 verification"},
+      {"id":"G3_Governance","mapping":"Least privilege, command allowlists, forbidden surfaces and explicit human authorization"},
+      {"id":"G4_Recovery","mapping":"tmux reattach, graceful process shutdown, log inspection and verified transfer recovery"}
+    ]
+  },
+  "platform_contract": {
+    "pc_i5": {"platform":"WINDOWS","local_shell":"POWERSHELL_7","linux_bridge":"WSL2","distribution":"Ubuntu-24.04","windows_ssot":"D:\\\\MICO_SSOT\\\\MARKAS_PUSAT_LOKAL","repository":"D:\\\\MICO_SSOT\\\\JDEQ-CORE","max_parallel_jobs":1,"windows_nvidia_driver_owns_wsl_gpu_passthrough":true},
+    "linux_cloud_gpu": {"platform":"UBUNTU_LINUX","preferred_shell":"BASH","persistent_terminal":"TMUX","gpu_monitoring":["nvidia-smi","htop"],"package_manager":"apt"},
+    "macos": {"package_manager":"brew","default_shell_reference":"zsh","linux_remote_shell":"bash"},
+    "documentation_network": {"test_net_ip":"203.0.113.50","usage":"DOCUMENTATION_ONLY"}
+  },
+  "literature_grounding": {
+    "evidence_basis": "L0_SUPPLIED_100_ITEM_LITERATURE_VAULT",
+    "items": [
+      {"reference":"arXiv:2510.21236","theme":"Securing AI Agent Execution","application":"Host isolation, least privilege and controlled process/filesystem access"},
+      {"reference":"arXiv:2604.23425","theme":"When the Agent Is the Adversary","application":"Treat shell and filesystem boundaries as deterministic containment controls"},
+      {"reference":"arXiv:2605.09045","theme":"Containment Verification","application":"Framework-level enforcement rather than relying only on agent instruction compliance"},
+      {"reference":"arXiv:2504.03668","theme":"Distributed Foundation Model Inference at the Edge","application":"Workload placement across heterogeneous local and remote compute"},
+      {"reference":"arXiv:2501.11557","theme":"Privacy-Aware Offloading and Resource Management","application":"Cloud offload decisions with privacy and resource constraints"},
+      {"reference":"GitHub: KempnerInstitute/distributed-inference-vllm","theme":"Distributed inference recipes","application":"Reproducible Linux GPU host operation"},
+      {"reference":"GitHub: llm-d","theme":"Distributed LLM inference","application":"Remote compute orchestration reference"},
+      {"reference":"GitHub: 2color/homelab-ansible","theme":"Homelab Ansible and Tailscale","application":"Repeatable host configuration and network boundary"},
+      {"reference":"GitHub: east4ming/homelab2","theme":"Tailscale and infrastructure-as-code","application":"Zero-trust connectivity and controlled infrastructure provisioning"},
+      {"reference":"arXiv:2610.30698","theme":"Governance-state corruption in long-term agent memory","application":"Separate mutable operational state from trusted evidence"},
+      {"reference":"arXiv:2603.11768","theme":"Governing evolving memory in LLM agents","application":"Keep mutable working state separate from append-only audit history"}
+    ]
+  },
+  "security_contract": {
+    "execution_default": "READ_ONLY",
+    "least_privilege": true,
+    "sudo_requires_explicit_authorization": true,
+    "apt_install_requires_separate_authorization": true,
+    "rm_rf": "HIGH_RISK_REQUIRE_PATH_VERIFICATION_ALLOWLIST_AND_HUMAN_CONFIRMATION",
+    "kill_9": "HIGH_RISK_REQUIRE_PID_VERIFICATION_AND_HUMAN_CONFIRMATION",
+    "rsync": {"dry_run_required":true,"dry_run_flags":"-avzn","live_transfer_requires_explicit_confirmation":true,"delete_option_prohibited":true},
+    "documentation_ip": "203.0.113.50",
+    "no_real_host_or_user_identifiers_in_templates": true,
+    "no_passwords_or_private_keys_in_repository": true,
+    "forbidden_paths": ["03_VAULT_KEYS","04_L4_DATA_VAULT",".env","*.key","~/.ssh/id_*","CHAIN.jsonl.bak_086_dup"],
+    "protected_nodes": {"NODE-05":"LOCKED_CLOSED_NO_TOUCH"},
+    "rclone": "STORAGE_FREEZE_READ_ONLY",
+    "systemd_service_changes": "REQUIRES_SEPARATE_AUTHORIZATION",
+    "firewall_and_network_changes": "REQUIRES_SEPARATE_AUTHORIZATION",
+    "no_shell_command_should_dump_all_environment_variables": true
+  },
+  "baseline_evidence": {
+    "main_sha": "fd5beee2d348c770c02f0485a7581a8e80c277cb",
+    "main_short_sha": "fd5beee",
+    "latest_merged_pr": 7,
+    "lesson09_merged_to_main": false,
+    "lesson10_branch": "feat/phase-00-terminal-shell-095",
+    "lesson10_commit_sha": "1eb232eded3260ed5bff4cf429451e21a5b2b74b",
+    "lesson10_pr": 8,
+    "lesson10_status": "VERIFICATION_OK_PROPOSAL_PUSHED_PENDING_GATE_04",
+    "lesson10_bash_validation": "BASH_RUNTIME_CHECK_UNAVAILABLE",
+    "l6_tail_event_hash": "9067b93e99eb0e1acfaf15717689016350943ead891aea943f1ee7dae7f7a4d6",
+    "l6_reconciliation_task": "MJD-TC-20261204-AG07-LESSON08-CHAIN-REPAIR-091",
+    "l6_reconciliation_status": "RECONCILED_PENDING_REVIEW",
+    "l6_protected_backup": "CHAIN.jsonl.bak_086_dup",
+    "l6_protected_backup_sha256": "fb0f77c6d7ec0632d01cabb11ad38fc6577ac50b1d83d17e34a190228405afdd",
+    "main_branch_protection": "NOT_PROTECTED_IN_SUPPLIED_GITHUB_SCREENSHOT",
+    "evidence_basis": "USER_SUPPLIED_TERMINAL_AND_GITHUB_UI"
+  },
+  "artifact_allowlist": [
+    "modules/repo-gits-asi-roadmap/lessons/phase00_lesson11_linux_for_ai.json",
+    "modules/repo-gits-asi-roadmap/code/linux_gpu_box_preflight.sh",
+    "docs/linux_for_ai_operations_sop.md"
+  ],
+  "governance": {
+    "change_order_for_task096": "NOT_SUPPLIED",
+    "execution_approval_required": true,
+    "gate04_required": true,
+    "dola_review_required": true,
+    "l0_final_decision_required": true,
+    "auto_merge": "CONDITIONAL_ONLY_AFTER_BRANCH_PROTECTION_AND_ALL_APPROVAL_GATES",
+    "direct_main_push": false,
+    "direct_main_mutation": false,
+    "append_l6_only_after_task091_reconciliation_acceptance": true
+  },
+  "status": "PROPOSAL_PENDING_REVIEW"
+}
