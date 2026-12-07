@@ -1,7 +1,8 @@
 {
-  "task_id": "MJD-TC-20261208-AG07-P02L02-LINREG-FIX",
+  "task_id": "MJD-TC-20261208-AG07-P02L02-LINREG-FINAL-FIX",
   "artifact": "linear_regression.py",
-  "sha256": "e158be4e23d0078555316b4d7ccb255e2f1cd81aa2f6649392e235d31801f27f",
+  "sha256": "4ef0ce1bb3ed8096bd6a2ab3915eb33c3452cde57e36321134218eccdd12e57e",
+  "edic_001_status": "MISSING",
   "status": "COMPLETED_PENDING_REVIEW",
-  "timestamp_utc": "2026-12-07T21:04:33Z"
+  "timestamp_utc": "2026-12-07T21:10:34Z"
 }
