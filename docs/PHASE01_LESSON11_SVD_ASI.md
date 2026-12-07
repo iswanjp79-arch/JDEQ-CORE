@@ -1,10 +1,23 @@
-# PHASE 01 LESSON 11: SINGULAR VALUE DECOMPOSITION (ASI MAPPING)
+# Phase 01 Lesson 11: Singular Value Decomposition ASI
 
-## 1. Latent State Compression
-SVD provides the optimal low-rank approximation of a matrix. In ASI architectures, this allows the agent to compress vast amounts of latent state data (e.g., embeddings, sensory streams) while preserving the most critical structural information (largest singular values).
+## Objective
+Implement SVD from scratch (Python + Julia) for MICO-JDEQ math foundations.
 
-## 2. Noise Filtering
-By truncating small singular values, SVD acts as a noise filter. In MICO-JDEQ, this can be applied to clean telemetry data from edge nodes before it reaches the central SSOT.
+## Core Theorems
+- A = U Sigma V^T with orthogonal U, V and diagonal Sigma
+- Eckart-Young-Mirsky: optimal low-rank approximation
+- Moore-Penrose pseudoinverse: A+ = V Sigma+ U^T
 
-## 3. Invariant Boundary
-SVD operates strictly on numerical matrices. It processes derived numerical representations, not the raw canonical SSOT data structures.
+## MICO-JDEQ Correlation
+- Agent Memory: compress embedding matrices via rank-k SVD
+- Telemetry Noise Filtering: rank-1 Hankel approximation
+- Governance: do NOT compress L4 Vault raw evidence; only derived telemetry
+
+## REPO 4 Pyramids
+Foundation (SVD math) -> Infrastructure (from-scratch impl) -> Application (PCA/LSA) -> Governance
+
+## GITS 4 Engines
+Engine 1 (Ingest): raw matrices from telemetry
+Engine 2 (Transform): SVD factorization
+Engine 3 (Compress): rank-k truncation
+Engine 4 (Emit): manifest + SHA-256 evidence
