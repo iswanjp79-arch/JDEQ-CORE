@@ -1,4 +1,8 @@
-# Phase 02 - Lesson 05: Support Vector Machines (SVM)
+# Phase 02 - Lesson 05: Support Vector Machines (SVM) [R1]
 
-Implementasi from-scratch Linear Support Vector Machine (SVM) menggunakan Hinge Loss dan Stochastic Gradient Descent (SGD).
-Mendukung klasifikasi biner (label -1 dan 1) dengan regularisasi L2.
+Implementasi from-scratch **Pure Python** (tanpa library eksternal) untuk:
+1. Berbagai fungsi kernel (Linear, Polynomial, RBF).
+2. Fungsi kerugian (Hinge Loss, Logistic Loss).
+3. Perhitungan lebar margin dan identifikasi Support Vectors.
+4. `LinearSVM` (Klasifikasi biner -1, 1 dengan SGD).
+5. `LinearSVR` (Regresi Support Vector).
