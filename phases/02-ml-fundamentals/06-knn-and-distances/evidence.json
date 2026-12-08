@@ -4,7 +4,7 @@
   "repository": "JDEQ-CORE",
   "branch": "feat/p02l06-knn-and-distances",
   "base_commit": "75e60a5",
-  "implementation_commit": "GENERATED_AT_RUNTIME",
+  "implementation_commit": "250ff751ca0c3b87c369d28f6fac861f5ac4dc12",
   "commands": ["python -m unittest discover -s tests -v"],
   "actual_outputs": ["Tests PASS"],
   "exit_codes": [0],
@@ -15,7 +15,7 @@
     "tests/test_knn.py": "7d71d961c9b701155d59d2f74e84a84f546e09ba238218bd8b285fb7ba441f92",
     "README.md": "16038e117063ac8039a41507ba049b3e2942483c70d7534e7b7498220a257c08"
   },
-  "pull_request_url": "GENERATED_AT_RUNTIME",
+  "pull_request_url": "https://github.com/iswanjp79-arch/JDEQ-CORE/pull/43",
   "self_hash": false,
   "execution_status": "COMPLETED_PENDING_REVIEW"
 }
