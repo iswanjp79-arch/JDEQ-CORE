@@ -64,6 +64,8 @@ class TestUnsupervised(unittest.TestCase):
         with self.assertRaises(ValueError): gmm([[1]], 2)
         with self.assertRaises(ValueError): make_moons(1)
         with self.assertRaises(ValueError): make_blobs([])
+        with self.assertRaises(ValueError): make_blobs([[1, 2]], n_per_cluster=0)
+        with self.assertRaises(ValueError): make_blobs([[1, 2]], spread=-1)
 
 if __name__ == '__main__':
     unittest.main()

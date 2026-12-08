@@ -1,33 +1,49 @@
 import math
 import random
 
+def _validate_vector(v, name="vector"):
+    if not v: raise ValueError(f"{name} is empty")
+    for val in v:
+        if isinstance(val, bool) or not isinstance(val, (int, float)) or math.isnan(val) or math.isinf(val):
+            raise ValueError(f"{name} contains non-finite or invalid values")
+    if not math.isfinite(sum(v)):
+        raise ValueError(f"{name} sum is not finite")
+
+def _validate_matrix(X):
+    if not X: raise ValueError("Matrix is empty")
+    n_features = len(X[0])
+    if n_features == 0: raise ValueError("Features dimension is zero")
+    for row in X:
+        if len(row) != n_features: raise ValueError("Inconsistent dimensions")
+        _validate_vector(row, "row")
+
 def euclidean_distance(a, b):
-    if len(a) != len(b) or not a: raise ValueError("Vector lengths must match and be non-empty")
-    for v in a + b:
-        if isinstance(v, bool) or not isinstance(v, (int, float)) or math.isnan(v) or math.isinf(v):
-            raise ValueError("Vectors must contain finite numbers")
+    _validate_vector(a, "vector a")
+    _validate_vector(b, "vector b")
+    if len(a) != len(b): raise ValueError("Vector lengths mismatch")
     return math.sqrt(sum((x - y) ** 2 for x, y in zip(a, b)))
 
 def kmeans(data, k, max_iterations=100, tol=1e-6, seed=42):
-    if not data or not isinstance(k, int) or isinstance(k, bool) or k <= 0 or k > len(data):
-        raise ValueError("Invalid data or k")
-    if not isinstance(max_iterations, int) or max_iterations <= 0: raise ValueError("Invalid max_iterations")
+    _validate_matrix(data)
+    if not isinstance(k, int) or isinstance(k, bool) or k <= 0 or k > len(data):
+        raise ValueError("Invalid k")
+    if not isinstance(max_iterations, int) or isinstance(max_iterations, bool) or max_iterations < 1:
+        raise ValueError("Invalid max_iterations")
+    if isinstance(tol, bool) or not isinstance(tol, (int, float)) or tol < 0 or math.isnan(tol) or math.isinf(tol):
+        raise ValueError("Invalid tol")
     
     rng = random.Random(seed)
     centroids = [list(data[i]) for i in rng.sample(range(len(data)), k)]
     
-    assignments = [-1] * len(data)
     for _ in range(max_iterations):
         new_assignments = []
         for point in data:
             distances = [euclidean_distance(point, c) for c in centroids]
-            min_dist = min(distances)
-            new_assignments.append(distances.index(min_dist))
+            new_assignments.append(distances.index(min(distances)))
         
-        assignments = new_assignments
         new_centroids = []
         for i in range(k):
-            cluster_points = [data[j] for j in range(len(data)) if assignments[j] == i]
+            cluster_points = [data[j] for j in range(len(data)) if new_assignments[j] == i]
             if not cluster_points:
                 new_centroids.append(list(rng.choice(data)))
             else:
@@ -35,8 +51,7 @@ def kmeans(data, k, max_iterations=100, tol=1e-6, seed=42):
         
         shift = sum(euclidean_distance(c1, c2) for c1, c2 in zip(centroids, new_centroids))
         centroids = new_centroids
-        if shift < tol:
-            break
+        if shift < tol: break
             
     final_assignments = []
     for point in data:
@@ -46,6 +61,7 @@ def kmeans(data, k, max_iterations=100, tol=1e-6, seed=42):
     return final_assignments, centroids
 
 def compute_inertia(data, assignments, centroids):
+    _validate_matrix(data)
     if len(assignments) != len(data): raise ValueError("Length mismatch")
     inertia = 0.0
     for i, point in enumerate(data):
@@ -54,6 +70,7 @@ def compute_inertia(data, assignments, centroids):
     return inertia
 
 def silhouette_score(data, assignments):
+    _validate_matrix(data)
     if len(assignments) != len(data) or len(data) < 2: return 0.0
     unique_clusters = set(assignments)
     if len(unique_clusters) < 2: return 0.0
@@ -68,7 +85,6 @@ def silhouette_score(data, assignments):
             continue
             
         a = sum(euclidean_distance(point, p) for p in cluster_i_points) / len(cluster_i_points)
-        
         b = float('inf')
         for other_cluster in unique_clusters:
             if other_cluster == cluster_i: continue
@@ -83,7 +99,8 @@ def silhouette_score(data, assignments):
     return sum(scores) / len(scores)
 
 def find_best_k(data, max_k=10, seed=42):
-    if not data or not isinstance(max_k, int) or max_k < 1: raise ValueError("Invalid input")
+    _validate_matrix(data)
+    if not isinstance(max_k, int) or isinstance(max_k, bool) or max_k < 1: raise ValueError("Invalid max_k")
     upper_k = min(max_k, len(data))
     
     inertias = {}
@@ -98,23 +115,21 @@ def find_best_k(data, max_k=10, seed=42):
     return {"inertias": inertias, "silhouettes": silhouettes, "best_k_silhouette": best_k_sil}
 
 def dbscan(data, eps, min_samples):
-    if not data or eps <= 0 or not isinstance(min_samples, int) or min_samples < 1:
-        raise ValueError("Invalid params")
+    _validate_matrix(data)
+    if isinstance(eps, bool) or not isinstance(eps, (int, float)) or eps <= 0 or math.isnan(eps) or math.isinf(eps):
+        raise ValueError("Invalid eps")
+    if not isinstance(min_samples, int) or isinstance(min_samples, bool) or min_samples < 1:
+        raise ValueError("Invalid min_samples")
         
     n = len(data)
     labels = [-1] * n
     cluster_id = 0
     
     def region_query(point_idx):
-        neighbors = []
-        for i in range(n):
-            if euclidean_distance(data[point_idx], data[i]) <= eps:
-                neighbors.append(i)
-        return neighbors
+        return [i for i in range(n) if euclidean_distance(data[point_idx], data[i]) <= eps]
 
     for i in range(n):
         if labels[i] != -1: continue
-        
         neighbors = region_query(i)
         if len(neighbors) < min_samples:
             labels[i] = -1
@@ -122,12 +137,9 @@ def dbscan(data, eps, min_samples):
             labels[i] = cluster_id
             seeds = set(neighbors)
             seeds.discard(i)
-            
             while seeds:
                 current = seeds.pop()
-                if labels[current] == -1:
-                    labels[current] = cluster_id
-                
+                if labels[current] == -1: labels[current] = cluster_id
                 current_neighbors = region_query(current)
                 if len(current_neighbors) >= min_samples:
                     for n_idx in current_neighbors:
@@ -135,17 +147,22 @@ def dbscan(data, eps, min_samples):
                             labels[n_idx] = cluster_id
                             seeds.add(n_idx)
             cluster_id += 1
-            
     return labels
 
-def gmm(data, k, max_iterations=100, tol=1e-6, min_var=1e-6, seed=42):
-    if not data or k <= 0 or k > len(data): raise ValueError("Invalid input")
+def _fit_spherical_gmm(data, k, max_iterations=100, tol=1e-6, min_var=1e-6, seed=42):
+    _validate_matrix(data)
+    if not isinstance(k, int) or isinstance(k, bool) or k <= 0 or k > len(data): raise ValueError("Invalid k")
+    if not isinstance(max_iterations, int) or isinstance(max_iterations, bool) or max_iterations < 1: raise ValueError("Invalid max_iterations")
+    if isinstance(tol, bool) or not isinstance(tol, (int, float)) or tol < 0 or math.isnan(tol) or math.isinf(tol): raise ValueError("Invalid tol")
+    if isinstance(min_var, bool) or not isinstance(min_var, (int, float)) or min_var <= 0 or math.isnan(min_var) or math.isinf(min_var): raise ValueError("Invalid min_var")
+
     rng = random.Random(seed)
     n, d = len(data), len(data[0])
     
     weights = [1.0 / k] * k
     means = [list(data[i]) for i in rng.sample(range(n), k)]
     variances = [1.0] * k
+    resp = []
     
     for _ in range(max_iterations):
         resp = []
@@ -154,7 +171,9 @@ def gmm(data, k, max_iterations=100, tol=1e-6, min_var=1e-6, seed=42):
             for j in range(k):
                 dist_sq = sum((xi - mi) ** 2 for xi, mi in zip(x, means[j]))
                 exponent = max(-dist_sq / (2.0 * variances[j]), -500.0)
-                pdf = math.exp(exponent) / math.sqrt(2 * math.pi * variances[j])
+                # FIX: Correct d-dimensional Gaussian normalization
+                denom = (2.0 * math.pi * variances[j]) ** (d / 2.0)
+                pdf = math.exp(exponent) / denom
                 probs.append(weights[j] * pdf)
             
             total = sum(probs)
@@ -188,10 +207,20 @@ def gmm(data, k, max_iterations=100, tol=1e-6, min_var=1e-6, seed=42):
         weights, means, variances = new_weights, new_means, new_vars
         if shift < tol: break
         
-    final_assignments = [max(range(k), key=lambda j: resp[i][j]) for i in range(n)]
+    return means, weights, variances, resp
+
+def gmm(data, k, max_iterations=100, tol=1e-6, min_var=1e-6, seed=42):
+    means, weights, variances, resp = _fit_spherical_gmm(data, k, max_iterations, tol, min_var, seed)
+    final_assignments = [max(range(k), key=lambda j: resp[i][j]) for i in range(len(data))]
     return final_assignments, means, weights, resp
 
 def make_blobs(centers, n_per_cluster=50, spread=0.5, seed=42):
+    _validate_matrix(centers)
+    if not isinstance(n_per_cluster, int) or isinstance(n_per_cluster, bool) or n_per_cluster < 1:
+        raise ValueError("n_per_cluster must be an integer >= 1")
+    if isinstance(spread, bool) or not isinstance(spread, (int, float)) or math.isnan(spread) or math.isinf(spread) or spread < 0:
+        raise ValueError("spread must be a finite number >= 0")
+        
     rng = random.Random(seed)
     data, labels = [], []
     for i, c in enumerate(centers):
@@ -202,7 +231,9 @@ def make_blobs(centers, n_per_cluster=50, spread=0.5, seed=42):
     return data, labels
 
 def make_moons(n_samples=200, noise=0.1, seed=42):
-    if n_samples < 2: raise ValueError("n_samples must be >= 2")
+    if not isinstance(n_samples, int) or isinstance(n_samples, bool) or n_samples < 2: raise ValueError("n_samples must be an integer >= 2")
+    if isinstance(noise, bool) or not isinstance(noise, (int, float)) or math.isnan(noise) or math.isinf(noise) or noise < 0: raise ValueError("noise must be a finite number >= 0")
+        
     rng = random.Random(seed)
     n_top = n_samples // 2
     n_bot = n_samples - n_top
@@ -222,21 +253,25 @@ def make_moons(n_samples=200, noise=0.1, seed=42):
     return data, labels
 
 def detect_anomalies(data, eps=1.5, min_samples=5, gmm_k=3, prob_threshold=1e-4, seed=42):
-    if not data or prob_threshold < 0 or gmm_k > len(data): raise ValueError("Invalid params")
+    _validate_matrix(data)
+    if isinstance(prob_threshold, bool) or not isinstance(prob_threshold, (int, float)) or prob_threshold < 0 or math.isnan(prob_threshold) or math.isinf(prob_threshold): raise ValueError("Invalid prob_threshold")
+    if not isinstance(gmm_k, int) or isinstance(gmm_k, bool) or gmm_k <= 0 or gmm_k > len(data): raise ValueError("Invalid gmm_k")
     
     db_labels = dbscan(data, eps, min_samples)
     db_anom = [i for i, l in enumerate(db_labels) if l == -1]
     
-    _, means, weights, _ = gmm(data, gmm_k, seed=seed)
+    means, weights, variances, _ = _fit_spherical_gmm(data, gmm_k, seed=seed)
+    d = len(data[0])
+    
     gmm_densities = []
     for x in data:
         p = 0.0
         for j in range(gmm_k):
             dist_sq = sum((xi - mi) ** 2 for xi, mi in zip(x, means[j]))
-            exponent = max(-dist_sq / 2.0, -500.0) # assuming var=1 for density approx or use var_j
-            # we should use var_j from gmm result, but gmm returns (assignments, means, weights, responsibilities). 
-            # To be exact, we recompute using gmm's means and weights.
-            p += weights[j] * math.exp(exponent) / math.sqrt(2 * math.pi)
+            exponent = max(-dist_sq / (2.0 * variances[j]), -500.0)
+            denom = (2.0 * math.pi * variances[j]) ** (d / 2.0)
+            pdf = math.exp(exponent) / denom
+            p += weights[j] * pdf
         gmm_densities.append(p)
         
     gmm_anom = [i for i, p in enumerate(gmm_densities) if p < prob_threshold]
