@@ -4,21 +4,17 @@ import math
 import pickle
 import random
 import statistics
-from typing import Any
 
-# Mock tipe data agar Pylance diam saat sklearn tidak terpasang
-BaseEstimator: Any = object
-TransformerMixin: Any = object
+class BaseEstimator:
+    pass
 
-try:
-    from sklearn.base import BaseEstimator, TransformerMixin  # type: ignore
-except ImportError:
+class TransformerMixin:
     pass
 
 def set_seed(seed=42):
     random.seed(seed)
 
-class CustomTransformer(BaseEstimator, TransformerMixin):  # type: ignore
+class CustomTransformer(BaseEstimator, TransformerMixin):
     def __init__(self):
         self.mean_ = None
         self.std_ = None
@@ -57,14 +53,14 @@ class PipelineFromScratch:
             X_curr = trans.transform(X_curr)
         return self.steps[-1][1].predict(X_curr)
 
-class DummyEstimator(BaseEstimator):  # type: ignore
+class DummyEstimator(BaseEstimator):
     def fit(self, X, y):
         self.mean_y_ = sum(y) / len(y)
         return self
     def predict(self, X):
         return [self.mean_y_ for _ in X]
 
-class ColumnTransformer(BaseEstimator):  # type: ignore
+class ColumnTransformer(BaseEstimator):
     def __init__(self, num_cols, cat_cols):
         self.num_cols = num_cols
         self.cat_cols = cat_cols
