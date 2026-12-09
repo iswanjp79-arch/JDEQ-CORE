@@ -20,10 +20,9 @@ Imputasi Mean, Median, Mode (dengan perlindungan None), serta penambahan indikat
 Variance Thresholding, Korelasi Pearson, Mutual Information (MI), dan Pipeline Filter Selection.
 
 ## Latihan
-1. K-Means++ (P02L07)
-2. Hierarchical/Ward Dendrogram (P02L07)
-3. Anomaly Consensus (P02L07)
-*(Latihan spesifik P02L08 dapat dilihat pada dokumentasi internal)*
+1. **Domain Ratio & Feature Interactions**: Membuat fitur turunan rasio pada dataset perumahan (`make_housing_data`) seperti luas per kamar dan skor aksesibilitas stasiun, lalu mengukur perubahan korelasinya terhadap `harga_juta`.
+2. **Anti-Leakage Target Encoding Audit**: Membandingkan hasil `target_encode`, `fit_target_encode` + `transform_target_encode` (pada kategori baru/unknown), dan `leave_one_out_target_encode` pada data latih vs uji untuk membuktikan pencegahan kebocoran target.
+3. **Filter Selection Pipeline Sensitivity**: Menguji pengaruh ambang batas `var_threshold`, `corr_threshold`, dan `top_k` pada `select_features` terhadap stabilitas fitur terpilih dan skor `mutual_information`.
 
 ## Cara Menjalankan
 `python -m unittest discover -s tests -v`
