@@ -1,5 +1,12 @@
 # [TL1] Input Validation & Schema
-import math, random, pickle, hashlib, json, tempfile, os, unittest
+import hashlib
+import json
+import math
+import os
+import pickle
+import random
+import tempfile
+import unittest
 from collections import defaultdict
 
 def _validate_num(val, name):
