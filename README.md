@@ -2,7 +2,7 @@
 
 ```yaml
 DOC_ID: MJD-REPO-001-CORE
-STATUS: ACTIVE_GOVERNED_CONSOLIDATION (Baseline 3ce46ad)
+STATUS: ACTIVE_GOVERNED_CONSOLIDATION (main 5361ebd; GATE_04 menunggu ratifikasi L0)
 NODE_COUNT: 5
 MUTATION: PROHIBITED
 OWNER: L0
@@ -43,7 +43,7 @@ AUDITOR: Claude (AG-04) + Mistral
 
 ## 3. Struktur Folder Repo #1 (JDEQ-CORE)
 
-> **PROPOSED_BLUEPRINT — BUKAN pohon live.** Pohon ini adalah usulan blueprint, bukan representasi isi repo live. Repo live memiliki 10 folder live yang dilindungi ZERO-MUTATION dan dipetakan di `docs/folder_live_mapping.md`.
+> **PROPOSED_BLUEPRINT — BUKAN pohon live.** Pohon ini adalah usulan blueprint, bukan representasi isi repo live. Repo live memiliki 48 folder root (dihitung dari scan) yang dilindungi ZERO-MUTATION dan dipetakan di `docs/folder_live_mapping.md`.
 
 ```text
 JDEQ-CORE/
@@ -68,4 +68,4 @@ JDEQ-CORE/
 
 ## 4. Status
 
-`BLUEPRINT` — menunggu audit GATE_04 (Claude + Mistral) dan penerimaan L0 sebelum PR ke `main`.
+`AUDIT_AG04_SELESAI_PENDING_L0` - laporan: phases/00-foundation/gate04-audit/GATE04_AUDIT_REPORT.md. Status naik hanya setelah ratifikasi L0.

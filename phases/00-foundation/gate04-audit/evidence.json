@@ -1,0 +1,25 @@
+{
+  "task_id": "MJD-TC-20261209-AG04-GATE04-COMPLIANCE-AUDIT-001",
+  "timestamp_utc": "2026-12-09T13:03:20Z",
+  "base_commit": "5361ebd",
+  "branch": "fix/gate04-audit-remediation",
+  "hash_basis": "sha256 of git blob bytes (LF, as committed)",
+  "recommendation": "HOLD_WITH_REMEDIATION",
+  "baseline_sha256_at_main": {
+    "phases/00-foundation/asi-roadmap-toolchain/code/treel_indexer.py": "d2e46d18dbc48dbfab6fd06aa19f69b112a20ab9583e5ef5713a09deab94403f",
+    "phases/00-foundation/asi-roadmap-toolchain/scripts/Invoke-MicoPdccaPreflight.ps1": "f395b41b41d7562bdce1cef6501955385b182e4c983d907b3984eb69a19884ed",
+    "phases/00-foundation/asi-roadmap-toolchain/tests/test_treel_indexer.py": "0606f535a027451e79ff13372213cee58c160a7047e9ea56521115626aa63eaf",
+    "phases/00-foundation/tree-l-structural-audit/audit_report.md": "f9d8f51be49b10f04db61da7e552091b4dfe80cd194922ecfef98fd96090144c",
+    "phases/01-math-foundations/11-singular-value-decomposition/code/svd.py": "7ace2369a59d0b4f7e6f6a72107d5832047d71d25304524708ff002465b81f02",
+    "phases/00-foundation/edic-integration-guard/TASK_CARD_EDIC_001_SKELETON.md": "ba4c56f4d2db2954817e02d2978553d6a5b41b599ed701e92056672bac59ab96",
+    "README.md": "9bcc832a0c1ada73c184ae11256ef7bf8fea4696687ce8ec29820e8641e7fb72",
+    "docs/folder_live_mapping.md": "6f13e4d7ee13ae82ea20f54e58fae9421d5aeba578e0ed6bed337e4c4c1b0e7b"
+  },
+  "post_change_sha256_at_head": {
+    "README.md": "6c3d6b58a1a44368bf4fb155d253994cff3a4c3bc5bf7998670f9eb6eaf9bf55",
+    "docs/folder_live_mapping.md": "ec72e44340c95f0761793d19ce10e6e6e938f7acbf899a5b1f05ea02095b9872",
+    "phases/00-foundation/gate04-audit/GATE04_AUDIT_REPORT.md": "81734f639b840b56fe62e8392a8bc17edd77d6043027f7fb47805226f8aab430"
+  },
+  "self_hash": false,
+  "status": "PENDING_L0_RATIFICATION"
+}
