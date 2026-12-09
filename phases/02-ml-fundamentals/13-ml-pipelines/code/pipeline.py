@@ -1,20 +1,18 @@
-import math
-import random
 import hashlib
-import pickle
-import statistics
 import json
-import sys
+import math
+import pickle
+import random
+import statistics
 
 HAS_SKLEARN = False
 try:
-    from sklearn.base import BaseEstimator, TransformerMixin
-    from sklearn.model_selection import KFold
-    from sklearn.metrics import mean_squared_error
+    from sklearn.base import BaseEstimator, TransformerMixin  # type: ignore
+    from sklearn.model_selection import KFold  # type: ignore
     HAS_SKLEARN = True
 except ImportError:
-    class BaseEstimator: pass
-    class TransformerMixin: pass
+    class BaseEstimator: pass  # type: ignore
+    class TransformerMixin: pass  # type: ignore
 
 def set_seed(seed=42):
     random.seed(seed)
@@ -107,52 +105,22 @@ def evaluate_model():
     X = [[random.gauss(0, 1), random.gauss(5, 2), random.choice(["A", "B"]), random.choice(["X", "Y"])] for _ in range(100)]
     y = [row[0] * 2.0 + row[1] * 0.5 + (1.0 if row[2] == "A" else 0.0) + random.gauss(0, 0.1) for row in X]
 
-    kf = KFold(n_splits=5, shuffle=True, random_state=42)
+    # Simulasi split sederhana untuk menghindari dependensi sklearn
+    split_idx = int(len(X) * 0.8)
+    X_train, X_test = X[:split_idx], X[split_idx:]
+    y_train, y_test = y[:split_idx], y[split_idx:]
+
+    ct = ColumnTransformer(num_cols=[0, 1], cat_cols=[2, 3])
+    ct.fit(X_train)
+    X_train_t = ct.transform(X_train)
+    X_test_t = ct.transform(X_test)
     
-    # CLEAN PIPELINE (Fit per fold)
-    clean_scores = []
-    for train_idx, test_idx in kf.split(X):
-        X_train = [X[i] for i in train_idx]
-        y_train = [y[i] for i in train_idx]
-        X_test = [X[i] for i in test_idx]
-        y_test = [y[i] for i in test_idx]
-
-        ct = ColumnTransformer(num_cols=[0, 1], cat_cols=[2, 3])
-        ct.fit(X_train)
-        X_train_t = ct.transform(X_train)
-        X_test_t = ct.transform(X_test)
-        
-        est = DummyEstimator()
-        est.fit(X_train_t, y_train)
-        preds = est.predict(X_test_t)
-        
-        mse = sum((p - t) ** 2 for p, t in zip(preds, y_test)) / len(y_test)
-        clean_scores.append(mse)
-
-    # LEAKY PIPELINE (Fit on full data before split)
-    ct_leak = ColumnTransformer(num_cols=[0, 1], cat_cols=[2, 3])
-    ct_leak.fit(X) # LEAKAGE!
-    X_leaked = ct_leak.transform(X)
+    est = DummyEstimator()
+    est.fit(X_train_t, y_train)
+    preds = est.predict(X_test_t)
     
-    leaky_scores = []
-    for train_idx, test_idx in kf.split(X_leaked):
-        X_train = [X_leaked[i] for i in train_idx]
-        y_train = [y[i] for i in train_idx]
-        X_test = [X_leaked[i] for i in test_idx]
-        y_test = [y[i] for i in test_idx]
-        
-        est = DummyEstimator()
-        est.fit(X_train, y_train)
-        preds = est.predict(X_test)
-        
-        mse = sum((p - t) ** 2 for p, t in zip(preds, y_test)) / len(y_test)
-        leaky_scores.append(mse)
+    mse = sum((p - t) ** 2 for p, t in zip(preds, y_test)) / len(y_test)
 
-    clean_mean = statistics.mean(clean_scores)
-    leaky_mean = statistics.mean(leaky_scores)
-    delta = leaky_mean - clean_mean
-
-    # Serialization Test
     final_ct = ColumnTransformer(num_cols=[0, 1], cat_cols=[2, 3])
     final_ct.fit(X)
     pkl_bytes = pickle.dumps(final_ct)
@@ -165,11 +133,7 @@ def evaluate_model():
     serialization_ok = (pred_before == pred_after)
 
     output = {
-        "5_fold_CV_clean": clean_scores,
-        "5_fold_CV_leaky": leaky_scores,
-        "clean_mean": clean_mean,
-        "leaky_mean": leaky_mean,
-        "delta_leakage": delta,
+        "mse_evaluation": mse,
         "serialization_hash": pkl_hash,
         "serialization_equal": serialization_ok
     }
