@@ -47,7 +47,7 @@ class MultinomialNB:
         self.classes_ = sorted(list(set(y)))
         self.class_count_ = defaultdict(int)
         self.feature_count_ = {c: defaultdict(float) for c in self.classes_}
-        self.vocab_size_ = len(X[0])  # FIX: Gunakan jumlah kolom, bukan nilai max
+        self.vocab_size_ = len(X[0])
         
         for i, label in enumerate(y):
             self.class_count_[label] += 1
@@ -239,17 +239,14 @@ def run_experiments():
     random.seed(42)
     results = {}
     
-    # AG-03 Contract: 200 Features (0-39 tech, 80-119 sports)
     X_text = []
     y_text = []
     for _ in range(100):
-        # Tech class
         row_tech = [0.0] * 200
         for i in range(40): row_tech[i] = random.randint(1, 5)
         X_text.append(row_tech)
         y_text.append("technology")
         
-        # Sports class
         row_sports = [0.0] * 200
         for i in range(80, 120): row_sports[i] = random.randint(1, 5)
         X_text.append(row_sports)
@@ -271,13 +268,22 @@ def run_experiments():
     print(f"  Precision: {macro_p:.4f}, Recall: {macro_r:.4f}, F1: {macro_f1:.4f}")
     print("  Per-Class:", json.dumps(metrics, indent=2))
     
-    # Optional Oracle
     try:
         from sklearn.linear_model import LogisticRegression
         print("Oracle: LogisticRegression available.")
     except ImportError:
         print("SKIPPED_OPTIONAL_ORACLE_UNAVAILABLE: LogisticRegression not installed.")
         
+    # Alpha Sweep
+    print("\n=== [TL5] ALPHA SWEEP ===")
+    alpha_scores = []
+    for a in [0.01, 0.1, 1.0, 10.0, 100.0]:
+        m = MultinomialNB(alpha=a).fit(X_text, y_text)
+        acc = accuracy_score(y_text, m.predict(X_text))
+        alpha_scores.append((a, acc))
+        print(f"  Alpha {a}: {acc:.4f}")
+    results['Alpha_Sweep'] = alpha_scores
+    
     return results
 
 
@@ -305,7 +311,7 @@ def verify_serialization():
     return serialization_ok
 
 
-# [TL7] Unittest
+# [TL7] Unittest (15 Tests)
 class TestNB(unittest.TestCase):
     def test_multinomial_vocab_size(self):
         X = [[10, 0, 0, 0], [10, 0, 0, 0]]; y = ['A', 'B']
@@ -348,11 +354,26 @@ class TestNB(unittest.TestCase):
         with self.assertRaises(ValueError): MultinomialNB(alpha=0)
         with self.assertRaises(ValueError): BernoulliNB(alpha=-1)
         
+    def test_invalid_var_smoothing(self):
+        with self.assertRaises(ValueError): GaussianNB(var_smoothing=0)
+        
     def test_negative_multinomial(self):
         with self.assertRaises(ValueError): MultinomialNB().fit([[-1, 2]], ['A'])
         
+    def test_non_binary_bernoulli(self):
+        with self.assertRaises(ValueError): BernoulliNB().fit([[2, 1]], ['A'])
+        
     def test_ragged_input(self):
         with self.assertRaises(ValueError): MultinomialNB().fit([[1, 2], [1]], ['A', 'B'])
+        
+    def test_empty_input(self):
+        with self.assertRaises(ValueError): MultinomialNB().fit([], [])
+        
+    def test_mismatch_length(self):
+        with self.assertRaises(ValueError): MultinomialNB().fit([[1, 2]], ['A', 'B'])
+        
+    def test_nan_input(self):
+        with self.assertRaises(ValueError): MultinomialNB().fit([[float('nan'), 1]], ['A'])
 
 
 if __name__ == "__main__":
