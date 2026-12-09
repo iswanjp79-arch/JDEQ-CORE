@@ -1,8 +1,8 @@
 # P02L10 — Bias, Variance & the Learning Curve (ASI_EDITION)
 
 - **DOC_ID:** MJD-ARCH-20261209-AG03-P02L10-BIASVARIANCE-ASI-001
-- **TASK_ID:** MJD-TC-20261209-AG07-P02L10-BIASVARIANCE-IMPLEMENT-001 (REV 3.0)
-- **OTORITAS:** L0 — Iswan Juman Pancoro, ST (Queue Waiver over P02L09 Granted)
+- **TASK_ID:** MJD-TC-20261209-AG07-P02L10-BIASVARIANCE-IMPLEMENT-001 (REV 3.1)
+- **OTORITAS:** L0 — Iswan Juman Pancoro, ST
 - **STATUS:** COMPLETED_PENDING_REVIEW
 
 ## Batas Epistemik Wajib
@@ -33,8 +33,7 @@ Modul ini adalah fondasi statistik dan diagnostik model; **BUKAN** bukti kesadar
 
 ## 4. Menjalankan Pengujian
 Jalankan perintah berikut dari root repository `D:\MICO_SSOT\JDEQ-CORE`:
-
-    python -m unittest discover -s phases/02-ml-fundamentals/10-bias-variance/tests -v
+`python -m unittest discover -s phases/02-ml-fundamentals/10-bias-variance/tests -v`
 
 ## 5. Padanan MICO-JDEQ (ANALOGI PEDAGOGIS)
 Semua padanan di bawah ini bersifat **ANALOGI PEDAGOGIS** dan bukan persamaan matematis langsung:
