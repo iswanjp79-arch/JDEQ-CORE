@@ -31,3 +31,9 @@ STATUS: PENDING_L0_RATIFICATION (AG-04 tidak menyetujui sendiri)
 - Invarian 6 bersih atau ditangani L0
 - Laporan AG-06 (Mistral) diterima
 Keputusan akhir di tangan L0.
+
+## REMEDIASI KEAMANAN & PENUTUPAN
+- mico_config.env: 6 variabel diredaksi (REAL=0)
+- RUNBOOK_INFINIX_WAKE.md: 3 IP diredaksi
+- Token Telegram (MICO_TELEGRAM_TOKEN) wajib dirotasi via @BotFather oleh L0.
+- Gitleaks scan: full history clean (lihat log).
