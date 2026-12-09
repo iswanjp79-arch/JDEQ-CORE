@@ -10,7 +10,7 @@ import unittest
 from collections import defaultdict
 
 def _validate_num(val, name):
-    if isinstance(val, bool) or not isinstance(val, (int, float)): raise ValueError(f"{name} must be numeric")
+    if isinstance(val, bool) or not isinstance(val, (int, float)): raise TypeError(f"{name} must be numeric")
     if not math.isfinite(val): raise ValueError(f"{name} must be finite")
 
 def _check_X(X, allow_negative=False):
