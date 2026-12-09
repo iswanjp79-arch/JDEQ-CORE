@@ -1,5 +1,4 @@
 # [TL1] Input Validation & Schema
-from collections import defaultdict
 import hashlib
 import importlib.util
 import json
@@ -9,6 +8,7 @@ import pickle
 import random
 import tempfile
 import unittest
+from collections import defaultdict
 
 
 def _validate_num(val, name):
