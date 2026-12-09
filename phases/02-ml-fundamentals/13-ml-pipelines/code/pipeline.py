@@ -4,20 +4,21 @@ import math
 import pickle
 import random
 import statistics
+from typing import Any
 
-HAS_SKLEARN = False
+# Mock tipe data agar Pylance diam saat sklearn tidak terpasang
+BaseEstimator: Any = object
+TransformerMixin: Any = object
+
 try:
     from sklearn.base import BaseEstimator, TransformerMixin  # type: ignore
-    from sklearn.model_selection import KFold  # type: ignore
-    HAS_SKLEARN = True
 except ImportError:
-    class BaseEstimator: pass  # type: ignore
-    class TransformerMixin: pass  # type: ignore
+    pass
 
 def set_seed(seed=42):
     random.seed(seed)
 
-class CustomTransformer(BaseEstimator, TransformerMixin):
+class CustomTransformer(BaseEstimator, TransformerMixin):  # type: ignore
     def __init__(self):
         self.mean_ = None
         self.std_ = None
@@ -56,14 +57,14 @@ class PipelineFromScratch:
             X_curr = trans.transform(X_curr)
         return self.steps[-1][1].predict(X_curr)
 
-class DummyEstimator(BaseEstimator):
+class DummyEstimator(BaseEstimator):  # type: ignore
     def fit(self, X, y):
         self.mean_y_ = sum(y) / len(y)
         return self
     def predict(self, X):
         return [self.mean_y_ for _ in X]
 
-class ColumnTransformer(BaseEstimator):
+class ColumnTransformer(BaseEstimator):  # type: ignore
     def __init__(self, num_cols, cat_cols):
         self.num_cols = num_cols
         self.cat_cols = cat_cols
@@ -105,7 +106,6 @@ def evaluate_model():
     X = [[random.gauss(0, 1), random.gauss(5, 2), random.choice(["A", "B"]), random.choice(["X", "Y"])] for _ in range(100)]
     y = [row[0] * 2.0 + row[1] * 0.5 + (1.0 if row[2] == "A" else 0.0) + random.gauss(0, 0.1) for row in X]
 
-    # Simulasi split sederhana untuk menghindari dependensi sklearn
     split_idx = int(len(X) * 0.8)
     X_train, X_test = X[:split_idx], X[split_idx:]
     y_train, y_test = y[:split_idx], y[split_idx:]
