@@ -24,3 +24,6 @@ target/
 *.safetensors
 *.gguf
 # END MICO-JDEQ-LESSON02-ARTIFACT-PROTECTION
+
+*.env
+!.env.example
