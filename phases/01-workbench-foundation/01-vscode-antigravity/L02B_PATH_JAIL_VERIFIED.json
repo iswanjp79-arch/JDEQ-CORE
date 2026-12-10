@@ -1,0 +1,8 @@
+{
+  "task_id": "MJD-TC-20261210-AG07-VSCODE-AGY-L02B-009",
+  "timestamp": "2026-12-10T11:23:18.6232499Z",
+  "test_target": "@modelcontextprotocol/server-filesystem@2.4.2",
+  "path_jail": "D:\\MICO_STAGING\\WORKBENCH_AGY",
+  "mode": "READ_ONLY_STRICT",
+  "raw_mcp_output": "(node:8744) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\r\n(Use `node --trace-deprecation ...` to show where the warning was created)\r\nWarning: Cannot access directory D:\\MICO_SSOT\\JDEQ-CORE\\MICO_STAGINGWORKBENCH_AGY, skipping\r\nError: None of the specified directories are accessible"
+}
