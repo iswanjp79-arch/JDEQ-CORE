@@ -1,0 +1,56 @@
+{
+  "protocol": "https:",
+  "port": 443,
+  "method": "POST",
+  "agent": false,
+  "rejectUnauthorized": true,
+  "hosts": {
+    "production": "cloudcode-pa.googleapis.com",
+    "daily": "daily-cloudcode-pa.googleapis.com"
+  },
+  "client": {
+    "httpUserAgent": "Antigravity-Workbench/0.1.18",
+    "bodyUserAgent": null
+  },
+  "project": {
+    "path": "/v1internal:loadCodeAssist",
+    "body": {
+      "metadata": {
+        "ideType": "ANTIGRAVITY"
+      }
+    }
+  },
+  "image": {
+    "path": "/v1internal:generateContent",
+    "body": {
+      "project": "fixture-project-from-selected-endpoint",
+      "requestId": "agent-10000000-0000-4000-8000-000000000001",
+      "request": {
+        "contents": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "text": "A red circle. 红圆。"
+              }
+            ]
+          }
+        ],
+        "labels": {
+          "last_step_index": "0",
+          "model_enum": "MODEL_SYNTHETIC_WIRE",
+          "request_id": "20000000-0000-4000-8000-000000000002-0",
+          "trajectory_id": "20000000-0000-4000-8000-000000000002"
+        },
+        "generationConfig": {
+          "candidateCount": 1,
+          "imageConfig": {
+            "aspectRatio": "1:1"
+          }
+        }
+      },
+      "model": "synthetic-visual-wire",
+      "requestType": "image_gen"
+    }
+  }
+}

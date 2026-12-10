@@ -1,0 +1,66 @@
+{
+  "name": "antigravity-settings-sync",
+  "displayName": "Antigravity Sync",
+  "description": "Sync your Antigravity settings and extensions using GitHub",
+  "version": "1.0.4",
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "antigravity-sync.upload",
+        "title": "Antigravity Sync: Upload Settings",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity-sync.download",
+        "title": "Antigravity Sync: Download Settings",
+        "category": "Antigravity"
+      }
+    ],
+    "configuration": {
+      "title": "Antigravity Sync",
+      "properties": {
+        "antigravity.sync.autoUpload": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically upload settings on change."
+        },
+        "antigravity.sync.autoDownload": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically download settings on startup."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "^16.11.7",
+    "typescript": "^5.1.3"
+  },
+  "publisher": "samador",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sadewole/antigravity-sync"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/sadewole/antigravity-sync/issues"
+  },
+  "homepage": "https://github.com/sadewole/antigravity-sync#readme"
+}

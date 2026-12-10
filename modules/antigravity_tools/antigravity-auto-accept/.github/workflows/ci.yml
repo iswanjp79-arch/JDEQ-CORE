@@ -1,0 +1,336 @@
+# 2026-10-07：两种实际 PowerShell 引擎独立验证，打包只在全部回归通过后执行。
+name: Windows validation
+
+on:
+  push:
+  pull_request:
+  # 2026-10-25：已结束调查的观察器和ETW入口退役，普通验证与发布门保持原契约。
+  workflow_dispatch:
+    inputs:
+      # 2026-10-23：同源冷IO对照后默认选2022；显式关闭只为latest映像诊断，原步骤和期限不变。
+      windows_2022:
+        description: 'Use hosted Windows 2022; disable only for latest-image diagnosis'
+        type: boolean
+        default: true
+      # 2026-10-22：复用main已有手动入口，分支合并前也能执行完整二十组，而非先发布新工作流。
+      complete_stability:
+        description: 'Run 20 complete two-engine and verified-package samples; no publication'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }} # 2026-10-07：主分支发布串行完成，避免下一次提交中断已开始的上传。
+
+jobs:
+  # 2026-10-22：同提交复用完整两引擎与打包门，默认空后缀保持现有main发布产物名称。
+  validation:
+    name: Validate Windows
+    uses: ./.github/workflows/windows-validation.yml
+    with:
+      # 2026-10-23：普通push/PR固定采用2022；手动显式false仍可取latest原生对照。
+      windows_2022: ${{ github.event_name != 'workflow_dispatch' || inputs.windows_2022 }}
+
+  # 2026-10-22：仅显式手动选项运行完整矩阵，普通push/PR不增加负担，不接收发布凭据。
+  stability:
+    name: Complete CI ${{ matrix.iteration }} # 2026-10-25：只保留完整无仪器验收入口。
+    if: github.event_name == 'workflow_dispatch' && inputs.complete_stability
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        iteration: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    uses: ./.github/workflows/windows-validation.yml
+    with:
+      artifact_suffix: -stability-${{ matrix.iteration }}
+      windows_2022: ${{ inputs.windows_2022 }}
+
+  # 2026-10-07：只发布本仓库主分支同次绿色构建的原包，分支和 PR 不取得发布入口。
+  publish:
+    name: Release and extension stores
+    needs: validation # 2026-10-22：完整共享验证成功后才开放原发布入口。
+    if: >-
+      github.repository == 'fhgffy/antigravity-auto-accept' &&
+      github.event_name == 'push' &&
+      github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: read
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7.0.0
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Compile exact source for archive validation
+        run: |
+          npm ci
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npm run compile
+      # 2026-10-07：官方 Node 24 Action 按完整 SHA 下载当前 run 的已验包，不查询最新构建。
+      - uses: actions/download-artifact@v8.0.1
+        with:
+          name: antigravity-auto-accept-${{ github.sha }}
+          path: ${{ runner.temp }}/publish-input
+      - name: Verify input and preserve exact release assets
+        id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_DIRECTORY: ${{ runner.temp }}/publish-input
+        run: |
+          # 2026-10-07：校验同次 CI 原包；同 SHA 重跑只补缺失资产，不替换已经公开的安装文件。
+          $ErrorActionPreference = 'Stop'
+          $manifest = Get-Content -LiteralPath package.json -Raw | ConvertFrom-Json
+          if ($manifest.name -cne 'antigravity-auto-accept' -or $manifest.publisher -cne 'fhgffy' -or $manifest.version -notmatch '^\d+\.\d+\.\d+$') { throw 'Unexpected stable release identity' }
+          $fileName = "$($manifest.name)-$($manifest.version).vsix"
+          $inputPath = Join-Path $env:INPUT_DIRECTORY $fileName
+          $inputChecksum = "$inputPath.sha256"
+          $inputFiles = @(Get-ChildItem -LiteralPath $env:INPUT_DIRECTORY -File -Recurse)
+          if ($inputFiles.Count -ne 2 -or -not (Test-Path -LiteralPath $inputPath) -or -not (Test-Path -LiteralPath $inputChecksum)) { throw 'Unexpected CI artifact contents' }
+          function Test-PublishPackage([string]$Path, [string]$ChecksumPath) {
+            $line = [IO.File]::ReadAllText($ChecksumPath, [Text.UTF8Encoding]::new($false, $true)).Trim()
+            if ($line -notmatch ('^([a-fA-F0-9]{64})  ' + [regex]::Escape([IO.Path]::GetFileName($Path)) + '$')) { throw 'Invalid release checksum file' }
+            $expectedHash = $Matches[1]
+            if ((Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash -ine $expectedHash) { throw 'Release checksum mismatch' }
+            & ./tests/validate-vsix.ps1 -VsixPath $Path
+          }
+          function Read-PublishGhJson([string[]]$Arguments) {
+            $raw = & gh @Arguments
+            if ($LASTEXITCODE -ne 0) { throw 'GitHub release query failed' }
+            $json = $raw -join [Environment]::NewLine
+            if (-not [string]::IsNullOrWhiteSpace($json)) { return $json | ConvertFrom-Json -Depth 100 }
+          }
+          Test-PublishPackage $inputPath $inputChecksum
+          $tag = "v$($manifest.version)"
+          $repository = $env:GITHUB_REPOSITORY
+          $references = @(Read-PublishGhJson -Arguments @('api', "repos/$repository/git/matching-refs/tags/$tag"))
+          $reference = @($references | Where-Object { $_.ref -ceq "refs/tags/$tag" })
+          if ($reference.Count -gt 1) { throw 'Ambiguous release tag' }
+          if ($reference.Count -eq 1) {
+            $target = $reference[0].object
+            for ($depth = 0; $target.type -eq 'tag' -and $depth -lt 8; $depth++) {
+              $target = (Read-PublishGhJson -Arguments @('api', "repos/$repository/git/tags/$($target.sha)")).object
+            }
+            if ($target.type -ne 'commit') { throw 'Release tag does not resolve to a commit' }
+            if ($target.sha -cne $env:GITHUB_SHA) {
+              "proceed=false" >> $env:GITHUB_OUTPUT
+              "reason=Version $($manifest.version) already belongs to another commit; no assets or stores changed." >> $env:GITHUB_OUTPUT
+              return
+            }
+          }
+          $releaseQuery = '.[] | select(.tag_name == "' + $tag + '")'
+          $release = Read-PublishGhJson -Arguments @('api', "repos/$repository/releases", '--paginate', '--jq', $releaseQuery)
+          if ($null -ne $release -and $reference.Count -ne 1) { throw 'Existing release has no exact verified tag; manual recovery required' }
+          if ($null -eq $release) {
+            if ($reference.Count -eq 0) {
+              $createdReference = Read-PublishGhJson -Arguments @('api', '--method', 'POST', "repos/$repository/git/refs", '-f', "ref=refs/tags/$tag", '-f', "sha=$env:GITHUB_SHA")
+              if ($createdReference.ref -cne "refs/tags/$tag" -or $createdReference.object.type -cne 'commit' -or $createdReference.object.sha -cne $env:GITHUB_SHA) { throw 'Created release tag is not the exact CI commit' }
+            }
+            $notesPath = Join-Path $env:RUNNER_TEMP 'publish-notes.md'
+            $notes = "Verified CI: $env:GITHUB_SERVER_URL/$repository/actions/runs/$env:GITHUB_RUN_ID" + [Environment]::NewLine + "Commit: $env:GITHUB_SHA"
+            [IO.File]::WriteAllText($notesPath, $notes, [Text.UTF8Encoding]::new($false))
+            & gh release create $tag $inputPath $inputChecksum --repo $repository --verify-tag --title $tag --notes-file $notesPath --generate-notes
+            if ($LASTEXITCODE -ne 0) { throw 'Creating GitHub release failed' }
+            $release = Read-PublishGhJson -Arguments @('api', "repos/$repository/releases/tags/$tag")
+          }
+          if ($release.draft -or $release.prerelease) { throw 'Existing release is not a public stable release' }
+          $directory = Join-Path $env:RUNNER_TEMP 'publish-release'
+          [void](New-Item -ItemType Directory -Path $directory -Force)
+          $selectedPath = Join-Path $directory $fileName
+          $selectedChecksum = "$selectedPath.sha256"
+          $names = @($release.assets | ForEach-Object { $_.name })
+          $hasPackage = $fileName -cin $names
+          $hasChecksum = "$fileName.sha256" -cin $names
+          if ($hasPackage) {
+            & gh release download $tag --repo $repository --pattern $fileName --dir $directory
+            if ($LASTEXITCODE -ne 0) { throw 'Downloading original release package failed' }
+          }
+          else { Copy-Item -LiteralPath $inputPath -Destination $selectedPath }
+          if ($hasChecksum) {
+            & gh release download $tag --repo $repository --pattern "$fileName.sha256" --dir $directory
+            if ($LASTEXITCODE -ne 0) { throw 'Downloading original release checksum failed' }
+          }
+          else {
+            $hash = (Get-FileHash -LiteralPath $selectedPath -Algorithm SHA256).Hash.ToLowerInvariant()
+            [IO.File]::WriteAllText($selectedChecksum, "$hash  $fileName" + [Environment]::NewLine, [Text.UTF8Encoding]::new($false))
+          }
+          Test-PublishPackage $selectedPath $selectedChecksum
+          if (-not $hasPackage) {
+            & gh release upload $tag $selectedPath --repo $repository
+            if ($LASTEXITCODE -ne 0) { throw 'Uploading missing original package failed' }
+          }
+          if (-not $hasChecksum) {
+            & gh release upload $tag $selectedChecksum --repo $repository
+            if ($LASTEXITCODE -ne 0) { throw 'Uploading missing original checksum failed' }
+          }
+          "proceed=true" >> $env:GITHUB_OUTPUT
+          "path=$selectedPath" >> $env:GITHUB_OUTPUT
+          "version=$($manifest.version)" >> $env:GITHUB_OUTPUT
+          "url=$($release.html_url)" >> $env:GITHUB_OUTPUT
+      # 2026-10-07：凭据仅交给对应商店步骤；两次上传独立尝试，公开查询不携带发布令牌。
+      - name: Publish verified package to Marketplace
+        id: marketplace
+        if: steps.release.outputs.proceed == 'true'
+        continue-on-error: true
+        env:
+          VSCE_PAT: ${{ secrets.VSCE_PAT }}
+          VSIX_PATH: ${{ steps.release.outputs.path }}
+          RELEASE_VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ([string]::IsNullOrWhiteSpace($env:VSCE_PAT)) {
+            "status=not-configured" >> $env:GITHUB_OUTPUT
+            Write-Output 'Marketplace credential missing: not published.'
+            return
+          }
+          # 2026-10-20：精确版本公开后仍须下载原包比对；已见版本的传输失败只重试核验，不再次上传。
+          $releasePackageHash = (Get-FileHash -LiteralPath $env:VSIX_PATH -Algorithm SHA256).Hash
+          $script:marketplaceVersionFound = $false
+          $script:marketplaceCleanupFailed = $false # 2026-10-20：删除失败不能在后续重试中被报成成功。
+          function Test-MarketplacePublic {
+            $body = @{ filters = @(@{ pageNumber = 1; pageSize = 1; criteria = @(@{ filterType = 7; value = 'fhgffy.antigravity-auto-accept' }) }); assetTypes = @('Microsoft.VisualStudio.Services.VSIXPackage'); flags = 35 } | ConvertTo-Json -Depth 10 -Compress
+            $response = Invoke-RestMethod -Uri 'https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery' -Method Post -ContentType 'application/json' -Headers @{ Accept = 'application/json;api-version=3.0-preview.1' } -Body $body -TimeoutSec 15
+            if ($response.errorCode) { return $false }
+            $extension = @($response.results | ForEach-Object { $_.extensions } | Where-Object { $_.publisher.publisherName -ceq 'fhgffy' -and $_.extensionName -ceq 'antigravity-auto-accept' })
+            if ($extension.Count -ne 1) { return $false }
+            $version = @($extension[0].versions | Where-Object { $_.version -ceq $env:RELEASE_VERSION })
+            if ($version.Count -ne 1) { return $false }
+            $script:marketplaceVersionFound = $true
+            $package = @($version[0].files | Where-Object { $_.assetType -ceq 'Microsoft.VisualStudio.Services.VSIXPackage' })
+            if ($package.Count -ne 1) { return $false }
+            $uri = $null
+            if (-not [Uri]::TryCreate($package[0].source, [UriKind]::Absolute, [ref]$uri) -or $uri.Scheme -cne 'https' -or $uri.Host -notin @('fhgffy.gallerycdn.vsassets.io', 'fhgffy.gallery.vsassets.io')) { return $false }
+            $download = Join-Path $env:RUNNER_TEMP ("marketplace-public-$([Guid]::NewGuid().ToString('N')).vsix")
+            $failure = $null
+            try {
+              Invoke-WebRequest -Uri $uri.AbsoluteUri -OutFile $download -TimeoutSec 30 -UseBasicParsing
+              if ((Get-FileHash -LiteralPath $download -Algorithm SHA256).Hash -ine $releasePackageHash) { throw [IO.InvalidDataException]::new('Marketplace public package checksum mismatch') }
+            }
+            catch { $failure = $_ }
+            finally {
+              # 2026-10-20：保留原校验异常；即使下载成功，清理失败也必须终止本轮发布。
+              try { if (Test-Path -LiteralPath $download) { Remove-Item -LiteralPath $download -Force } }
+              catch { $script:marketplaceCleanupFailed = $true; if ($null -eq $failure) { $failure = $_ } }
+            }
+            if ($null -ne $failure) { throw $failure }
+            return $true
+          }
+          $available = $false
+          try { $available = Test-MarketplacePublic } catch [IO.InvalidDataException] { "status=package-mismatch" >> $env:GITHUB_OUTPUT; throw } catch { if ($script:marketplaceCleanupFailed) { "status=cleanup-failed" >> $env:GITHUB_OUTPUT; throw }; Write-Output 'Marketplace public precheck unavailable.' }
+          if (-not $available) {
+            if (-not $script:marketplaceVersionFound) {
+              "status=upload-failed" >> $env:GITHUB_OUTPUT
+              & npx --yes --package=@vscode/vsce@4.0.0 vsce publish --packagePath $env:VSIX_PATH
+              if ($LASTEXITCODE -ne 0) { throw 'Marketplace upload failed' }
+              "status=uploaded-pending" >> $env:GITHUB_OUTPUT
+            }
+            else { "status=verification-pending" >> $env:GITHUB_OUTPUT }
+            for ($attempt = 0; $attempt -lt 3; $attempt++) {
+              try { $available = Test-MarketplacePublic } catch [IO.InvalidDataException] { "status=package-mismatch" >> $env:GITHUB_OUTPUT; throw } catch { if ($script:marketplaceCleanupFailed) { "status=cleanup-failed" >> $env:GITHUB_OUTPUT; throw }; Write-Output 'Marketplace public package not verified yet.' }
+              if ($available) { break }
+              if ($attempt -lt 2) { Start-Sleep -Seconds 20 }
+            }
+          }
+          if (-not $available) { throw 'Marketplace exact version and matching public package are not verified after bounded checks' }
+          "status=publicly-available" >> $env:GITHUB_OUTPUT
+      - name: Publish verified package to Open VSX
+        id: openvsx
+        if: steps.release.outputs.proceed == 'true'
+        continue-on-error: true
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
+          VSIX_PATH: ${{ steps.release.outputs.path }}
+          RELEASE_VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ([string]::IsNullOrWhiteSpace($env:OVSX_PAT)) {
+            "status=not-configured" >> $env:GITHUB_OUTPUT
+            Write-Output 'Open VSX credential missing: not published.'
+            return
+          }
+          # 2026-10-20：只认可与不可变 Release 原包完全一致的公开下载，不接受只匹配版本的其他归档。
+          $releasePackageHash = (Get-FileHash -LiteralPath $env:VSIX_PATH -Algorithm SHA256).Hash
+          $script:openVsxVersionFound = $false
+          $script:openVsxCleanupFailed = $false # 2026-10-20：下载残留不能在后续核验成功时被忽略。
+          function Test-OpenVsxPublic {
+            $response = Invoke-RestMethod -Uri "https://open-vsx.org/api/fhgffy/antigravity-auto-accept/$env:RELEASE_VERSION" -TimeoutSec 15
+            if ($response.error -or $response.namespace -cne 'fhgffy' -or $response.name -cne 'antigravity-auto-accept' -or $response.version -cne $env:RELEASE_VERSION) { return $false }
+            $script:openVsxVersionFound = $true
+            if ($response.downloadable -ne $true) { return $false } # 2026-10-20：已存在但尚不可下载的版本只等待核验，不重复上传。
+            $uri = $null
+            if (-not [Uri]::TryCreate($response.files.download, [UriKind]::Absolute, [ref]$uri) -or $uri.Scheme -cne 'https' -or $uri.Host -cne 'open-vsx.org') { return $false }
+            $download = Join-Path $env:RUNNER_TEMP ("openvsx-public-$([Guid]::NewGuid().ToString('N')).vsix")
+            $failure = $null
+            try {
+              Invoke-WebRequest -Uri $uri.AbsoluteUri -OutFile $download -TimeoutSec 30 -UseBasicParsing
+              if ((Get-FileHash -LiteralPath $download -Algorithm SHA256).Hash -ine $releasePackageHash) { throw [IO.InvalidDataException]::new('Open VSX public package checksum mismatch') }
+            }
+            catch { $failure = $_ }
+            finally {
+              # 2026-10-20：清理不能覆盖原校验结果，原始失败优先保留且清理失败保持不可恢复。
+              try { if (Test-Path -LiteralPath $download) { Remove-Item -LiteralPath $download -Force } }
+              catch { $script:openVsxCleanupFailed = $true; if ($null -eq $failure) { $failure = $_ } }
+            }
+            if ($null -ne $failure) { throw $failure }
+            return $true
+          }
+          $available = $false
+          try { $available = Test-OpenVsxPublic } catch [IO.InvalidDataException] { "status=package-mismatch" >> $env:GITHUB_OUTPUT; throw } catch { if ($script:openVsxCleanupFailed) { "status=cleanup-failed" >> $env:GITHUB_OUTPUT; throw }; Write-Output 'Open VSX public precheck unavailable.' }
+          if (-not $available) {
+            if (-not $script:openVsxVersionFound) {
+              "status=upload-failed" >> $env:GITHUB_OUTPUT
+              & npx --yes --package=ovsx@1.2.0 ovsx publish $env:VSIX_PATH
+              if ($LASTEXITCODE -ne 0) { throw 'Open VSX upload failed' }
+              "status=uploaded-pending" >> $env:GITHUB_OUTPUT
+            }
+            else { "status=verification-pending" >> $env:GITHUB_OUTPUT }
+            for ($attempt = 0; $attempt -lt 3; $attempt++) {
+              try { $available = Test-OpenVsxPublic } catch [IO.InvalidDataException] { "status=package-mismatch" >> $env:GITHUB_OUTPUT; throw } catch { if ($script:openVsxCleanupFailed) { "status=cleanup-failed" >> $env:GITHUB_OUTPUT; throw }; Write-Output 'Open VSX public package not verified yet.' }
+              if ($available) { break }
+              if ($attempt -lt 2) { Start-Sleep -Seconds 20 }
+            }
+          }
+          if (-not $available) { throw 'Open VSX exact version and matching public package are not verified after bounded checks' }
+          "status=publicly-available" >> $env:GITHUB_OUTPUT
+      # 2026-10-07：汇总区分未配置、上传待审核和公开可见；任何实际失败均恢复为作业失败。
+      - name: Report release and store outcomes
+        id: publication_summary
+        if: always()
+        env:
+          RELEASE_OUTCOME: ${{ steps.release.outcome }}
+          RELEASE_PROCEED: ${{ steps.release.outputs.proceed }}
+          RELEASE_REASON: ${{ steps.release.outputs.reason }}
+          RELEASE_URL: ${{ steps.release.outputs.url }}
+          MARKETPLACE_STATUS: ${{ steps.marketplace.outputs.status }}
+          MARKETPLACE_OUTCOME: ${{ steps.marketplace.outcome }}
+          OPENVSX_STATUS: ${{ steps.openvsx.outputs.status }}
+          OPENVSX_OUTCOME: ${{ steps.openvsx.outcome }}
+        run: |
+          $lines = @('## Publication result', '')
+          if ($env:RELEASE_OUTCOME -ne 'success') {
+            $lines += 'GitHub Release: failed or not attempted; no store publication is confirmed.'
+          }
+          elseif ($env:RELEASE_PROCEED -ne 'true') { $lines += $env:RELEASE_REASON }
+          else {
+            $lines += "GitHub Release: $env:RELEASE_URL"
+            foreach ($store in @(@{ Name = 'Marketplace'; Status = $env:MARKETPLACE_STATUS; Outcome = $env:MARKETPLACE_OUTCOME }, @{ Name = 'Open VSX'; Status = $env:OPENVSX_STATUS; Outcome = $env:OPENVSX_OUTCOME })) {
+              if ($store.Status -eq 'not-configured') { $lines += "$($store.Name): **not published — credential not configured**."; Write-Output "::warning::$($store.Name) not published: credential not configured." }
+              elseif ($store.Status -eq 'publicly-available' -and $store.Outcome -eq 'success') { $lines += "$($store.Name): exact version publicly available; package SHA-256 matches the release." }
+              elseif ($store.Status -eq 'verification-pending') { $lines += "$($store.Name): public version seen, **package download verification unconfirmed**; no duplicate upload attempted." } # 2026-10-20
+              elseif ($store.Status -eq 'uploaded-pending') { $lines += "$($store.Name): uploaded, **public availability unconfirmed**; review or propagation may still be pending." }
+              else { $lines += "$($store.Name): **publication failed or not attempted**." }
+            }
+          }
+          [IO.File]::AppendAllText($env:GITHUB_STEP_SUMMARY, ($lines -join [Environment]::NewLine) + [Environment]::NewLine, [Text.UTF8Encoding]::new($false))
+          if ($env:RELEASE_OUTCOME -ne 'success' -or $env:MARKETPLACE_OUTCOME -eq 'failure' -or $env:OPENVSX_OUTCOME -eq 'failure') { throw 'One or more publication stages failed; see summary' }

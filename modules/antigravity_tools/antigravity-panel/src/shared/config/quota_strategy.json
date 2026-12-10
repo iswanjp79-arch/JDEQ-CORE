@@ -1,0 +1,303 @@
+{
+    "quotaPools": [
+        {
+            "id": "gemini",
+            "label": "Gemini",
+            "shortLabel": "Gemini",
+            "themeColor": "#40C4FF",
+            "weeklyBucketId": "gemini-weekly",
+            "fiveHourBucketId": "gemini-5h"
+        },
+        {
+            "id": "non-google",
+            "label": "Claude",
+            "shortLabel": "Claude",
+            "themeColor": "#FFAB40",
+            "weeklyBucketId": "3p-weekly",
+            "fiveHourBucketId": "3p-5h"
+        }
+    ],
+    "groups": [
+        {
+            "id": "gemini-flash",
+            "quotaPoolId": "gemini",
+            "label": "Gemini Flash",
+            "shortLabel": "Flash",
+            "themeColor": "#40C4FF",
+            "prefixes": [
+                "gemini-3-flash",
+                "flash"
+            ],
+            "models": [
+                {
+                    "id": "gemini-3-flash",
+                    "modelName": "MODEL_PLACEHOLDER_M47",
+                    "displayName": "Gemini 3 Flash"
+                },
+                {
+                    "id": "gemini-3-8-flash-high",
+                    "modelName": "MODEL_PLACEHOLDER_M318",
+                    "displayName": "Gemini 3.8 Flash (High)"
+                },
+                {
+                    "id": "gemini-3-8-flash-medium",
+                    "modelName": "MODEL_PLACEHOLDER_M319",
+                    "displayName": "Gemini 3.8 Flash (Medium)"
+                },
+                {
+                    "id": "gemini-3-8-flash-low",
+                    "modelName": "MODEL_PLACEHOLDER_M320",
+                    "displayName": "Gemini 3.8 Flash (Low)"
+                }
+            ]
+        },
+        {
+            "id": "gemini-pro",
+            "quotaPoolId": "gemini",
+            "label": "Gemini Pro",
+            "shortLabel": "Pro",
+            "themeColor": "#69F0AE",
+            "prefixes": [
+                "gemini"
+            ],
+            "models": [
+                {
+                    "id": "gemini-3-pro-high",
+                    "modelName": "MODEL_PLACEHOLDER_M37",
+                    "displayName": "Gemini 3.1 Pro (High)"
+                },
+                {
+                    "id": "gemini-3-pro-low",
+                    "modelName": "MODEL_PLACEHOLDER_M36",
+                    "displayName": "Gemini 3.1 Pro (Low)"
+                }
+            ]
+        },
+        {
+            "id": "gemini-hydrogen",
+            "quotaPoolId": "gemini",
+            "label": "Gemini 4 Hydrogen",
+            "shortLabel": "Hydrogen",
+            "themeColor": "#69F0AE",
+            "prefixes": [
+                "gemini-4-hydrogen",
+                "gemini 4 hydrogen",
+                "hydrogen"
+            ],
+            "models": [
+                {
+                    "id": "gemini-4-hydrogen-high",
+                    "modelName": "MODEL_PLACEHOLDER_M525",
+                    "displayName": "Gemini 4 Hydrogen (High)"
+                },
+                {
+                    "id": "gemini-4-hydrogen-medium",
+                    "modelName": "MODEL_PLACEHOLDER_M526",
+                    "displayName": "Gemini 4 Hydrogen (Medium)"
+                },
+                {
+                    "id": "gemini-4-hydrogen-low",
+                    "modelName": "MODEL_PLACEHOLDER_M527",
+                    "displayName": "Gemini 4 Hydrogen (Low)"
+                },
+                {
+                    "id": "gemini-4-hydrogen-xhigh",
+                    "modelName": "MODEL_PLACEHOLDER_M528",
+                    "displayName": "Gemini 4 Hydrogen (XHigh)"
+                }
+            ]
+        },
+        {
+            "id": "gemini-neon",
+            "quotaPoolId": "gemini",
+            "label": "Gemini 4 Neon",
+            "shortLabel": "Neon",
+            "themeColor": "#69F0AE",
+            "prefixes": [
+                "gemini-4-neon",
+                "gemini 4 neon",
+                "neon"
+            ],
+            "models": [
+                {
+                    "id": "gemini-4-neon-high",
+                    "modelName": "MODEL_PLACEHOLDER_M532",
+                    "displayName": "Gemini 4 Neon (High)"
+                },
+                {
+                    "id": "gemini-4-neon-medium",
+                    "modelName": "MODEL_PLACEHOLDER_M533",
+                    "displayName": "Gemini 4 Neon (Medium)"
+                },
+                {
+                    "id": "gemini-4-neon-low",
+                    "modelName": "MODEL_PLACEHOLDER_M534",
+                    "displayName": "Gemini 4 Neon (Low)"
+                },
+                {
+                    "id": "gemini-4-neon-xhigh",
+                    "modelName": "MODEL_PLACEHOLDER_M535",
+                    "displayName": "Gemini 4 Neon (XHigh)"
+                },
+                {
+                    "id": "orchestrator-neon",
+                    "modelName": "MODEL_PLACEHOLDER_M537",
+                    "displayName": "Orchestrator (Neon)"
+                }
+            ]
+        },
+        {
+            "id": "gemini-carbon",
+            "quotaPoolId": "gemini",
+            "label": "Gemini 4 Carbon",
+            "shortLabel": "Carbon",
+            "themeColor": "#69F0AE",
+            "prefixes": [
+                "gemini-4-carbon",
+                "gemini 4 carbon",
+                "carbon"
+            ],
+            "models": [
+                {
+                    "id": "gemini-4-carbon-high",
+                    "modelName": "MODEL_PLACEHOLDER_M427",
+                    "displayName": "Gemini 4 Carbon (High)"
+                },
+                {
+                    "id": "gemini-4-carbon-medium",
+                    "modelName": "MODEL_PLACEHOLDER_M437",
+                    "displayName": "Gemini 4 Carbon (Medium)"
+                },
+                {
+                    "id": "gemini-4-carbon-low",
+                    "modelName": "MODEL_PLACEHOLDER_M438",
+                    "displayName": "Gemini 4 Carbon (Low)"
+                },
+                {
+                    "id": "orchestrator-carbon",
+                    "modelName": "MODEL_PLACEHOLDER_M667",
+                    "displayName": "Orchestrator (Carbon)"
+                }
+            ]
+        },
+        {
+            "id": "gemini-argon",
+            "quotaPoolId": "gemini",
+            "label": "Gemini 4 Argon",
+            "shortLabel": "Argon",
+            "themeColor": "#B388FF",
+            "prefixes": [
+                "gemini-4-argon",
+                "gemini 4 argon",
+                "orchestrator (argon)",
+                "orchestrator-argon",
+                "argon"
+            ],
+            "models": [
+                {
+                    "id": "gemini-4-argon-high",
+                    "modelName": "MODEL_PLACEHOLDER_M417",
+                    "displayName": "Gemini 4 Argon (High)"
+                },
+                {
+                    "id": "gemini-4-argon-medium",
+                    "modelName": "MODEL_PLACEHOLDER_M418",
+                    "displayName": "Gemini 4 Argon (Medium)"
+                },
+                {
+                    "id": "gemini-4-argon-low",
+                    "modelName": "MODEL_PLACEHOLDER_M419",
+                    "displayName": "Gemini 4 Argon (Low)"
+                },
+                {
+                    "id": "orchestrator-argon",
+                    "modelName": "MODEL_PLACEHOLDER_M681",
+                    "displayName": "Orchestrator (Argon)"
+                },
+                {
+                    "id": "orchestrator-argon-legacy",
+                    "modelName": "MODEL_PLACEHOLDER_M668",
+                    "displayName": "Orchestrator (Argon)"
+                }
+            ]
+        },
+        {
+            "id": "claude",
+            "quotaPoolId": "non-google",
+            "label": "Claude",
+            "shortLabel": "Claude",
+            "themeColor": "#FFAB40",
+            "prefixes": [
+                "claude"
+            ],
+            "models": [
+                {
+                    "id": "claude-4-6-sonnet-thinking",
+                    "modelName": "MODEL_PLACEHOLDER_M35",
+                    "displayName": "Claude Sonnet 4.6 (Thinking)"
+                },
+                {
+                    "id": "claude-4-6-opus-thinking",
+                    "modelName": "MODEL_PLACEHOLDER_M26",
+                    "displayName": "Claude Opus 4.6 (Thinking)"
+                },
+                {
+                    "id": "claude-opus-5-5-low",
+                    "modelName": "MODEL_PLACEHOLDER_M400",
+                    "displayName": "Claude Opus 5.5 (Low)"
+                },
+                {
+                    "id": "claude-opus-5-5-medium",
+                    "modelName": "MODEL_PLACEHOLDER_M401",
+                    "displayName": "Claude Opus 5.5 (Medium)"
+                },
+                {
+                    "id": "claude-opus-5-5-high",
+                    "modelName": "MODEL_PLACEHOLDER_M402",
+                    "displayName": "Claude Opus 5.5 (High)"
+                },
+                {
+                    "id": "claude-sonnet-5-5-low",
+                    "modelName": "MODEL_PLACEHOLDER_M403",
+                    "displayName": "Claude Sonnet 5.5 (Low)"
+                },
+                {
+                    "id": "claude-sonnet-5-5-medium",
+                    "modelName": "MODEL_PLACEHOLDER_M404",
+                    "displayName": "Claude Sonnet 5.5 (Medium)"
+                },
+                {
+                    "id": "claude-sonnet-5-5-high",
+                    "modelName": "MODEL_PLACEHOLDER_M405",
+                    "displayName": "Claude Sonnet 5.5 (High)"
+                }
+            ]
+        },
+        {
+            "id": "gpt",
+            "quotaPoolId": "non-google",
+            "label": "GPT",
+            "shortLabel": "GPT",
+            "themeColor": "#FF5252",
+            "prefixes": [
+                "gpt"
+            ],
+            "models": [
+                {
+                    "id": "gpt-oss-120b-medium",
+                    "modelName": "MODEL_OPENAI_GPT_OSS_120B_MEDIUM",
+                    "displayName": "GPT-OSS 120B"
+                }
+            ]
+        },
+        {
+            "id": "other",
+            "quotaPoolId": "non-google",
+            "label": "Other",
+            "shortLabel": "Other",
+            "themeColor": "#FFAB40",
+            "prefixes": [],
+            "models": []
+        }
+    ]
+}
