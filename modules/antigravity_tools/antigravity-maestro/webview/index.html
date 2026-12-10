@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src {{cspSource}} https: data:; style-src {{cspSource}}; script-src {{cspSource}};"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="{{variablesCssUri}}" />
+    <link rel="stylesheet" href="{{mainCssUri}}" />
+    <link rel="stylesheet" href="{{cardsCssUri}}" />
+    <title>Antigravity Maestro</title>
+  </head>
+  <body>
+    <!--
+      Shared paint for every gauge in the panel. Gradients are declared once
+      and referenced by id; their stop colours come from the theme tokens in
+      cards.css, so the same rings work in dark, light and custom themes.
+    -->
+    <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="g-claude" x1="0" y1="1" x2="1" y2="0"><stop class="s0" offset="0" /><stop class="s1" offset="1" /></linearGradient>
+        <linearGradient id="g-gemini" x1="0" y1="1" x2="1" y2="0"><stop class="s0" offset="0" /><stop class="s1" offset="1" /></linearGradient>
+        <linearGradient id="g-gpt" x1="0" y1="1" x2="1" y2="0"><stop class="s0" offset="0" /><stop class="s1" offset="1" /></linearGradient>
+        <linearGradient id="g-other" x1="0" y1="1" x2="1" y2="0"><stop class="s0" offset="0" /><stop class="s1" offset="1" /></linearGradient>
+        <linearGradient id="g-warn" x1="0" y1="1" x2="1" y2="0"><stop class="s0" offset="0" /><stop class="s1" offset="1" /></linearGradient>
+        <linearGradient id="g-low" x1="0" y1="1" x2="1" y2="0"><stop class="s0" offset="0" /><stop class="s1" offset="1" /></linearGradient>
+        <linearGradient id="agMark" x1="24" y1="16" x2="76" y2="84" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#67E8F9" />
+          <stop offset="1" stop-color="#A78BFA" />
+        </linearGradient>
+      </defs>
+    </svg>
+
+    <!-- The ambient wash is what the glass surfaces above it refract. -->
+    <div class="ambient" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="brand-row">
+        <div class="brand">
+          <!-- The icon's mark: the model inside a quota ring, over the field it bends. -->
+          <svg class="brand-mark" width="20" height="20" viewBox="0 0 96 96" fill="none" aria-hidden="true">
+            <path d="M29.6 54.4A26 26 0 1 1 66.4 54.4" stroke="url(#agMark)" stroke-width="6.5" stroke-linecap="round" opacity="0.35" />
+            <path d="M29.6 54.4A26 26 0 1 1 70.5 23" stroke="url(#agMark)" stroke-width="6.5" stroke-linecap="round" />
+            <circle cx="48" cy="36" r="12" fill="url(#agMark)" />
+            <path
+              d="M4 72.8L18 72.8C31.2 72.8 34.8 84 48 84C61.2 84 64.8 72.8 78 72.8L92 72.8"
+              stroke="url(#agMark)"
+              stroke-width="6.5"
+              stroke-linecap="round"
+              opacity="0.8"
+            />
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">Antigravity <span class="brand-sub">Maestro</span></span>
+            <button id="health" class="health hidden" type="button" data-key="health" title="Show connections">
+              <i class="health-dot"></i><span id="health-text"></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="brand-actions">
+          <button id="collapse-all" class="icon-btn" aria-label="Collapse all accounts" title="Collapse all">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="11" height="11" rx="2.5" /><path d="M5.5 8h5" />
+            </svg>
+          </button>
+          <button id="refresh-all" class="icon-btn" aria-label="Refresh quotas for every account" title="Refresh quotas for every account">
+            <svg class="spin-target" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M13.2 6.2A5.3 5.3 0 0 0 3.6 4.4" />
+              <path d="M2.8 9.8a5.3 5.3 0 0 0 9.6 1.8" />
+              <path d="M13.4 2.6v3.6H9.8" />
+              <path d="M2.6 13.4V9.8h3.6" />
+            </svg>
+          </button>
+          <button id="add-account" class="icon-btn icon-btn-primary" aria-label="Add a Google account" title="Add a Google account">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+              <path d="M8 3.5v9M3.5 8h9" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav class="segmented" role="tablist" aria-label="Views">
+        <button id="tab-accounts" class="seg active" data-tab="accounts" role="tab" aria-selected="true" aria-controls="accounts-tab">
+          Accounts <span class="seg-count" id="accounts-count"></span>
+        </button>
+        <button id="tab-usage" class="seg" data-tab="usage" role="tab" aria-selected="false" aria-controls="usage-tab">
+          Usage <span class="seg-count" id="usage-count"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="accounts-tab" role="tabpanel" aria-labelledby="tab-accounts">
+        <section class="section hidden" id="integrations-section">
+          <div class="section-head">
+            <span class="eyebrow">Connections</span>
+            <span class="section-meta" id="integrations-meta"></span>
+          </div>
+          <div id="integrations" class="connections"></div>
+        </section>
+
+        <div id="hero"></div>
+
+        <section class="section" id="rotation-section">
+          <div class="section-head">
+            <span class="eyebrow">Rotation</span>
+            <span class="section-meta" id="accounts-meta"></span>
+          </div>
+          <div id="accounts" class="rotation"></div>
+        </section>
+
+        <div id="empty" class="onboard hidden">
+          <div class="onboard-mark" aria-hidden="true">
+            <img src="{{logoUri}}" alt="" width="44" height="44" />
+          </div>
+          <div class="onboard-title">Bring your first account</div>
+          <p class="onboard-desc">
+            Sign in with a Google account to see its model quotas, and serve Claude, Gemini and
+            GPT-OSS to Copilot Chat, Claude Code and Codex.
+          </p>
+          <ol class="onboard-steps">
+            <li><span class="step-n">1</span><span><b>Sign in once per account.</b> Each Google account brings its own quota.</span></li>
+            <li><span class="step-n">2</span><span><b>Pick which one serves.</b> Requests go to that account first.</span></li>
+            <li><span class="step-n">3</span><span><b>It falls back down the list</b> when a pool runs dry.</span></li>
+          </ol>
+          <button id="add-account-empty" class="btn btn-primary btn-cta">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" /></svg>
+            Add Google account
+          </button>
+        </div>
+      </section>
+
+      <section id="usage-tab" class="hidden" role="tabpanel" aria-labelledby="tab-usage">
+        <!--
+          Which span every figure below covers. Usage is kept per clock hour, so
+          the shortest span is the current hour, not a rolling 60 minutes.
+        -->
+        <div id="usage-ranges" class="ranges hidden" role="radiogroup" aria-label="Time range">
+          <button class="range" type="button" role="radio" aria-checked="false" data-range="hour" title="Since the start of the current hour">This hour</button>
+          <button class="range" type="button" role="radio" aria-checked="false" data-range="today" title="Since midnight">Today</button>
+          <button class="range" type="button" role="radio" aria-checked="false" data-range="yesterday" title="Yesterday, midnight to midnight">Yesterday</button>
+          <button class="range" type="button" role="radio" aria-checked="false" data-range="week" aria-label="Last 7 days" title="Today and the 6 days before">7 days</button>
+          <button class="range" type="button" role="radio" aria-checked="false" data-range="month" aria-label="Last 30 days" title="Today and the 29 days before">30 days</button>
+          <button class="range" type="button" role="radio" aria-checked="false" data-range="all" aria-label="All time" title="Everything recorded">All</button>
+        </div>
+        <div id="usage-body"></div>
+        <div id="usage-empty" class="empty glass hidden">
+          <div class="empty-title">No traffic yet</div>
+          <p class="empty-desc">
+            Token usage appears here once a model answers through Copilot, Claude Code or Codex.
+          </p>
+        </div>
+        <section id="trends-section" class="section hidden">
+          <div class="section-head">
+            <span class="eyebrow">Quota history</span>
+          </div>
+          <div id="trends" class="list glass-quiet trows"></div>
+        </section>
+        <!--
+          Its own row, not the Quota history header: that section hides when no
+          account has two readings, while usage can still be listed above.
+        -->
+        <div id="usage-actions" class="usage-actions hidden">
+          <button id="clear-history" class="text-btn" data-key="clear-history" title="Choose how much usage and quota history to forget">Clear history…</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <button id="open-logs" class="link">Open logs</button>
+    </footer>
+
+    <div id="menu" class="menu hidden" role="menu"></div>
+
+    <script src="{{appJsUri}}"></script>
+  </body>
+</html>

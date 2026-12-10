@@ -1,0 +1,10 @@
+/**
+ * Webview entry file
+ * 
+ * Import main app component to trigger all custom element registrations
+ */
+
+import './components/sidebar-app.js';
+
+// Global context menu disable
+document.addEventListener('contextmenu', event => event.preventDefault());

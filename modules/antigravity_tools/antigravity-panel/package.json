@@ -1,0 +1,582 @@
+{
+  "name": "antigravity-panel",
+  "displayName": "Antigravity Panel",
+  "description": "%extension.description%",
+  "version": "2.9.1",
+  "publisher": "n2ns",
+  "author": "N2NS Lab",
+  "license": "Apache-2.0",
+  "sponsor": {
+    "url": "https://github.com/sponsors/n2ns"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/n2ns/antigravity-panel.git"
+  },
+  "homepage": "https://n2ns.com",
+  "bugs": {
+    "url": "https://github.com/n2ns/antigravity-panel/issues"
+  },
+  "qna": "https://github.com/n2ns/antigravity-panel/discussions",
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "Antigravity",
+    "Antigravity Panel",
+    "Antigravity Toolkit",
+    "Antigravity IDE",
+    "Google Antigravity IDE",
+    "Antigravity Dashboard",
+    "Antigravity Quota Monitor",
+    "Antigravity Usage Monitor",
+    "Antigravity Usage Analytics",
+    "Antigravity Cache Manager",
+    "Antigravity Auto Accept",
+    "Antigravity Agent Tools",
+    "Quota Monitor",
+    "AI Usage",
+    "Usage Monitor",
+    "Usage Analytics",
+    "Cache Manager",
+    "Auto Accept",
+    "Context Window",
+    "Antigravity Context Monitor",
+    "Gemini",
+    "Claude",
+    "GPT",
+    "Google AI",
+    "AI Commit Message"
+  ],
+  "galleryBanner": {
+    "color": "#1a1a2e",
+    "theme": "dark"
+  },
+  "icon": "assets/icon.png",
+  "extensionKind": [
+    "workspace",
+    "ui"
+  ],
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "l10n": "./l10n",
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "tfa-sidebar",
+          "title": "%viewsContainers.tfa-sidebar.title%",
+          "icon": "assets/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "tfa-sidebar": [
+        {
+          "type": "webview",
+          "id": "tfa.sidebar",
+          "name": "%views.tfa.sidebar.name%",
+          "icon": "assets/icon.svg"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "tfa.openPanel",
+        "title": "%command.openPanel.title%",
+        "category": "%extension.category%"
+      },
+      {
+        "command": "tfa.showCacheSize",
+        "title": "%command.showCacheSize.title%",
+        "category": "%extension.category%"
+      },
+      {
+        "command": "tfa.cleanCache",
+        "title": "%command.cleanCache.title%",
+        "category": "%extension.category%",
+        "icon": "$(trash)"
+      },
+      {
+        "command": "tfa.refreshQuota",
+        "title": "%command.refreshQuota.title%",
+        "category": "%extension.category%",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "tfa.showDisclaimer",
+        "title": "%command.showDisclaimer.title%",
+        "category": "%extension.category%",
+        "icon": "$(info)"
+      },
+      {
+        "command": "tfa.openSettings",
+        "title": "%command.openSettings.title%",
+        "category": "%extension.category%",
+        "icon": "$(settings-gear)"
+      },
+      {
+        "command": "tfa.restartLanguageServer",
+        "title": "%command.restartLanguageServer.title%",
+        "category": "%extension.category%",
+        "icon": "$(sync)"
+      },
+      {
+        "command": "tfa.restartUserStatusUpdater",
+        "title": "%command.restartUserStatusUpdater.title%",
+        "category": "%extension.category%",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "tfa.runDiagnostics",
+        "title": "%command.runDiagnostics.title%",
+        "category": "%extension.category%",
+        "icon": "$(pulse)"
+      },
+      {
+        "command": "tfa.showLogs",
+        "title": "%command.showLogs.title%",
+        "category": "%extension.category%",
+        "icon": "$(output)"
+      },
+      {
+        "command": "tfa.toggleAutoAccept",
+        "title": "%command.toggleAutoAccept.title%",
+        "category": "%extension.category%",
+        "icon": "$(check-all)"
+      },
+      {
+        "command": "tfa.generateCommitMessageClaude",
+        "title": "%command.generateCommitMessageClaude.title%",
+        "category": "%extension.category%",
+        "icon": "$(sparkle)"
+      },
+      {
+        "command": "tfa.setAnthropicApiKey",
+        "title": "%command.setAnthropicApiKey.title%",
+        "category": "%extension.category%",
+        "icon": "$(key)"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "tfa.restartLanguageServer",
+          "when": "tfa.antigravity"
+        },
+        {
+          "command": "tfa.restartUserStatusUpdater",
+          "when": "tfa.antigravity"
+        },
+        {
+          "command": "tfa.toggleAutoAccept",
+          "when": "tfa.antigravity"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "tfa.refreshQuota",
+          "when": "view == tfa.sidebar",
+          "group": "navigation@3"
+        },
+        {
+          "command": "tfa.showDisclaimer",
+          "when": "view == tfa.sidebar",
+          "group": "navigation@1"
+        },
+        {
+          "command": "tfa.openSettings",
+          "when": "view == tfa.sidebar",
+          "group": "navigation@2"
+        }
+      ]
+    },
+    "configuration": [
+      {
+        "title": "%config.title.dashboard%",
+        "properties": {
+          "tfa.dashboard.gaugeStyle": {
+            "type": "string",
+            "default": "semi-arc",
+            "order": 10,
+            "enum": [
+              "semi-arc",
+              "classic-donut"
+            ],
+            "enumDescriptions": [
+              "%config.quotaDisplayStyle.semi-arc%",
+              "%config.quotaDisplayStyle.classic-donut%"
+            ],
+            "description": "%config.dashboard.gaugeStyle.description%"
+          },
+          "tfa.dashboard.uiScale": {
+            "type": "number",
+            "default": 1,
+            "minimum": 0.8,
+            "maximum": 2,
+            "order": 15,
+            "description": "%config.dashboard.uiScale.description%"
+          },
+          "tfa.dashboard.showWeeklyCard": {
+            "type": "boolean",
+            "default": true,
+            "order": 35,
+            "description": "%config.dashboard.showWeeklyCard.description%"
+          },
+          "tfa.dashboard.showUserInfoCard": {
+            "type": "boolean",
+            "default": true,
+            "order": 60,
+            "description": "%config.dashboard.showUserInfoCard.description%"
+          },
+          "tfa.dashboard.showCreditsCard": {
+            "type": "boolean",
+            "default": false,
+            "order": 65,
+            "description": "%config.dashboard.showCreditsCard.description%"
+          },
+          "tfa.dashboard.viewMode": {
+            "type": "string",
+            "default": "groups",
+            "order": 20,
+            "enum": [
+              "groups",
+              "models"
+            ],
+            "enumDescriptions": [
+              "%config.visualizationMode.groups%",
+              "%config.visualizationMode.models%"
+            ],
+            "description": "%config.dashboard.viewMode.description%"
+          },
+          "tfa.dashboard.primaryQuotaWindow": {
+            "type": "string",
+            "default": "5h",
+            "order": 25,
+            "enum": [
+              "5h",
+              "weekly"
+            ],
+            "enumDescriptions": [
+              "%config.dashboard.primaryQuotaWindow.5h%",
+              "%config.dashboard.primaryQuotaWindow.weekly%"
+            ],
+            "description": "%config.dashboard.primaryQuotaWindow.description%"
+          },
+          "tfa.dashboard.historyRange": {
+            "type": "number",
+            "default": 90,
+            "minimum": 10,
+            "maximum": 120,
+            "order": 30,
+            "description": "%config.dashboard.historyRange.description%"
+          },
+          "tfa.dashboard.refreshRate": {
+            "type": "number",
+            "default": 90,
+            "minimum": 30,
+            "order": 40,
+            "description": "%config.dashboard.refreshRate.description%"
+          },
+          "tfa.dashboard.includeSecondaryModels": {
+            "type": "boolean",
+            "default": false,
+            "order": 50,
+            "description": "%config.dashboard.includeSecondaryModels.description%"
+          }
+        }
+      },
+      {
+        "title": "%config.title.status%",
+        "properties": {
+          "tfa.status.showQuota": {
+            "type": "boolean",
+            "default": true,
+            "order": 10,
+            "description": "%config.status.showQuota.description%"
+          },
+          "tfa.status.showCache": {
+            "type": "boolean",
+            "default": true,
+            "order": 20,
+            "description": "%config.status.showCache.description%"
+          },
+          "tfa.status.showCredits": {
+            "type": "boolean",
+            "default": true,
+            "order": 22,
+            "description": "%config.status.showCredits.description%"
+          },
+          "tfa.status.quotaWindow": {
+            "type": "string",
+            "default": "5h",
+            "order": 25,
+            "enum": [
+              "5h",
+              "weekly",
+              "both"
+            ],
+            "enumDescriptions": [
+              "%config.status.quotaWindow.5h%",
+              "%config.status.quotaWindow.weekly%",
+              "%config.status.quotaWindow.both%"
+            ],
+            "description": "%config.status.quotaWindow.description%"
+          },
+          "tfa.status.scope": {
+            "type": "string",
+            "default": "all",
+            "order": 35,
+            "enum": [
+              "primary",
+              "all"
+            ],
+            "enumDescriptions": [
+              "%config.status.scope.primary%",
+              "%config.status.scope.all%"
+            ],
+            "description": "%config.status.scope.description%"
+          },
+          "tfa.status.hiddenPools": {
+            "type": "array",
+            "default": [],
+            "order": 36,
+            "items": {
+              "type": "string",
+              "enum": [
+                "gemini",
+                "non-google"
+              ]
+            },
+            "uniqueItems": true,
+            "description": "%config.status.hiddenPools.description%"
+          },
+          "tfa.status.warningThreshold": {
+            "type": "number",
+            "default": 40,
+            "minimum": 5,
+            "maximum": 100,
+            "order": 40,
+            "description": "%config.status.warningThreshold.description%"
+          },
+          "tfa.status.criticalThreshold": {
+            "type": "number",
+            "default": 20,
+            "minimum": 1,
+            "maximum": 50,
+            "order": 50,
+            "description": "%config.status.criticalThreshold.description%"
+          }
+        }
+      },
+      {
+        "title": "%config.title.context%",
+        "properties": {
+          "tfa.context.warningThreshold": {
+            "type": "number",
+            "default": 80,
+            "minimum": 50,
+            "maximum": 99,
+            "order": 10,
+            "description": "%config.context.warningThreshold.description%"
+          }
+        }
+      },
+      {
+        "title": "%config.title.cache%",
+        "properties": {
+          "tfa.cache.autoClean": {
+            "type": "boolean",
+            "default": false,
+            "scope": "application",
+            "order": 10,
+            "description": "%config.cache.autoClean.description%"
+          },
+          "tfa.cache.autoCleanKeepCount": {
+            "type": "integer",
+            "default": 5,
+            "minimum": 1,
+            "maximum": 50,
+            "scope": "application",
+            "order": 20,
+            "description": "%config.cache.autoCleanKeepCount.description%"
+          },
+          "tfa.cache.scanInterval": {
+            "type": "number",
+            "default": 120,
+            "minimum": 30,
+            "maximum": 600,
+            "order": 30,
+            "description": "%config.cache.scanInterval.description%"
+          },
+          "tfa.cache.warningSize": {
+            "type": "number",
+            "default": 500,
+            "minimum": 100,
+            "scope": "application",
+            "order": 40,
+            "description": "%config.cache.warningSize.description%"
+          },
+          "tfa.cache.hideEmptyFolders": {
+            "type": "boolean",
+            "default": false,
+            "order": 50,
+            "description": "%config.cache.hideEmptyFolders.description%"
+          }
+        }
+      },
+      {
+        "title": "%config.title.system%",
+        "properties": {
+          "tfa.system.serverHost": {
+            "type": "string",
+            "default": "127.0.0.1",
+            "scope": "application",
+            "order": 10,
+            "description": "%config.system.serverHost.description%"
+          },
+          "tfa.system.apiPath": {
+            "type": "string",
+            "default": "/exa.language_server_pb.LanguageServerService/GetUserStatus",
+            "scope": "application",
+            "order": 20,
+            "description": "%config.system.apiPath.description%"
+          },
+          "tfa.system.debugMode": {
+            "type": "boolean",
+            "default": false,
+            "order": 99,
+            "description": "%config.system.debugMode.description%"
+          },
+          "tfa.system.autoAccept": {
+            "type": "boolean",
+            "default": false,
+            "scope": "application",
+            "order": 30,
+            "description": "%config.system.autoAccept.description%"
+          },
+          "tfa.system.autoAcceptInterval": {
+            "type": "number",
+            "default": 800,
+            "minimum": 200,
+            "maximum": 5000,
+            "order": 31,
+            "description": "%config.system.autoAcceptInterval.description%"
+          },
+          "tfa.system.autoAcceptTerminal": {
+            "type": "boolean",
+            "default": false,
+            "scope": "application",
+            "order": 32,
+            "description": "%config.system.autoAcceptTerminal.description%"
+          },
+          "tfa.system.notifyOnQuotaReset": {
+            "type": "boolean",
+            "default": true,
+            "order": 40,
+            "description": "%config.system.notifyOnQuotaReset.description%"
+          },
+          "tfa.system.notifyOnAbnormalDrain": {
+            "type": "boolean",
+            "default": true,
+            "order": 41,
+            "description": "%config.system.notifyOnAbnormalDrain.description%"
+          }
+        }
+      },
+      {
+        "title": "%config.title.commitMessage%",
+        "properties": {
+          "tfa.commitMessageClaude.endpoint": {
+            "type": "string",
+            "default": "http://localhost:11434/api/generate",
+            "scope": "application",
+            "order": 5,
+            "description": "%config.commitMessageClaude.endpoint.description%"
+          },
+          "tfa.commitMessageClaude.model": {
+            "type": "string",
+            "default": "llama3.2",
+            "order": 10,
+            "description": "%config.commitMessageClaude.model.description%"
+          },
+          "tfa.commitMessageClaude.maxDiffChars": {
+            "type": "number",
+            "default": 80000,
+            "minimum": 1000,
+            "maximum": 200000,
+            "order": 20,
+            "description": "%config.commitMessageClaude.maxDiffChars.description%"
+          },
+          "tfa.commitMessageClaude.format": {
+            "type": "string",
+            "default": "conventional",
+            "order": 30,
+            "enum": [
+              "conventional",
+              "simple"
+            ],
+            "enumDescriptions": [
+              "%config.commitMessageClaude.format.conventional%",
+              "%config.commitMessageClaude.format.simple%"
+            ],
+            "description": "%config.commitMessageClaude.format.description%"
+          }
+        }
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node ./esbuild.js",
+    "watch": "node ./esbuild.js --watch --sourcemap",
+    "vscode:prepublish": "npm run build",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "typecheck:debug": "tsc -p tsconfig.debug.json --noEmit",
+    "check:l10n": "node ./scripts/check_l10n.js",
+    "test": "tsc -p tsconfig.test.json && node ./out/test/runUnitTests.js",
+    "test:server": "tsc -p tsconfig.test.json && node ./out/test/runServerTests.js",
+    "debug:processes": "node ./scripts/debug/inspect-language-server-processes.js",
+    "debug:quota": "node ./scripts/debug/fetch-real-quota.js",
+    "debug:server": "tsc -p tsconfig.debug.json && node ./out/debug/scripts/debug/verify-production-server-connection.js",
+    "debug:windows-tree": "node ./scripts/debug/inspect-windows-process-tree.js",
+    "package": "vsce package",
+    "postpackage": "node ./scripts/sync-build.js",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^26.6.5",
+    "@types/sinon": "^22.0.0",
+    "@types/vscode": "1.104.0",
+    "@types/ws": "^8.18.2",
+    "@vscode/vsce": "^4.0.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.12.0",
+    "glob": "^13.0.6",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.0",
+    "mocha": "^12.0.3",
+    "ovsx": "^1.2.0",
+    "sinon": "^22.1.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.71.1"
+  },
+  "dependencies": {
+    "@vscode/codicons": "^0.0.45",
+    "lit": "^3.3.3",
+    "ws": "^8.22.0"
+  },
+  "lint-staged": {
+    "src/**/*.ts": [
+      "eslint --fix --no-warn-ignored"
+    ]
+  }
+}

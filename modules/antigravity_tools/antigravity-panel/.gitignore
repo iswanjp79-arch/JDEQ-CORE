@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build output
+out/
+.out-*/
+dist/
+
+# VS Code test environment
+.vscode-test/
+
+# Package files
+*.vsix
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+/local_bak
+/tmp/
+
+# Backup files
+*.bak
+
+# Test data files (PII concerns)
+response_*.json
+*-test.json
+RAW-SERVER-TEST.json
+docs/RAW-SERVER-TEST.json

@@ -1,0 +1,166 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.GitHubService = void 0;
+const https = require("https");
+const REPO_NAME = 'antigravity-sync-data';
+class GitHubService {
+    constructor() { }
+    setToken(token) {
+        this.token = token;
+    }
+    async request(method, path, body) {
+        return new Promise((resolve, reject) => {
+            const options = {
+                hostname: 'api.github.com',
+                path: path,
+                method: method,
+                headers: {
+                    'User-Agent': 'Antigravity-Sync-Extension',
+                    'Authorization': `token ${this.token}`,
+                    'Accept': 'application/vnd.github.v3+json',
+                    'Content-Type': 'application/json'
+                }
+            };
+            const req = https.request(options, (res) => {
+                let data = '';
+                res.on('data', (chunk) => data += chunk);
+                res.on('end', () => {
+                    if (res.statusCode && res.statusCode >= 200 && res.statusCode < 300) {
+                        try {
+                            resolve(JSON.parse(data));
+                        }
+                        catch (e) {
+                            resolve(data); // Handle non-JSON responses if any
+                        }
+                    }
+                    else {
+                        reject(new Error(`GitHub API Error: ${res.statusCode} ${data}`));
+                    }
+                });
+            });
+            req.on('error', (e) => reject(e));
+            if (body) {
+                req.write(JSON.stringify(body));
+            }
+            req.end();
+        });
+    }
+    async getAuthenticatedUser() {
+        return this.request('GET', '/user');
+    }
+    async ensureRepoExists() {
+        try {
+            const user = await this.getAuthenticatedUser();
+            await this.request('GET', `/repos/${user.login}/${REPO_NAME}`);
+        }
+        catch (e) {
+            if (e.message && e.message.includes('404')) {
+                await this.request('POST', '/user/repos', {
+                    name: REPO_NAME,
+                    private: true,
+                    description: 'Storage for Antigravity Sync Extension',
+                    auto_init: true // Initialize with README to avoid empty repo issues
+                });
+            }
+            else {
+                throw e;
+            }
+        }
+    }
+    async uploadFiles(files, message = 'Update settings') {
+        const user = await this.getAuthenticatedUser();
+        let parentCommitSha;
+        let baseTreeSha;
+        // 1. Get current commit SHA of main branch
+        try {
+            const ref = await this.request('GET', `/repos/${user.login}/${REPO_NAME}/git/ref/heads/main`);
+            parentCommitSha = ref.object.sha;
+            const commit = await this.request('GET', `/repos/${user.login}/${REPO_NAME}/git/commits/${parentCommitSha}`);
+            baseTreeSha = commit.tree.sha;
+        }
+        catch (e) {
+            // Branch doesn't exist or repo is empty
+        }
+        // 2. Create a Tree
+        const treeItems = files.map(file => ({
+            path: file.path,
+            mode: '100644',
+            type: 'blob',
+            content: file.content
+        }));
+        let tree;
+        try {
+            tree = await this.request('POST', `/repos/${user.login}/${REPO_NAME}/git/trees`, {
+                base_tree: baseTreeSha,
+                tree: treeItems
+            });
+        }
+        catch (e) {
+            if (e.message && e.message.includes('Git Repository is empty')) {
+                // Repo is empty, we must initialize it using the Contents API first
+                await this.createInitialCommit(user.login);
+                // After init, we need to restart the upload process to get the correct refs
+                return this.uploadFiles(files, message);
+            }
+            throw e;
+        }
+        // 3. Create a commit
+        const commitPayload = {
+            message: message,
+            tree: tree.sha,
+            parents: parentCommitSha ? [parentCommitSha] : []
+        };
+        const commit = await this.request('POST', `/repos/${user.login}/${REPO_NAME}/git/commits`, commitPayload);
+        // 4. Update or Create the reference
+        if (parentCommitSha) {
+            await this.request('PATCH', `/repos/${user.login}/${REPO_NAME}/git/refs/heads/main`, {
+                sha: commit.sha,
+                force: true
+            });
+        }
+        else {
+            // Create ref
+            await this.request('POST', `/repos/${user.login}/${REPO_NAME}/git/refs`, {
+                ref: 'refs/heads/main',
+                sha: commit.sha
+            });
+        }
+    }
+    async createInitialCommit(owner) {
+        // Create a README.md to initialize the repo
+        const content = Buffer.from('# Antigravity Sync Data\n\nThis repository stores your settings.').toString('base64');
+        await this.request('PUT', `/repos/${owner}/${REPO_NAME}/contents/README.md`, {
+            message: 'Initial commit',
+            content: content
+        });
+    }
+    async downloadFiles() {
+        const user = await this.getAuthenticatedUser();
+        // Get the tree recursively
+        try {
+            const ref = await this.request('GET', `/repos/${user.login}/${REPO_NAME}/git/ref/heads/main`);
+            const treeSha = ref.object.sha;
+            const tree = await this.request('GET', `/repos/${user.login}/${REPO_NAME}/git/trees/${treeSha}?recursive=1`);
+            const files = [];
+            for (const item of tree.tree) {
+                if (item.type === 'blob') {
+                    // Fetch blob content
+                    const blob = await this.request('GET', item.url); // url is blob url
+                    // blob content is base64 encoded
+                    const content = Buffer.from(blob.content, 'base64').toString('utf-8');
+                    files.push({
+                        path: item.path,
+                        content: content
+                    });
+                }
+            }
+            return files;
+        }
+        catch (e) {
+            // If repo empty or branch missing
+            return [];
+        }
+    }
+}
+exports.GitHubService = GitHubService;
+//# sourceMappingURL=githubService.js.map
