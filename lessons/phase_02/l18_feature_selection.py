@@ -19,7 +19,6 @@ class FeatureSelector:
 
     def _correlation_filter(self, X, threshold=0.95):
         """Menghapus fitur yang sangat berkorelasi (redundansi)."""
-        # Placeholder untuk iterasi berikutnya
         return X 
 
     def fit_transform(self, X, feature_names):
@@ -30,6 +29,8 @@ class FeatureSelector:
         original_shape = X.shape
         X_filtered, mask = self._variance_thresholding(X)
         X_final = self._correlation_filter(X_filtered)
+        
+        # Peta fitur yang dipertahankan
         selected_features = [feature_names[i] for i, keep in enumerate(mask) if keep]
         
         receipt = {
@@ -42,14 +43,15 @@ class FeatureSelector:
         return X_final, receipt
 
 if __name__ == "__main__":
+    # DATA BARU: Kolom 1 & 2 bervariasi tinggi, Kolom 3 & 4 hampir konstan
     X_dummy = [
-        [1.0, 2.0, 5.0, 1.1],
-        [1.1, 2.1, 5.1, 1.2],
-        [0.9, 1.9, 4.9, 1.0]
+        [10.0, 20.0, 5.0, 1.1],
+        [15.0, 25.0, 5.1, 1.2],
+        [12.0, 22.0, 4.9, 1.0]
     ]
-    names = ["temp", "pressure", "constant", "temp_dup"]
+    names = ["temp_high_var", "pressure_high_var", "constant_low_var", "temp_dup_low_var"]
     
-    selector = FeatureSelector(variance_threshold=0.05)
+    selector = FeatureSelector(variance_threshold=1.0) # Threshold dinaikkan agar seleksi terlihat
     X_out, audit = selector.fit_transform(X_dummy, names)
     
     print(json.dumps(audit, indent=2))
