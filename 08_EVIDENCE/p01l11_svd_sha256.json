@@ -1,0 +1,11 @@
+{
+    "doc_id": "MJD-TC-20261207-AG07-P01L11-SVD-VSCODE-109",
+    "timestamp_utc": "2026-12-06T19:26:13Z",
+    "artifacts": {
+        "phases/01-math-foundations/11-singular-value-decomposition/code/svd.py": "d3ff4a597a4d9e666d87a6520d65609e131d99ccef74756aab64ad6d6aece2a9",
+        "phases/01-math-foundations/11-singular-value-decomposition/code/svd.jl": "c9de0ebacaa9e00bba64c89c9291cee1b3dbae3d8aca3bd5fe7913faa1309fea",
+        "phases/01-math-foundations/11-singular-value-decomposition/outputs/skill-svd.md": "31e12e634a20fdddbdb8537d5eb3e2c15720bcd73e8506508f1a80156d18c409",
+        "docs/PHASE01_LESSON11_SVD_ASI.md": "9adf2cc003f941e31572264537b3700d7847cf79c280e8734d253379452fd304",
+        "tests/test_svd.py": "f491c7be90492d94fa671297d46aefd4255b1aef084150380d68cc655bc03769"
+    }
+}

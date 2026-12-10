@@ -1,0 +1,39 @@
+{
+  "task_id": "MJD-TC-20261205-AG03-PHASE01-L01-LINEAR-ALGEBRA-099",
+  "control_ref": "MJD-DC-S-03",
+  "target_branch": "feat/phase-01-linear-algebra-intuition-099",
+  "allowed_paths": [
+    "modules/mja-gits-asi-roadmap/lessons/phase01_lesson01_linear_algebra_intuition.json",
+    "modules/mja-gits-asi-roadmap/code/linear_algebra_asi_engine.py",
+    "modules/mja-gits-asi-roadmap/code/linear_algebra_asi_engine.jl",
+    "modules/mja-gits-asi-roadmap/code/asi_lesson_converter.py",
+    "docs/linear_algebra_intuition_sop.md"
+  ],
+  "wbs": [
+    {"phase": "A", "name": "Foundation", "weight_percent": 15},
+    {"phase": "B", "name": "Toolchain Core", "weight_percent": 25},
+    {"phase": "C", "name": "AI Compute", "weight_percent": 20},
+    {"phase": "D", "name": "Integration and Verification", "weight_percent": 25},
+    {"phase": "E", "name": "Commissioning and Handover", "weight_percent": 15}
+  ],
+  "progress_factors": {
+    "NOT_STARTED": 0.0,
+    "IN_PROGRESS": 0.0,
+    "IMPLEMENTED": 0.5,
+    "VERIFIED": 0.8,
+    "ACCEPTED": 0.9,
+    "COMMISSIONED": 1.0
+  },
+  "pyramids": [
+    {"id": "P1", "name": "Identity"},
+    {"id": "P2", "name": "Lineage"},
+    {"id": "P3", "name": "Semantic"},
+    {"id": "P4", "name": "Succession"}
+  ],
+  "engines": [
+    {"id": "G1", "name": "Identity"},
+    {"id": "G2", "name": "Integrity"},
+    {"id": "G3", "name": "Governance"},
+    {"id": "G4", "name": "Recovery"}
+  ]
+}

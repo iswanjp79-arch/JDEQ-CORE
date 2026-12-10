@@ -1,0 +1,52 @@
+{
+  "task_id": "MJD-TC-20261205-AG07-PHASE01-L03-MATRIX-TRANSFORMATIONS-087",
+  "module_id": "MICO-ASI-MATH-ENGINE-L03",
+  "phase": "Phase 01",
+  "lesson": "03",
+  "title": "Matrix Transformations, Eigen Analysis & Geometric Operators",
+  "parent_commit_short": "35814bf",
+  "parent_commit_full": "35814bf235d2933988b93d1286eae21d197f5517",
+  "target_branch": "feat/phase-01-matrix-transformations-087",
+  "wbs_phases": {
+    "A": { "name": "Foundation - Vector & Matrix Lineage", "weight": 0.15 },
+    "B": { "name": "2D/3D Transformation Core", "weight": 0.25 },
+    "C": { "name": "Eigen/Determinant Engine", "weight": 0.20 },
+    "D": { "name": "Verification, AI & Civil Helpers", "weight": 0.25 },
+    "E": { "name": "PR Handover to AG-04/AG-06/L0", "weight": 0.15 }
+  },
+  "repo_pyramids": {
+    "P1_Identity": "Lesson 03 module owns transformations/eigen API only; Matrix/Vector remain in Lesson 02.",
+    "P2_Lineage": "Imports Vector and Matrix from lesson02_vectors_matrices via dynamic sys.path insertion.",
+    "P3_Semantic": "Pure standard-library math; deterministic output; no hidden state.",
+    "P4_Succession": "Feeds PCA, RNN stability analysis, spectral clustering, and civil Mohr-circle tooling."
+  },
+  "gits_engines": {
+    "G1_Identity": "AG-07 DeepSeek Technical Executor",
+    "G2_Integrity": "SHA-256 per artifact; CHAIN.jsonl read-only verification",
+    "G3_Governance": "MJD-DC-S-03 | MJD-GOV-EXECUTOR-PROTOCOL-001 | MJD-L7-S-002",
+    "G4_Recovery": "PR-based merge only; zero duplication of Lesson 01/02 artifacts"
+  },
+  "dependencies": {
+    "lesson02_init": {
+      "path": "modules/math-foundations/lesson02_vectors_matrices/__init__.py",
+      "sha256": "edbb0e43b108ec84a31c1c312aac099faf84331c8922d895a7543a2716142138"
+    },
+    "lesson02_matrices": {
+      "path": "modules/math-foundations/lesson02_vectors_matrices/matrices.py",
+      "sha256": "6dbd4000de732a44f3c1cbc9f8d014b6a0814c85dce1c3e66e6f92724cf18232"
+    }
+  },
+  "ai_domain_mapping": {
+    "pca": "Eigen-decomposition of covariance matrix via eigendecomposition_2x2.",
+    "rnn_stability": "analyze_rnn_spectral_stability reports spectral radius and transient growth note.",
+    "spectral_clustering": "eigenpairs_2x2 supplies real eigenvectors for graph Laplacian toy cases.",
+    "world_model_deterministic_state_simulation": "compose() gives deterministic ordered transform pipeline."
+  },
+  "governance": {
+    "status": "COMPLETED_PENDING_REVIEW",
+    "authority": "L0_ISWAN_JUMAN_PANCORO",
+    "auditor": "AG-04 (Claude) + AG-06 (Mistral)",
+    "next_gate": "OPEN_PR_FOR_AG04_AG06_AUDIT_AND_L0_MERGE_APPROVAL",
+    "self_merge_permitted": false
+  }
+}

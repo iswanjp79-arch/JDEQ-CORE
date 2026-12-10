@@ -1,0 +1,17 @@
+{
+  "task_id": "MJD-TC-20261209-AG07-TREEL-UNIFIED-CONSOLIDATION-001",
+  "timestamp_utc": "2026-12-09T11:42:37Z",
+  "branch": "fix/p02l08-readme-and-baseline-guard",
+  "base_commit": "3ce46ad",
+  "implementation_commit": "c228574a98deba7764d7e4b79efa2625a109cb8d",
+  "archived_legacy_folders": 24,
+  "artifact_sha256": {
+    "svd.py": "0ad976efdf35b1868cbc94486941600cde39f5aeba2df660f5c6c67eb8c359db",
+    "docs/folder_live_mapping.md": "6f13e4d7ee13ae82ea20f54e58fae9421d5aeba578e0ed6bed337e4c4c1b0e7b",
+    "README.md": "7c50074306cbebf1dfabb890056d6a1db40f9d8da0b6f6400e0521c19bc7a050",
+    "phases/00-foundation/edic-integration-guard/TASK_CARD_EDIC_001_SKELETON.md": "ba4c56f4d2db2954817e02d2978553d6a5b41b599ed701e92056672bac59ab96"
+  },
+  "pull_request_url": "https://github.com/iswanjp79-arch/JDEQ-CORE/pull/52",
+  "self_hash": false,
+  "execution_status": "COMPLETED_PENDING_REVIEW"
+}

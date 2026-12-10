@@ -1,0 +1,31 @@
+{
+  "document_id": "MJD-P01-L07-BAYES-097",
+  "task_id": "MJD-TC-20261206-AG07-PHASE01-LESSON07-BAYES-097-FINAL",
+  "authority": "L0_ISWAN_JUMAN_PANCORO",
+  "executor": "AG-07_TECHNICAL_EXECUTOR (DeepSeek)",
+  "gateway": "AG-002 (JARVIS)",
+  "baseline_main_sha": "6cc6691782c0da0f4449cfa597add719fc5900f4",
+  "feature_branch": "feat/phase-01-lesson07-bayes-097",
+  "feature_head_before_evidence_commit": "6cc6691782c0da0f4449cfa597add719fc5900f4",
+  "test_results": "PASS",
+  "runtime_test_count": 21,
+  "runtime_seconds": 0.325,
+  "l6_status": "READ_ONLY_VERIFIED",
+  "governance_status": "COMPLETED_PENDING_REVIEW",
+  "locks": [
+    "INV-1",
+    "INV-2",
+    "INV-3",
+    "INV-4",
+    "INV-5",
+    "INV-6",
+    "LOCK-G",
+    "LOCK-F"
+  ],
+  "timestamp_utc": "2026-12-05T18:22:42Z",
+  "artifact_sha256": {
+    "phases/01-math-foundations/07-bayes-theorem/code/bayes.py": "487343b5867dc8dc3466803c30624ea035f403d48636b65e2437a01b2029cb3d",
+    "phases/01-math-foundations/07-bayes-theorem/outputs/skill-bayesian-reasoning.md": "fcd0bd11af2ef73ce7346ae62f759e5d3aabc93ad0c4037161b98c49dbcc4712",
+    "phases/01-math-foundations/07-bayes-theorem/tests/test_bayes.py": "8e6fb000f8db061aebafea9d84627027c59c6bbf0af297b7d87231240d8c1b95"
+  }
+}

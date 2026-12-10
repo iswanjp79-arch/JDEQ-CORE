@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "workbench-filesystem": {
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-filesystem@2.4.2",
+        "--read-only",
+        "D:\\MICO_STAGING\\WORKBENCH_AGY"
+      ],
+      "disabled": true,
+      "cwd": "D:\\MICO_STAGING\\WORKBENCH_AGY",
+      "command": "cmd"
+    }
+  }
+}

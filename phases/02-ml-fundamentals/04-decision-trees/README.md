@@ -1,0 +1,2 @@
+# Phase 02 - Lesson 04: Decision Trees and Random Forests
+Implementasi from-scratch untuk Decision Tree (gini/entropy) dan Random Forest (bootstrap, feature randomization, majority voting), dilengkapi dengan MDI feature importance dan permutation importance.

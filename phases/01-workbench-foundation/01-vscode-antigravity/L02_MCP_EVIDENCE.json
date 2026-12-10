@@ -1,0 +1,8 @@
+{
+  "task_id": "MJD-TC-20261210-AG07-VSCODE-AGY-L02-008",
+  "timestamp": "2026-12-10T11:18:54.7219837Z",
+  "test_target": "@modelcontextprotocol/server-filesystem@2.4.2",
+  "path_jail": "D:\\MICO_STAGING\\WORKBENCH_AGY",
+  "mode": "READ_ONLY",
+  "mcp_raw_output": "(node:8712) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\r\n(Use `node --trace-deprecation ...` to show where the warning was created)"
+}

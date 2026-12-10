@@ -1,0 +1,29 @@
+# RAHASIA
+.env
+*.key
+config_secrets.json
+# Python
+__pycache__/
+*.pyc
+# Sistem
+.DS_Store
+Thumbs.db
+
+# BEGIN MICO-JDEQ-LESSON02-ARTIFACT-PROTECTION
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+target/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.gguf
+# END MICO-JDEQ-LESSON02-ARTIFACT-PROTECTION
+
+*.env
+!.env.example

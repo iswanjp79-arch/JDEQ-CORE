@@ -1,0 +1,29 @@
+{
+  "source_file": "Master_Monev_AFT_Ahmad_Yani_Dev.xlsx",
+  "sheet_name": "year activity 2026",
+  "extracted_at": "2026-12-10T13:37:47.1923152Z",
+  "total_tasks": 3,
+  "tasks": [
+    {
+      "id": "AFT-01",
+      "equipment": "Floating Suction T - 01",
+      "period": "Weekly",
+      "task_status": "True",
+      "tree_l": "L1_PHYSICAL"
+    },
+    {
+      "id": "AFT-02",
+      "equipment": "Free Vent T - 01",
+      "period": "Monthly",
+      "task_status": "False",
+      "tree_l": "L1_PHYSICAL"
+    },
+    {
+      "id": "AFT-03",
+      "equipment": "Pump and Motor Check P-201",
+      "period": "3 Monthly",
+      "task_status": "True",
+      "tree_l": "L3_RUNTIME"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "task_id": "MJD-TC-20261205-AG07-LESSON05-JUPYTER-082",
+  "lesson_id": "PHASE-00-LESSON-05",
+  "repo": "iswanjp79-arch/JDEQ-CORE",
+  "branch": "feat/phase-00-jupyter-notebooks-080",
+  "authority": "L0_ISWAN_JUMAN_PANCORO_ST",
+  "learning_objectives": [
+    "Understand Jupyter Notebook execution models and hidden state risks.",
+    "Implement kernel and memory hygiene in data science workflows.",
+    "Bridge interactive exploration to deterministic Python scripts.",
+    "Apply Civil Engineering QTO and RAB data sanitization in notebooks."
+  ],
+  "dependency_status": "UNKNOWN",
+  "mapping": {
+    "REPO": ["P1", "P2", "P3", "P4"],
+    "GITS": ["G1", "G2", "G3", "G4"]
+  },
+  "wbs_phases": [
+    { "phase": 1, "name": "Eksplorasi & Setup", "weight": 0.15 },
+    { "phase": 2, "name": "Eksperimen & Prototyping", "weight": 0.25 },
+    { "phase": 3, "name": "Verifikasi & Hygiene", "weight": 0.20 },
+    { "phase": 4, "name": "Ekstraksi Kode Deterministik", "weight": 0.25 },
+    { "phase": 5, "name": "Audit & Penerimaan L0", "weight": 0.15 }
+  ],
+  "acceptance_criteria": [
+    "Notebook runs top-to-bottom without errors.",
+    "No hidden state dependencies remain.",
+    "All heavy computations are extracted to standalone scripts."
+  ],
+  "colab_policy": {
+    "T4_timeout": "Dynamic condition based on usage limits, not guaranteed.",
+    "packages": "Dynamic environment, do not rely on pre-installed non-standard packages.",
+    "drive": "Not a canonical Single Source of Truth (SSOT)."
+  },
+  "install_restrictions": "NO_AUTOMATIC_PIP_INSTALL"
+}

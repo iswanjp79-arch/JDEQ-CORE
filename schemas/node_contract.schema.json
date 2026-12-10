@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/iswanjp79-arch/JDEQ-CORE/schemas/node_contract.schema.json",
+  "title": "MICO-JDEQ Node Contract",
+  "description": "Schema pengunci identitas 5 node fisik, larangan layer L4/L6/L7 pada Edge Node, dan status CLOSED_NO_TOUCH.",
+  "type": "object",
+  "required": ["node_id", "name", "ordinal", "node_class", "ssot_owner", "allowed_layers", "prohibited_layers", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "node_id": { "type": "string", "enum": ["NODE-01-PC-I5", "NODE-02-Z83", "NODE-03-HP-MINI", "NODE-04-VIVO-Y28", "NODE-05-INFINIX-X653C"] },
+    "name": { "type": "string", "enum": ["PC-i5", "Z83", "HP-Mini", "Vivo Y28", "Infinix X653C"] },
+    "ordinal": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "node_class": { "type": "string", "enum": ["ORCHESTRATOR", "EDGE"] },
+    "ssot_owner": { "type": "boolean" },
+    "allowed_layers": { "type": "array", "items": { "type": "string", "enum": ["L1", "L2", "L3", "L4", "L5", "L6", "L7"] }, "uniqueItems": true },
+    "prohibited_layers": { "type": "array", "items": { "type": "string", "enum": ["L4", "L6", "L7"] }, "uniqueItems": true },
+    "status": { "type": "string", "enum": ["ACTIVE", "DEFERRED", "LOCKED_CLOSED_NO_TOUCH"] },
+    "local_root": { "type": "string" }
+  },
+  "allOf": [
+    { "if": { "properties": { "node_class": { "const": "ORCHESTRATOR" } } }, "then": { "properties": { "ssot_owner": { "const": true }, "allowed_layers": { "const": ["L1", "L2", "L3", "L4", "L5", "L6", "L7"] }, "prohibited_layers": { "const": [] } } } },
+    { "if": { "properties": { "node_class": { "const": "EDGE" } } }, "then": { "properties": { "ssot_owner": { "const": false }, "allowed_layers": { "const": ["L1", "L2", "L3", "L5"] }, "prohibited_layers": { "const": ["L4", "L6", "L7"] } } } },
+    { "if": { "properties": { "node_id": { "const": "NODE-05-INFINIX-X653C" } } }, "then": { "properties": { "status": { "const": "LOCKED_CLOSED_NO_TOUCH" } } } }
+  ]
+}

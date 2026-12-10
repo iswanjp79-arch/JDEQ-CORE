@@ -1,0 +1,70 @@
+# JDEQ-CORE Tree-L Folder Mapping (GENERATED FROM SCAN)
+- Timestamp: 2026-12-09T13:03:20Z
+- Sumber: git ls-tree origin/main (5361ebd), bukan tabel manual
+- Folder root terhitung: 48
+- Arsip legacy: 24 folder di _archive/legacy_phases/
+
+## Target kanonis vs realita
+| Target | Layer | Status | Lokasi terdekat |
+|---|---|---|---|
+| 01_PC_i5_KANONIS | L1 | PRESENT_AT_ROOT |  |
+| 02_L2_HOST_CONNECTIVITY | L2 | NOT_AT_ROOT | 01_PC_i5_KANONIS/04_L4_DATA_VAULT/02_SOURCE_ORIGINAL/MY_NOTES/02_L2_HOST_CONNECTIVITY; MICO_SYSTEM/L2_HOST_CONNECTIVITY |
+| 03_L3_KERNEL_RUNTIME | L3 | NOT_AT_ROOT | 01_PC_i5_KANONIS/04_L4_DATA_VAULT/02_SOURCE_ORIGINAL/MY_NOTES/03_L3_KERNEL_RUNTIME; MICO_SYSTEM/L3_KERNEL_RUNTIME |
+| 04_L4_DATA_VAULT | L4 | NOT_AT_ROOT | 01_PC_i5_KANONIS/04_L4_DATA_VAULT; MICO_SYSTEM/L4_DATA_VAULT |
+| 05_L5_CODE_MODULES | L5 | NOT_AT_ROOT | 01_PC_i5_KANONIS/04_L4_DATA_VAULT/02_SOURCE_ORIGINAL/MY_NOTES/05_L5_CODE_MODULES; MICO_SYSTEM/L5_CODE_MODULES |
+| 06_L6_EVIDENCE_AUDIT | L6 | NOT_AT_ROOT | 01_PC_i5_KANONIS/06_L6_EVIDENCE_AUDIT; MICO_SYSTEM/L6_EVIDENCE_AUDIT |
+| 07_L7_GOVERNANCE | L7 | PRESENT_AT_ROOT | 01_PC_i5_KANONIS/04_L4_DATA_VAULT/02_SOURCE_ORIGINAL/MY_NOTES/_QUARANTINE_UNAUTHORIZED/07_L7_GOVERNANCE; MICO_SYSTEM/L7_GOVERNANCE |
+
+## Seluruh folder root
+- .devcontainer
+- .github
+- .vscode
+- 01_PC_i5_KANONIS
+- 07_L7_GOVERNANCE
+- 08_EVIDENCE
+- L6_EVIDENCE
+- MICO_SYSTEM
+- _archive
+- agents
+- arsenal
+- audit
+- backups
+- bulletin
+- checkpoint
+- conflict_backups
+- constitution
+- contracts
+- dashboard
+- dashboard_web
+- docs
+- engineering
+- evidence
+- guidance
+- hybrid
+- intelligence
+- journal
+- knowledge
+- manifest
+- manifests
+- memory
+- modules
+- paket
+- phases
+- policy
+- public
+- quantum
+- recovery
+- registry
+- results
+- schemas
+- scripts
+- security
+- state
+- systemd
+- tests
+- tools
+- website
+
+## Klaster duplikat (belum dimigrasi)
+- Evidence: 08_EVIDENCE, L6_EVIDENCE, evidence, audit -> kandidat 06_L6_EVIDENCE_AUDIT
+- Backup: backups, checkpoint, conflict_backups, recovery -> kandidat .local_backups

@@ -1,0 +1,18 @@
+{
+  "module_id": "MICO-ASI-REPO-GITS-FOUNDATION-02",
+  "module_title": "ASI Repository Intelligence & Collaboration Foundation",
+  "lesson": { "phase": "00", "lesson_id": "02", "title": "Git & Collaboration", "prerequisite": "MICO-ASI-DEV-ENV-FOUNDATION" },
+  "wbs_phases": {
+    "A_Repository_Foundation":    { "weight": 15, "status": "NOT_STARTED" },
+    "B_Collaboration_Architecture": { "weight": 25, "status": "NOT_STARTED" },
+    "C_Artifact_Protection":      { "weight": 20, "status": "NOT_STARTED" },
+    "D_Lineage_Integrity":        { "weight": 25, "status": "NOT_STARTED" },
+    "E_Commissioning":            { "weight": 15, "status": "NOT_STARTED" }
+  },
+  "status_factors": { "NOT_STARTED": 0.0, "IN_PROGRESS": 0.0, "IMPLEMENTED": 0.5, "VERIFIED": 0.8, "ACCEPTED": 0.9, "COMMISSIONED": 1.0 },
+  "repo_pyramids": ["P1_Identity", "P2_Lineage", "P3_Semantic", "P4_Succession"],
+  "gits_engines": ["G1_Identity", "G2_Integrity", "G3_Governance", "G4_Recovery"],
+  "acceptance_criteria": ["A01","A02","A03","A04","A05","A06","A07","A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18"],
+  "epistemic_labels": ["FACT","INFERENCE","UNKNOWN","CONFLICT","ASSUMPTION"],
+  "lifecycle_status": "DRAFT"
+}

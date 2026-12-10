@@ -1,0 +1,124 @@
+{
+  "name": "antigravity-auto-accept",
+  "displayName": "Antigravity Auto Accept",
+  "description": "Automatically accept supported Antigravity IDE agent approval buttons on Windows. No debug port or command allowlist setup.",
+  "version": "5.3.17",
+  "license": "MIT",
+  "icon": "icon.png",
+  "publisher": "fhgffy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fhgffy/antigravity-auto-accept.git"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "antigravity",
+    "auto-accept",
+    "automation",
+    "agent",
+    "uiautomation",
+    "windows"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "extensionKind": ["ui"],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false,
+      "description": "Auto-accept runs only in a trusted workspace."
+    },
+    "virtualWorkspaces": {
+      "supported": false
+    }
+  },
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "antigravity-auto-accept.start",
+        "title": "Start Antigravity Auto Accept"
+      },
+      {
+        "command": "antigravity-auto-accept.stop",
+        "title": "Stop Antigravity Auto Accept"
+      },
+      {
+        "command": "antigravity-auto-accept.toggle",
+        "title": "Toggle Antigravity Auto Accept ON/OFF"
+      },
+      {
+        "command": "antigravity-auto-accept.restart",
+        "title": "Restart Antigravity Auto Accept Scanner"
+      },
+      {
+        "command": "antigravity-auto-accept.showOutput",
+        "title": "Show Antigravity Auto Accept Logs"
+      }
+    ],
+    "configuration": {
+      "title": "Antigravity Auto Accept",
+      "properties": {
+        "antigravityAutoAccept.autoStart": {
+          "type": "boolean",
+          "default": true,
+          "description": "Start the auto-accept scanner automatically when the extension activates."
+        },
+        "antigravityAutoAccept.pollMs": {
+          "type": "number",
+          "default": 500,
+          "minimum": 100,
+          "maximum": 5000,
+          "description": "How often the Windows UIAutomation scanner looks for permission buttons, in milliseconds."
+        },
+        "antigravityAutoAccept.cooldownMs": {
+          "type": "number",
+          "default": 1500,
+          "minimum": 300,
+          "maximum": 10000,
+          "description": "Minimum delay after an approval action attempt before the scanner can act again, in milliseconds."
+        },
+        "antigravityAutoAccept.restoreCursor": {
+          "type": "boolean",
+          "default": true,
+          "description": "Include a cursor restore in the same verified input batch as a fallback physical click."
+        },
+        "antigravityAutoAccept.showNotifications": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show VS Code notifications when the scanner is started, stopped, toggled, or restarted."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "typecheck": "tsc --noEmit -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "npm run typecheck",
+    "selftest": "powershell.exe -NoProfile -NonInteractive -OutputFormat Text -ExecutionPolicy Bypass -Command \"$ProgressPreference='SilentlyContinue'; & ([scriptblock]::Create([IO.File]::ReadAllText('./src/autoClicker.ps1',[Text.Encoding]::UTF8))) -SelfTest\"",
+    "test:repository": "node --test tests/repository.test.cjs",
+    "test:publication": "node --test tests/publish-release.test.cjs",
+    "test:host-wrapper": "node --test tests/host-wrapper.test.cjs",
+    "test:concurrency": "powershell.exe -NoProfile -NonInteractive -OutputFormat Text -ExecutionPolicy Bypass -Command \"$ProgressPreference='SilentlyContinue'; $testPath=[IO.Path]::GetFullPath('./tests/scanner-concurrency.test.ps1'); $tokens=$null; $errors=$null; $ast=[Management.Automation.Language.Parser]::ParseInput([IO.File]::ReadAllText($testPath,[Text.Encoding]::UTF8),$testPath,[ref]$tokens,[ref]$errors); if($errors.Count){throw 'Concurrency test parse failed'}; & $ast.GetScriptBlock()\"",
+    "test:timeout-diagnostics": "node --test tests/timeout-diagnostics.test.cjs",
+    "test:lifecycle-env": "node --test tests/lifecycle-hosted-env.test.cjs",
+    "test:lifecycle": "node --test tests/extension.test.cjs",
+    "test:scanner": "powershell.exe -NoProfile -NonInteractive -OutputFormat Text -ExecutionPolicy Bypass -Command \"$ProgressPreference='SilentlyContinue'; $testPath=[IO.Path]::GetFullPath('./tests/scanner.test.ps1'); $tokens=$null; $errors=$null; $ast=[Management.Automation.Language.Parser]::ParseInput([IO.File]::ReadAllText($testPath,[Text.Encoding]::UTF8),$testPath,[ref]$tokens,[ref]$errors); if($errors.Count){throw 'Scanner test parse failed'}; & $ast.GetScriptBlock()\"",
+    "test:host": "powershell.exe -NoProfile -NonInteractive -OutputFormat Text -ExecutionPolicy Bypass -Command \"$ProgressPreference='SilentlyContinue'; $testPath=[IO.Path]::GetFullPath('./tests/host-process.test.ps1'); $tokens=$null; $errors=$null; $ast=[Management.Automation.Language.Parser]::ParseInput([IO.File]::ReadAllText($testPath,[Text.Encoding]::UTF8),$testPath,[ref]$tokens,[ref]$errors); if($errors.Count){throw 'Host process test parse failed'}; & $ast.GetScriptBlock()\"",
+    "test:mouse": "powershell.exe -NoProfile -NonInteractive -OutputFormat Text -ExecutionPolicy Bypass -Command \"$ProgressPreference='SilentlyContinue'; $testPath=[IO.Path]::GetFullPath('./tests/mouse-helper.test.ps1'); $tokens=$null; $errors=$null; $ast=[Management.Automation.Language.Parser]::ParseInput([IO.File]::ReadAllText($testPath,[Text.Encoding]::UTF8),$testPath,[ref]$tokens,[ref]$errors); if($errors.Count){throw 'Mouse helper test parse failed'}; & $ast.GetScriptBlock()\"",
+    "test": "npm run compile && npm run typecheck && npm run test:repository && npm run test:publication && npm run selftest && npm run test:lifecycle && npm run test:scanner && npm run test:host && npm run test:host-wrapper && npm run test:mouse && npm run test:concurrency && npm run test:timeout-diagnostics && npm run test:lifecycle-env",
+    "package": "npx --yes @vscode/vsce@4.0.0 package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.1.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "document_id": "MJD-P01-L05-AUTOGRAD-095",
+  "task_id": "MJD-TC-20261206-AG07-PHASE01-LESSON05-AUTOGRAD-095",
+  "authority": "L0_ISWAN_JUMAN_PANCORO",
+  "executor": "AG-07_TECHNICAL_EXECUTOR (DeepSeek)",
+  "gateway": "AG-002 (JARVIS)",
+  "baseline_main_sha": "e00320391854bda77a77ea586b463f5d3b8bacce",
+  "feature_branch": "feat/phase-01-lesson05-autodiff-095",
+  "feature_head_before_evidence_commit": "e00320391854bda77a77ea586b463f5d3b8bacce",
+  "test_results": "PASS",
+  "l6_status": "READ_ONLY_VERIFIED",
+  "governance_status": "COMPLETED_PENDING_REVIEW",
+  "timestamp_utc": "2026-12-05T17:15:04Z",
+  "artifact_sha256": {
+    "phases/01-math-foundations/05-chain-rule-and-autodiff/code/autodiff.py": "1b5780917ca19702c791eb302c3b0ef128d6e8e1dc0c7411a7ad2035b2f41928",
+    "phases/01-math-foundations/05-chain-rule-and-autodiff/outputs/skill-autodiff.md": "20c40f4355f04319a0797d0625c39219500913a5b1b774bb633f4abb95c54fa1",
+    "phases/01-math-foundations/05-chain-rule-and-autodiff/tests/test_autodiff.py": "688a16b2c28d318546d16258688c40809781c1e802ba5c735a1fe05f0355e1df"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "MJD-TC-20261210-AG07-HARDENED-003",
+  "repaired_from": "MJD-TC-HARDENING",
+  "source_pr": 68,
+  "merge_commit": "0a63ff0",
+  "observed_local_branch": "feat/p01-l02d-ultimate-reconcile",
+  "repo_root": "D:\\\\MICO_SSOT\\\\JDEQ-CORE",
+  "executor": {
+    "agent_id": "AG-07",
+    "agent_name": "DeepSeek",
+    "agent_class": "TECHNICAL_EXECUTOR"
+  },
+  "rules": {
+    "strict_mode": "Latest",
+    "error_action": "Stop",
+    "encoding": "UTF-8 No BOM",
+    "force_overwrite": false,
+    "auto_merge_main": false,
+    "node05_access": "DENIED",
+    "vault_access": "DENIED",
+    "secrets_access": "DENIED",
+    "spdcca_backup": "REQUIRED_BEFORE_MUTATION"
+  },
+  "active_holds": [
+    "EDIC_INTEGRATION_001:HOLD_MISSING_SOURCE_ARTIFACT",
+    "JDEQ-CORE:NO_MAIN_MUTATION"
+  ],
+  "status": "COMPLETED_PENDING_REVIEW"
+}

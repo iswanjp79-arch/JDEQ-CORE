@@ -1,0 +1,26 @@
+{
+  "doc_id": "MJD-TC-AG07-P01L10-DIMRED-002-FIX",
+  "timestamp_utc": "2026-12-06T06:58:42Z",
+  "files": [
+    {
+      "path": "phases/01-math-foundations/10-dimensionality-reduction/code/dim_reduction.py",
+      "sha256": "12408cbb085a8695facdbb9c3cfc3c881e86d84f479c2efc4ad376f6670b40ae"
+    },
+    {
+      "path": "phases/01-math-foundations/10-dimensionality-reduction/code/dim_reduction.ts",
+      "sha256": "3dd98708dd1294b731dcaf62c924d3c16193ebbc1dc896fe03b32386ea5a491a"
+    },
+    {
+      "path": "phases/01-math-foundations/10-dimensionality-reduction/code/dim_reduction.jl",
+      "sha256": "9e62bda1e03fa9d9902b45d666f0e7350dbd9f2ba3dac98e5943d2e198b57b2c"
+    },
+    {
+      "path": "phases/01-math-foundations/10-dimensionality-reduction/outputs/skill-dimensionality-reduction.md",
+      "sha256": "40a460be84b085e4ddcc5a58ae28a141d4623dab8dc5fb2289fbcc970df01a03"
+    },
+    {
+      "path": "docs/PHASE01_LESSON10_DIMENSIONALITY_REDUCTION_ASI.md",
+      "sha256": "cbf41d50cc3bb61873d7509c44be131332c3f2b66af67b498fa565e11cc667bf"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "module_id": "MICO-ASI-DEV-ENV-FOUNDATION",
+  "wbs_phases": {
+    "Phase_A_Foundation": { "weight": 15, "status": "NOT_STARTED" },
+    "Phase_B_Toolchain_Core": { "weight": 25, "status": "NOT_STARTED" },
+    "Phase_C_AI_Compute": { "weight": 20, "status": "NOT_STARTED" },
+    "Phase_D_Integration_Verification": { "weight": 25, "status": "NOT_STARTED" },
+    "Phase_E_Commissioning_Handover": { "weight": 15, "status": "NOT_STARTED" }
+  },
+  "status_factors": {
+    "NOT_STARTED": 0.0, "IN_PROGRESS": 0.0, "IMPLEMENTED": 0.5, "VERIFIED": 0.8, "ACCEPTED": 0.9, "COMMISSIONED": 1.0
+  },
+  "repo_pyramids": ["P1_Identity", "P2_Lineage", "P3_Semantic", "P4_Succession"],
+  "gits_engines": ["G1_Identity", "G2_Integrity", "G3_Governance", "G4_Recovery"],
+  "gaps": {
+    "GAP-01": "UNKNOWN", "GAP-02": "SPECIFICATION_GAP", "GAP-03": "REQUIRES_VALIDATION",
+    "GAP-04": "REQUIRES_POLICY", "GAP-05": "UNVERIFIED"
+  }
+}

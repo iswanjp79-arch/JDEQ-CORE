@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "MJD-GOV-20261204-086",
+  "task_id": "MJD-TC-20261204-AG03-ASI-REPO-GITS-PLAN-086",
+  "system_name": "MICO-JDEQ ASI REPO-GITS",
+  "operational_model": "BOUNDED_OPERATIONAL_AWARENESS_AND_DETERMINISTIC_ORCHESTRATION",
+  "status_closure": "CLOSED_AND_SUPERSEDED_BY_AG03_PLAN_AND_AG07_TASK_CARD_086",
+  "repository": {
+    "name": "JDEQ-CORE",
+    "origin": "https://github.com/iswanjp79-arch/JDEQ-CORE.git",
+    "local_path": "D:\\MICO_SSOT\\JDEQ-CORE",
+    "default_branch": "main"
+  },
+  "baseline_pins": {
+    "main": "8aebec08b3b46bc31aa422c543e47d595eff4942",
+    "lesson05_branch": "feat/phase-00-jupyter-notebooks-080",
+    "lesson05_commit": "35868eabd7d37d03c8be8754a9e9291c444903ab",
+    "l6_previous_event_hash": "7186585dd452a9bf42aa5c44d05bf2a644d656a89622025f9c5fd8e657516bc9"
+  },
+  "wbs_phases": [
+    {"phase": "A", "name": "Environment & Kernel Basics", "weight_percent": 15, "status": "IN_PROGRESS", "progress_factor": 0.0},
+    {"phase": "B", "name": "Cell Execution & Magic Commands", "weight_percent": 25, "status": "NOT_STARTED", "progress_factor": 0.0},
+    {"phase": "C", "name": "Memory Hygiene & Profiling", "weight_percent": 20, "status": "NOT_STARTED", "progress_factor": 0.0},
+    {"phase": "D", "name": "Notebook to Script Transition", "weight_percent": 25, "status": "NOT_STARTED", "progress_factor": 0.0},
+    {"phase": "E", "name": "Cloud Offload & Security", "weight_percent": 15, "status": "NOT_STARTED", "progress_factor": 0.0}
+  ],
+  "progress_factors": {
+    "NOT_STARTED": 0.0,
+    "IN_PROGRESS": 0.0,
+    "IMPLEMENTED": 0.5,
+    "VERIFIED": 0.8,
+    "ACCEPTED": 0.9,
+    "COMMISSIONED": 1.0
+  },
+  "repo_pyramids": [
+    {"id": "P1_Identity", "name": "Identity", "required_fields": ["repo_name", "origin_url", "default_branch"]},
+    {"id": "P2_Lineage", "name": "Lineage", "required_fields": ["commit_sha", "parent_sha", "branch_name"]},
+    {"id": "P3_Semantic", "name": "Semantic", "required_fields": ["blueprint_doc_id", "task_id", "domain"]},
+    {"id": "P4_Succession", "name": "Succession", "required_fields": ["predecessor", "successor", "transition_date"]}
+  ],
+  "gits_engines": [
+    {"id": "G1_Identity", "name": "Identity", "checks": ["verify_author", "verify_remote"]},
+    {"id": "G2_Integrity", "name": "Integrity", "checks": ["verify_hash", "verify_commit_signature"]},
+    {"id": "G3_Governance", "name": "Governance", "checks": ["verify_allowlist", "verify_l6_chain"]},
+    {"id": "G4_Recovery", "name": "Recovery", "process": "manual_override", "automatic_retry": {"enabled": false}, "proposed_max_attempts": 3, "proposed_backoff_seconds": [2, 4, 8], "activation_condition": "WRITTEN_L0_CHANGE_ORDER"}
+  ],
+  "adapter_contract": {
+    "required_adapter_ids": ["NB01", "NB02", "NB03", "NB04", "NB05"],
+    "required_fields": ["id", "name", "version", "status", "input_schema", "output_schema", "domain", "authority", "description", "dependencies"],
+    "functional_mapping": "PENDING_ORCHESTRATOR_V2_2_SOURCE_VALIDATION"
+  },
+  "lesson06_environment_strategy": {
+    "source_lesson": "Phase 00 / Lesson 06 / Python Environments",
+    "environment_tools": ["uv", "venv", "conda"],
+    "policy": "Isolate dependencies per project; avoid global installs.",
+    "optional_dependency_groups": ["torch", "llm"],
+    "environment_strategy": "Prefer uv for speed; fallback to venv.",
+    "cuda_validation": "Verify torch.cuda.is_available() post-install.",
+    "local_execution_rule": "Execute on PC-i5, not cloud, unless explicitly authorized."
+  },
+  "workflow_contract": {
+    "trigger": "push to feat/**",
+    "action": "Validate and create/update PR",
+    "merge_gate": "NO_AUTO_MERGE"
+  },
+  "protected_boundaries": {
+    "forbidden_paths": ["03_VAULT_KEYS", "04_L4_DATA_VAULT", ".env", ".key"],
+    "forbidden_nodes": ["NODE-05"]
+  },
+  "execution_gate": {
+    "requires_l0_change_order": true,
+    "l0_change_order_id_env_var": "MICO_L0_CHANGE_ORDER_ID",
+    "l0_execution_approved_env_var": "MICO_L0_EXECUTION_APPROVED"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "document_id": "MJD-REPO-GITS-PULL-PUSH-PR-093",
+  "task_id": "MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093-HARDENED",
+  "supersedes": [
+    "MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093-REV7",
+    "MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093-REV6",
+    "MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093-REV5",
+    "MJD-TC-20261205-AG03-GIT-ONECLICK-095"
+  ],
+  "authority": "L0_ISWAN_JUMAN_PANCORO",
+  "executor": "AG-07_TECHNICAL_EXECUTOR (DeepSeek)",
+  "gateway": "AG-002 (JARVIS)",
+  "governance_controls": [
+    "MJD-GOV-EXECUTOR-PROTOCOL-001",
+    "MJD-L7-S-002",
+    "MJD-DC-S-03 (MJD-GOV-20261204-074-DOLA-EDITION)",
+    "MJD-Enterprise-Standard-Personalisasi-Agen-v1.0",
+    "MJD-LIT-ASI-100"
+  ],
+  "baseline_pr12_ancestor": "c45c81f",
+  "baseline_main_sha": "e00320391854bda77a77ea586b463f5d3b8bacce",
+  "feature_branch": "feat/repo-gits-pull-push-pr-093",
+  "feature_head_before_evidence_commit": "b3170de2fd7e20d7e84efbf454c27547264e16b0",
+  "backup_root": "C:\\Users\\USER\\AppData\\Local\\MICO\\SPDCCA\\JDEQ-CORE\\TC093_HARDENED\\20261205T165620Z-b8a92753ca414c0c8c48a5f904545e63",
+  "backup_sha256": {
+    "modules/repo-gits-asi-roadmap/Invoke-MicoPullPushPR.ps1": "de9e299ba2849e5faba1d3f5985396d879fea59c729df7c5265e0577c9747956",
+    "scripts/git_sync_router.sh": "bcbadac02660613755ac25996058e826d0e43cd69a79bddf34bd30361902746a",
+    "modules/repo-gits-asi-roadmap/repo_gits_pull_push_pr_manifest.json": "9fb701ee2614b685c421feb43dbd7372b255cfc288ebf07b4b5dd9861b8d8375",
+    "modules/repo-gits-asi-roadmap/docs/pull_push_pr_runbook.md": "863750464c9f314f49dbd7fe9eb707848358eefe984cfe97da4510a1d8b5efde",
+    "modules/repo-gits-asi-roadmap/tests/Invoke-MicoPullPushPR.Tests.ps1": "2fd52d5d71c125de72851b17929bd0cd99f6a023cd08f0433fa881f511056712",
+    "docs/evidence/repo_gits_pull_push_pr/MJD-TC-20261205-AG07-REPO-GITS-PULL-PUSH-PR-093.json": "92e34ab9e5e9dc71843123457e0a3de8246149b2a1199468ca72a32c4a546652"
+  },
+  "test_suite": "Invoke-MicoPullPushPR.Tests.ps1 (17/17 runtime tests)",
+  "test_results": "PASS",
+  "l6_status": "READ_ONLY_VERIFIED",
+  "governance_status": "COMPLETED_PENDING_REVIEW",
+  "timestamp_utc": "2026-12-05T16:57:13Z",
+  "artifact_sha256": {
+    "modules/repo-gits-asi-roadmap/Invoke-MicoPullPushPR.ps1": "de9e299ba2849e5faba1d3f5985396d879fea59c729df7c5265e0577c9747956",
+    "scripts/git_sync_router.sh": "bcbadac02660613755ac25996058e826d0e43cd69a79bddf34bd30361902746a",
+    "modules/repo-gits-asi-roadmap/repo_gits_pull_push_pr_manifest.json": "9fb701ee2614b685c421feb43dbd7372b255cfc288ebf07b4b5dd9861b8d8375",
+    "modules/repo-gits-asi-roadmap/docs/pull_push_pr_runbook.md": "863750464c9f314f49dbd7fe9eb707848358eefe984cfe97da4510a1d8b5efde",
+    "modules/repo-gits-asi-roadmap/tests/Invoke-MicoPullPushPR.Tests.ps1": "2fd52d5d71c125de72851b17929bd0cd99f6a023cd08f0433fa881f511056712"
+  }
+}
