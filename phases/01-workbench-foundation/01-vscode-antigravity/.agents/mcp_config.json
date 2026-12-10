@@ -1,7 +1,6 @@
 {
   "mcpServers": {
     "workbench-filesystem": {
-      "command": "cmd",
       "args": [
         "/c",
         "npx",
@@ -10,8 +9,9 @@
         "--read-only",
         "D:\\MICO_STAGING\\WORKBENCH_AGY"
       ],
+      "disabled": true,
       "cwd": "D:\\MICO_STAGING\\WORKBENCH_AGY",
-      "disabled": true
+      "command": "cmd"
     }
   }
 }
