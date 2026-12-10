@@ -1,0 +1,37 @@
+{
+  "gits_schema_version": "1.0.0",
+  "task_id": "MJD-TC-20261210-JARVIS-GIT-PUSH-L01-004",
+  "parent_task": "MJD-TASK-JARVIS-COMPILE-VSCODE-001",
+  "authority": "L0_ISWAN_JUMAN_PANCORO_ST",
+  "host": "KAPAL-INDUK",
+  "repo": "iswanjp79-arch/JDEQ-CORE",
+  "base_main_sha": "1418b10",
+  "feature_branch": "feat/p01-l01-vscode-antigravity",
+  "recorded_at_utc": "2026-12-10T10:56:30.3612700Z",
+  "gits_engines": {
+    "G1_Identity": "MJD-PLAN-AG03-VSCODE-AGY-L01",
+    "G2_Integrity": "SHA256_VERIFIED_UTF8_NOBOM",
+    "G3_Governance": "FEATURE_BRANCH_ONLY_NO_DIRECT_MAIN_PUSH",
+    "G4_Recovery": "ATOMIC_GIT_ROLLBACK_ENABLED"
+  },
+  "artifacts": [
+    {
+      "relative_path": "AGENTS.md",
+      "sha256": "F4503AB65797506FB9F1EFD8EC1737EBAE35D654792BA6243944BA33791A6010",
+      "matches_l01_record": true,
+      "bytes": 1204
+    },
+    {
+      "relative_path": ".agents/mcp_config.json",
+      "sha256": "B3C4AAB52D1FA34A5FAE1514DC0F6257C8A4D83C1E0AA35C5BFF98D59DB3864E",
+      "matches_l01_record": true,
+      "bytes": 362
+    },
+    {
+      "relative_path": ".vscode/settings.json",
+      "sha256": "DEC38811D8011389E58F18BEE42E8EE2FA1687F0DD8872A7BFC998A6F998CE4F",
+      "matches_l01_record": true,
+      "bytes": 131
+    }
+  ]
+}
