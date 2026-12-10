@@ -1,0 +1,3660 @@
+{
+  "total_lessons": 522,
+  "generated_at": "2026-12-10T13:37:47.1614303Z",
+  "curriculum": [
+    {
+      "lesson_id": "P00L12",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L22",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L32",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L42",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L52",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L62",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L72",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L82",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L92",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L102",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L112",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L122",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L132",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L142",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L152",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L162",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L172",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L182",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L192",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L202",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L212",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L222",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L232",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L242",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L252",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P00L262",
+      "phase": "Phase 00",
+      "path": "phases/00-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L12",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L22",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L32",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L42",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L52",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L62",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L72",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L82",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L92",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L102",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L112",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L122",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L132",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L142",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L152",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L162",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L172",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L182",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L192",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L202",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L212",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L222",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L232",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L242",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L252",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P01L262",
+      "phase": "Phase 01",
+      "path": "phases/01-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L12",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L22",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L32",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L42",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L52",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L62",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L72",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L82",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L92",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L102",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L112",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L122",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L132",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L142",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L152",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L162",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L172",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L182",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L192",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L202",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L212",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L222",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L232",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L242",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L252",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P02L262",
+      "phase": "Phase 02",
+      "path": "phases/02-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L12",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L22",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L32",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L42",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L52",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L62",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L72",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L82",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L92",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L102",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L112",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L122",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L132",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L142",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L152",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L162",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L172",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L182",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L192",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L202",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L212",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L222",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L232",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L242",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L252",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P03L262",
+      "phase": "Phase 03",
+      "path": "phases/03-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L12",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L22",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L32",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L42",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L52",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L62",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L72",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L82",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L92",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L102",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L112",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L122",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L132",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L142",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L152",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L162",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L172",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L182",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L192",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L202",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L212",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L222",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L232",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L242",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L252",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P04L262",
+      "phase": "Phase 04",
+      "path": "phases/04-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L12",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L22",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L32",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L42",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L52",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L62",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L72",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L82",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L92",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L102",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L112",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L122",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L132",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L142",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L152",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L162",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L172",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L182",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L192",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L202",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L212",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L222",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L232",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L242",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L252",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P05L262",
+      "phase": "Phase 05",
+      "path": "phases/05-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L12",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L22",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L32",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L42",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L52",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L62",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L72",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L82",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L92",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L102",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L112",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L122",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L132",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L142",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L152",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L162",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L172",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L182",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L192",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L202",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L212",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L222",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L232",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L242",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L252",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P06L262",
+      "phase": "Phase 06",
+      "path": "phases/06-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L12",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L22",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L32",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L42",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L52",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L62",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L72",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L82",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L92",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L102",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L112",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L122",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L132",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L142",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L152",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L162",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L172",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L182",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L192",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L202",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L212",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L222",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L232",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L242",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L252",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P07L262",
+      "phase": "Phase 07",
+      "path": "phases/07-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L12",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L22",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L32",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L42",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L52",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L62",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L72",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L82",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L92",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L102",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L112",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L122",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L132",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L142",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L152",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L162",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L172",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L182",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L192",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L202",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L212",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L222",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L232",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L242",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L252",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P08L262",
+      "phase": "Phase 08",
+      "path": "phases/08-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L12",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L22",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L32",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L42",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L52",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L62",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L72",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L82",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L92",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L102",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L112",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L122",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L132",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L142",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L152",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L162",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L172",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L182",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L192",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L202",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L212",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L222",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L232",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L242",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L252",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P09L262",
+      "phase": "Phase 09",
+      "path": "phases/09-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L12",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L22",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L32",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L42",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L52",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L62",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L72",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L82",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L92",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L102",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L112",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L122",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L132",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L142",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L152",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L162",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L172",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L182",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L192",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L202",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L212",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L222",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L232",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L242",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L252",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P10L262",
+      "phase": "Phase 10",
+      "path": "phases/10-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L12",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L22",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L32",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L42",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L52",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L62",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L72",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L82",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L92",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L102",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L112",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L122",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L132",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L142",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L152",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L162",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L172",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L182",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L192",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L202",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L212",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L222",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L232",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L242",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L252",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P11L262",
+      "phase": "Phase 11",
+      "path": "phases/11-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L12",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L22",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L32",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L42",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L52",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L62",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L72",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L82",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L92",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L102",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L112",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L122",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L132",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L142",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L152",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L162",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L172",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L182",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L192",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L202",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L212",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L222",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L232",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L242",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L252",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P12L262",
+      "phase": "Phase 12",
+      "path": "phases/12-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L12",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L22",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L32",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L42",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L52",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L62",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L72",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L82",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L92",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L102",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L112",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L122",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L132",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L142",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L152",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L162",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L172",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L182",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L192",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L202",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L212",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L222",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L232",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L242",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L252",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P13L262",
+      "phase": "Phase 13",
+      "path": "phases/13-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L12",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L22",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L32",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L42",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L52",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L62",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L72",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L82",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L92",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L102",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L112",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L122",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L132",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L142",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L152",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L162",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L172",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L182",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L192",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L202",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L212",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L222",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L232",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L242",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L252",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P14L262",
+      "phase": "Phase 14",
+      "path": "phases/14-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L12",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L22",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L32",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L42",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L52",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L62",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L72",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L82",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L92",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L102",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L112",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L122",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L132",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L142",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L152",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L162",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L172",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L182",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L192",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L202",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L212",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L222",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L232",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L242",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L252",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P15L262",
+      "phase": "Phase 15",
+      "path": "phases/15-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L12",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L22",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L32",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L42",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L52",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L62",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L72",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L82",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L92",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L102",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L112",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L122",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L132",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L142",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L152",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L162",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L172",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L182",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L192",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L202",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L212",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L222",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L232",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L242",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L252",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P16L262",
+      "phase": "Phase 16",
+      "path": "phases/16-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L12",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L22",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L32",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L42",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L52",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L62",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L72",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L82",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L92",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L102",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L112",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L122",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L132",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L142",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L152",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L162",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L172",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L182",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L192",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L202",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L212",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L222",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L232",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L242",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L252",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P17L262",
+      "phase": "Phase 17",
+      "path": "phases/17-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L12",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L22",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L32",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L42",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L52",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L62",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L72",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L82",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L92",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L102",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L112",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L122",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L132",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L142",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L152",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L162",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L172",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L182",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L192",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L202",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L212",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L222",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L232",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L242",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L252",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P18L262",
+      "phase": "Phase 18",
+      "path": "phases/18-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L12",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L22",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L32",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/32-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L42",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/42-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L52",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/52-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L62",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/62-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L72",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/72-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L82",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/82-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L92",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/92-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L102",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/102-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L112",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/112-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L122",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/122-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L132",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/132-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L142",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/142-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L152",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/152-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L162",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/162-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L172",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/172-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L182",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/182-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L192",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/192-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L202",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/202-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L212",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/212-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L222",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/222-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L232",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/232-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L242",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/242-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L252",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/252-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P19L262",
+      "phase": "Phase 19",
+      "path": "phases/19-phase/262-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P20L12",
+      "phase": "Phase 20",
+      "path": "phases/20-phase/12-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    },
+    {
+      "lesson_id": "P20L22",
+      "phase": "Phase 20",
+      "path": "phases/20-phase/22-lesson/",
+      "status": "NOT_STARTED",
+      "gits_hash": "PENDING_VERIFICATION"
+    }
+  ]
+}
