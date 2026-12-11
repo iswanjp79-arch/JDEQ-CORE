@@ -1,0 +1,4 @@
+45000d9ef378708f11759c2e70f884ef26f1bffdcc0af8b4d23d1a87ccfad9a7  code/__init__.py
+25de003d36616a98bb006ffab0fb6c9ea891765f64732eb77fe2ec4b81593810  code/dense.py
+6fee97d6bb2ddd5438f436c53af883ce908d84924ec84abc19626e0ba3d448d5  tests/__init__.py
+dd5ecba2608fcdb48e3dff6500d8191d807d65dbe6769fbcc588d23b187eb3af  tests/test_dense.py
