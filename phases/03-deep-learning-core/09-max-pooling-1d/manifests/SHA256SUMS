@@ -1,0 +1,4 @@
+080232f43550d5a386ad188be218065a80c3e9877fd5e5befa1258010db9545c  code/__init__.py
+8baed45a9a4e83b0a41c281d98f25e6bde3bdaef48d2f4bcd4b90ccd074c1d28  code/pooling.py
+70d2b920299985e2ba39f7d7dd27c8ede4e66ccbbea2e723a7c0a2e485ed9f51  tests/__init__.py
+9a173614762a7db52e0a33d195d7c23e054f8262f00532e473ac469bcd9dc8a5  tests/test_pooling.py
