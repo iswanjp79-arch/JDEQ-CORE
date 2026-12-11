@@ -1,7 +1,7 @@
 
 # GATE_04 AUDIT REPORT (AG-04)
 TASK: MJD-TC-20261209-AG04-GATE04-COMPLIANCE-AUDIT-001
-BASELINE: main 5361ebd | WAKTU: 2026-12-09T13:03:20Z
+BASELINE: main 8ad462e | WAKTU: 2026-12-09T13:03:20Z
 REKOMENDASI: HOLD_WITH_REMEDIATION
 STATUS: PENDING_L0_RATIFICATION (AG-04 tidak menyetujui sendiri)
 
@@ -25,7 +25,7 @@ STATUS: PENDING_L0_RATIFICATION (AG-04 tidak menyetujui sendiri)
 - 3 GitHub bukan data kanonis: UNKNOWN (ada artefak non-kontrak)
 - 4 Edge tanpa L4/L6/L7: UNKNOWN (cek di node)
 - 5 Via PR dan main dilindungi: PASS (bypass actor belum dicek)
-- 6 Zero secret/PII/IP: UNKNOWN_PENDING_L0 (scan=UNKNOWN_GITLEAKS_TIDAK_TERSEDIA, hasil privat dipegang L0)
+- 6 Zero secret/PII/IP: UNKNOWN_PENDING_L0 (scan=UNKNOWN_PENDING_L0, hasil privat dipegang L0)
 
 ## SYARAT KENAIKAN SECTION 4
 - PR ini di-merge oleh L0
@@ -37,4 +37,4 @@ Keputusan akhir di tangan L0.
 - mico_config.env: 6 variabel diredaksi (REAL=0)
 - RUNBOOK_INFINIX_WAKE.md: 3 IP diredaksi
 - Token Telegram (MICO_TELEGRAM_TOKEN) wajib dirotasi via @BotFather oleh L0.
-- Gitleaks scan: full history clean (lihat log).
+- Gitleaks scan: UNKNOWN_PENDING_L0 (lihat log).
