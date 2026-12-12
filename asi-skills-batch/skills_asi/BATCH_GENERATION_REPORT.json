@@ -1,0 +1,15 @@
+{
+  "doc_id": "MJD-BATCH-REPORT-STAGE01B-02-003",
+  "task_id": "TASK-MJD-AG07-STAGE01B-02-MULTIPATTERN-003",
+  "timestamp": "2026-12-12T20:42:29.4473910+07:00",
+  "index_source": "D:\\MICO_STAGING\\WORKBENCH_AGY\\output_auto\\FINAL_RECONCILED_INDEX.json",
+  "total_found": 20,
+  "processed": 20,
+  "mapped_p02_ready": 2,
+  "skeleton_pending": 18,
+  "duplicates": 0,
+  "failed": 0,
+  "output_dir": "D:\\MICO_STAGING\\WORKBENCH_AGY\\skills_asi",
+  "backup_dir": "D:\\MICO_STAGING\\WORKBENCH_AGY\\_BACKUP\\20261212_204229_157",
+  "status": "COMPLETED_PENDING_REVIEW"
+}

@@ -1,0 +1,131 @@
+{
+  "doc_id": "MJD-FINAL-RECONCILED-INDEX-AUTO-003",
+  "generated_at": "2026-12-12T20:42:29.1260133+07:00",
+  "origin": "AUTO_HARVESTED_MULTIPATTERN",
+  "conflict_roadmap_claim": "UNKNOWN",
+  "conflict_readme_claim": "UNKNOWN",
+  "extracted_unique_ids": 20,
+  "reconciliation_status": "PARTIAL_DELTA_LOGGED",
+  "lessons": [
+    {
+      "lesson_id": "P01-L05",
+      "phase": "P01",
+      "title": "MJD-TC-20261206-AG07-PHASE01-LESSON05-AUTOGRAD-095",
+      "source_ref": "JDEQ-CORE\\docs\\evidence\\phase01_lesson05_autodiff\\MJD-TC-20261206-AG07-PHASE01-LESSON05-AUTOGRAD-095.json"
+    },
+    {
+      "lesson_id": "P01-L06",
+      "phase": "P01",
+      "title": "MJD-TC-20261206-AG07-PHASE01-LESSON06-PROBABILITY-096",
+      "source_ref": "JDEQ-CORE\\docs\\evidence\\phase01_lesson06_probability\\MJD-TC-20261206-AG07-PHASE01-LESSON06-PROBABILITY-096.json"
+    },
+    {
+      "lesson_id": "P01-L07",
+      "phase": "P01",
+      "title": "MJD-TC-20261206-AG07-PHASE01-LESSON07-BAYES-097",
+      "source_ref": "JDEQ-CORE\\docs\\evidence\\phase01_lesson07_bayes\\MJD-TC-20261206-AG07-PHASE01-LESSON07-BAYES-097.json"
+    },
+    {
+      "lesson_id": "P01-L08",
+      "phase": "P01",
+      "title": "MJD-TC-20261206-AG07-PHASE01-LESSON08-OPTIMIZATION-098",
+      "source_ref": "JDEQ-CORE\\docs\\evidence\\phase01_lesson08_optimization\\MJD-TC-20261206-AG07-PHASE01-LESSON08-OPTIMIZATION-098.json"
+    },
+    {
+      "lesson_id": "P01-L10",
+      "phase": "P01",
+      "title": "PHASE01_LESSON10_DIMENSIONALITY_REDUCTION_ASI",
+      "source_ref": "JDEQ-CORE\\docs\\PHASE01_LESSON10_DIMENSIONALITY_REDUCTION_ASI.md"
+    },
+    {
+      "lesson_id": "P01-L11",
+      "phase": "P01",
+      "title": "PHASE01_LESSON11_SVD_ASI",
+      "source_ref": "JDEQ-CORE\\docs\\PHASE01_LESSON11_SVD_ASI.md"
+    },
+    {
+      "lesson_id": "P01-L12",
+      "phase": "P01",
+      "title": "PHASE01_LESSON12_TENSOR_OPS_ASI",
+      "source_ref": "JDEQ-CORE\\docs\\PHASE01_LESSON12_TENSOR_OPS_ASI.md"
+    },
+    {
+      "lesson_id": "P01-L13",
+      "phase": "P01",
+      "title": "PHASE01_LESSON13_NUMERICAL_STABILITY_ASI",
+      "source_ref": "JDEQ-CORE\\docs\\PHASE01_LESSON13_NUMERICAL_STABILITY_ASI.md"
+    },
+    {
+      "lesson_id": "P01-L14",
+      "phase": "P01",
+      "title": "PHASE01_LESSON14_NORMS_AND_DISTANCES_ASI",
+      "source_ref": "JDEQ-CORE\\docs\\PHASE01_LESSON14_NORMS_AND_DISTANCES_ASI.md"
+    },
+    {
+      "lesson_id": "P01-L16",
+      "phase": "P01",
+      "title": "PHASE01_LESSON16_SAMPLING_METHODS_ASI",
+      "source_ref": "JDEQ-CORE\\docs\\PHASE01_LESSON16_SAMPLING_METHODS_ASI.md"
+    },
+    {
+      "lesson_id": "P02-L01",
+      "phase": "P02",
+      "title": "What is Machine Learning?",
+      "source_ref": "JDEQ-CORE\\phases\\02-ml-fundamentals\\01-what-is-machine-learning\\README.md"
+    },
+    {
+      "lesson_id": "P02-L04",
+      "phase": "P02",
+      "title": "Decision Trees and Random Forests",
+      "source_ref": "JDEQ-CORE\\phases\\02-ml-fundamentals\\04-decision-trees\\README.md"
+    },
+    {
+      "lesson_id": "P02-L05",
+      "phase": "P02",
+      "title": "Support Vector Machines (SVM) [R2 - HARDENED]",
+      "source_ref": "JDEQ-CORE\\phases\\02-ml-fundamentals\\05-support-vector-machines\\README.md"
+    },
+    {
+      "lesson_id": "P02-L06",
+      "phase": "P02",
+      "title": "K-Nearest Neighbors (KNN) and Distances",
+      "source_ref": "JDEQ-CORE\\phases\\02-ml-fundamentals\\06-knn-and-distances\\README.md"
+    },
+    {
+      "lesson_id": "P02-L07",
+      "phase": "P02",
+      "title": "Unsupervised Learning",
+      "source_ref": "JDEQ-CORE\\phases\\02-ml-fundamentals\\07-unsupervised-learning\\README.md"
+    },
+    {
+      "lesson_id": "P02-L08",
+      "phase": "P02",
+      "title": "Feature Engineering & Selection",
+      "source_ref": "JDEQ-CORE\\phases\\02-ml-fundamentals\\08-feature-engineering\\README.md"
+    },
+    {
+      "lesson_id": "P02-L10",
+      "phase": "P02",
+      "title": "Bias, Variance & the Learning Curve (ASI_EDITION)",
+      "source_ref": "JDEQ-CORE\\phases\\02-ml-fundamentals\\10-bias-variance\\README.md"
+    },
+    {
+      "lesson_id": "P02-L13",
+      "phase": "P02",
+      "title": "Lesson P02-L13",
+      "source_ref": "JDEQ-CORE\\phases\\02-ml-fundamentals\\13-ml-pipelines\\outputs\\prompt-ml-pipeline.md"
+    },
+    {
+      "lesson_id": "P02-L20",
+      "phase": "P02",
+      "title": "Monitoring Models in Production",
+      "source_ref": "VERIFIED_ANCHOR"
+    },
+    {
+      "lesson_id": "P02-L21",
+      "phase": "P02",
+      "title": "Feature Stores and Training-Serving Skew",
+      "source_ref": "VERIFIED_ANCHOR"
+    }
+  ]
+}
