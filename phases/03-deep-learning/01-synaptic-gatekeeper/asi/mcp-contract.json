@@ -1,0 +1,7 @@
+{
+  "contract_version": "1.0.0",
+  "tool": "synaptic_gatekeeper_route",
+  "stateless": true,
+  "inputs": ["telemetry", "timestamp", "current_time", "node_id"],
+  "advisory_only": true
+}

@@ -1,0 +1,9 @@
+{
+  "skill_id": "P03-L01-SYNAPTIC-GATEKEEPER",
+  "status": "COMPLETED_PENDING_REVIEW",
+  "sha256": {
+    "code/perceptron.py": "9950730767df5b02a4c9f80c873c7c01bf1cbe9ff19ecadf0dd52dc1a81e82e8",
+    "code/tests/test_perceptron.py": "fa0d175649f77a5f7ab84d2ac097e95cc67cdb6f7394303e1dc244bc3b1d813e",
+    "outputs/skill-perceptron.md": "e8406518314c895e86c950095656b3f90a0cdd75d966146e20c0986be111f799"
+  }
+}
