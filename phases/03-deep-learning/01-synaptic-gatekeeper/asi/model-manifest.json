@@ -1,0 +1,9 @@
+{
+  "doc_id": "MJD-P03L01-MODEL-MANIFEST-001",
+  "model_name": "SynapticGatekeeper",
+  "model_version": "v1.0.0",
+  "training_node": "NODE-01_PC-i5",
+  "edge_inference_policy": "STATIC_ONLY",
+  "input_dim": 6,
+  "sha256_perceptron_py": "9950730767df5b02a4c9f80c873c7c01bf1cbe9ff19ecadf0dd52dc1a81e82e8"
+}

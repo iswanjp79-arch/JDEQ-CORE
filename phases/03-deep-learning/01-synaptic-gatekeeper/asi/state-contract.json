@@ -1,0 +1,9 @@
+{
+  "status": "HOLD_PENDING_L0_RECONCILIATION",
+  "conflicts": {
+    "vivo_node_id": "[CONFLICT: NODE-04 vs NODE-06 — PENDING_L0]",
+    "evidence_root": "[CONFLICT: 08_EVIDENCE vs 06_L6_EVIDENCE_AUDIT — PENDING_L0]",
+    "mistral_agent_id": "[CONFLICT: AG-06 vs AG-10 — PENDING_L0]",
+    "quiz_json": "[HOLD: 5 vs 6 questions discrepancy — NOT_GENERATED]"
+  }
+}
