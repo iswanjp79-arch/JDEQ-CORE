@@ -1,0 +1,1 @@
+{"name": "train_xor", "type": "stateless", "input": {"epochs": "int", "lr": "float"}, "output": {"loss": "float", "weights": "list"}}
