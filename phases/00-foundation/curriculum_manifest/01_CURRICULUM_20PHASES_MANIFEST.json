@@ -1,0 +1,129 @@
+{
+  "schema_version": "MJD-CURRICULUM-MANIFEST-v1.0",
+  "authority": "L0-ISWAN-JUMAN-PANCORO-ST",
+  "audit_status": "DEFERRED_BY_L0",
+  "source_file": "D:\\MICO_STAGING\\WORKBENCH_AGY\\MODUL LENGKAP 19 CARA MEMBUAT AI_3.txt",
+  "total_phases": 20,
+  "phases": [
+    {
+      "phase_id": "P00",
+      "number": 0,
+      "title": "Setup & Tooling",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P01",
+      "number": 1,
+      "title": "Math Foundations",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P02",
+      "number": 2,
+      "title": "ML Fundamentals",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P03",
+      "number": 3,
+      "title": "Deep Learning Core",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P04",
+      "number": 4,
+      "title": "Computer Vision",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P05",
+      "number": 5,
+      "title": "NLP: Foundations to Advanced",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P06",
+      "number": 6,
+      "title": "Speech & Audio",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P07",
+      "number": 7,
+      "title": "Transformers Deep Dive",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P08",
+      "number": 8,
+      "title": "Generative AI",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P09",
+      "number": 9,
+      "title": "Reinforcement Learning",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P10",
+      "number": 10,
+      "title": "LLMs from Scratch",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P11",
+      "number": 11,
+      "title": "LLM Engineering",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P12",
+      "number": 12,
+      "title": "Multimodal AI",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P13",
+      "number": 13,
+      "title": "Tools & Protocols",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P14",
+      "number": 14,
+      "title": "Agent Engineering",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P15",
+      "number": 15,
+      "title": "Autonomous Systems",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P16",
+      "number": 16,
+      "title": "Multi-Agent & Swarms",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P17",
+      "number": 17,
+      "title": "Infrastructure & Production",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P18",
+      "number": 18,
+      "title": "Ethics, Safety & Alignment",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    },
+    {
+      "phase_id": "P19",
+      "number": 19,
+      "title": "Capstone Projects",
+      "status": "MATERIAL_STAGED_AUDIT_DEFERRED"
+    }
+  ]
+}
