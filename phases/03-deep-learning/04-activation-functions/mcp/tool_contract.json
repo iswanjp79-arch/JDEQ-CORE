@@ -1,0 +1,6 @@
+{
+  "name": "activation_select",
+  "type": "stateless",
+  "input": {"x": "float"},
+  "output": {"y": "float"}
+}
