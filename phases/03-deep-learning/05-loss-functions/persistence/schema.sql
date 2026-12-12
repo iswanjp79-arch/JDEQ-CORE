@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS loss_results (id INTEGER PRIMARY KEY, loss_name TEXT, val REAL);
