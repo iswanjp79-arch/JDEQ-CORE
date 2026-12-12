@@ -1,0 +1,1 @@
+{"manifest_version": "1.0", "module_id": "P03-L02", "crypto_profile_id": "UNASSIGNED", "transport_protocol": "UNKNOWN", "signature_profile": "UNSELECTED", "key_establishment_profile": "UNSELECTED", "crypto_agility_required": true, "key_material_included": false, "secret_material_included": false, "migration_status": "DESIGN_ONLY", "verification_status": "NOT_VERIFIED"}

@@ -1,0 +1,1 @@
+{"node_id": "UNASSIGNED", "model_id": "UNASSIGNED", "parameter_count": 0, "payload_bytes": 0, "measured_peak_memory_bytes": null, "measured_inference_latency_ms": null, "ram_budget_bytes": null, "latency_budget_ms": null, "admission_status": "UNKNOWN", "training_allowed": false, "static_inference_allowed": false}
