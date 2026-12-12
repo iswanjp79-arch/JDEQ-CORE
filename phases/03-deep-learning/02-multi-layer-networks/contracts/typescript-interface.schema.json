@@ -1,0 +1,1 @@
+{"schema_version": "1.0", "architecture": [2, 2, 1], "input": [0.0, 1.0], "activation": "sigmoid", "output": [0.999954519621495], "parameter_count": 9, "trace_requested": false}

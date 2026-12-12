@@ -1,0 +1,1 @@
+{"module_id": "P03-L02", "module_name": "Multi-Layer Networks and Forward Pass", "canonical_path": "phases/03-deep-learning/02-multi-layer-networks", "base_commit_reference": "8a6d88b", "primary_runtime": "PURE_PYTHON_3_13", "external_dependencies": [], "training_enabled": false, "static_inference_only": true}
